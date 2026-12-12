@@ -28,9 +28,13 @@ jobs:
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
         run: python generate.py
 
-      - name: Commit and push updated JSON
+          - name: Commit and push updated JSON
         run: |
           git config --local user.email "action@github.com"
           git config --local user.name "GitHub Action"
           git add data/articles.json
-          git diff --quiet && git diff --staged --quiet || (git commit -m "Update daily graded news" && git push)
+          if ! git diff --quiet && ! git diff --staged --quiet; then
+            git commit -m "Update daily graded news"
+            git pull --rebase origin main
+            git push
+          fi
