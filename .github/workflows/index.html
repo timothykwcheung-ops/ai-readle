@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0" />
+  <meta name="theme-color" content="#0f172a" />
+  <title>AI Readle Pro</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    .word-token { cursor: pointer; border-radius: 4px; padding: 0 2px; transition: background 0.15s; }
+    .word-token:hover, .word-token.active { background-color: #fde047; color: #0f172a; }
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased">
+
+  <header class="sticky top-0 z-30 bg-slate-900 text-white px-4 py-3 shadow-md flex items-center justify-between">
+    <div class="flex items-center gap-2">
+      <span class="text-xl font-bold tracking-tight text-amber-400">AI Readle</span>
+      <span id="update-time" class="text-xs text-slate-400 hidden sm:inline">載入中...</span>
+    </div>
+    <div class="flex items-center gap-2">
+      <button onclick="toggleSavedModal()" class="text-xs bg-slate-800 hover:bg-slate-700 px-3 py-1.5 rounded-full border border-slate-700">
+        ⭐ 生字本 (<span id="saved-count">0</span>)
+      </button>
+    </div>
+  </header>
+
+  <main class="max-w-7xl mx-auto p-3 md:p-6">
+    <div id="article-list" class="flex gap-3 overflow-x-auto no-scrollbar pb-3 mb-4"></div>
+
+    <div id="reader-workspace" class="grid grid-cols-1 md:grid-cols-12 gap-5 hidden">
+      <section class="md:col-span-7 bg-white rounded-2xl shadow-sm border border-slate-200 p-5 md:p-7 flex flex-col justify-between">
+        <div>
+          <div class="flex flex-wrap items-center justify-between gap-2 pb-4 mb-5 border-b border-slate-100">
+            <div class="inline-flex rounded-lg bg-slate-100 p-1">
+              <button onclick="setLevel('B1')" id="btn-B1" class="lvl-btn px-3 py-1 text-sm font-semibold rounded-md">B1 中階</button>
+              <button onclick="setLevel('B2')" id="btn-B2" class="lvl-btn px-3 py-1 text-sm font-semibold rounded-md">B2 進階</button>
+              <button onclick="setLevel('C1')" id="btn-C1" class="lvl-btn px-3 py-1 text-sm font-semibold rounded-md">C1 高階</button>
+            </div>
+            <button onclick="toggleTranslation()" id="btn-trans" class="text-xs font-medium px-3 py-1.5 rounded-lg border border-slate-300 hover:bg-slate-50">
+              顯示逐段翻譯
+            </button>
+          </div>
+
+          <div class="flex items-center justify-between">
+            <span id="art-category" class="text-xs font-bold uppercase tracking-wider text-indigo-600"></span>
+            <a id="art-source" href="#" target="_blank" class="text-xs text-slate-400 hover:text-indigo-600 underline">原文連結 ↗</a>
+          </div>
+          <h1 id="art-title" class="text-2xl md:text-3xl font-bold text-slate-900 mt-1 mb-5 leading-snug"></h1>
+          <div id="art-body" class="space-y-4 text-lg md:text-[19px] leading-relaxed text-slate-800"></div>
+        </div>
+
+        <div class="mt-8 pt-4 border-t border-slate-100 flex items-center justify-between bg-slate-50 p-3 rounded-xl">
+          <div class="flex items-center gap-2">
+            <button onclick="playArticle()" id="btn-play" class="bg-indigo-600 hover:bg-indigo-700 text-white px-4 py-2 rounded-lg text-sm font-semibold shadow-sm">
+              ▶ 朗讀全文
+            </button>
+            <button onclick="stopSpeech()" class="bg-white border border-slate-300 hover:bg-slate-100 text-slate-700 px-3 py-2 rounded-lg text-sm">
+              ⏹ 停止
+            </button>
+          </div>
+          <div class="flex items-center gap-1 text-xs">
+            <span class="text-slate-500">語速：</span>
+            <select id="speech-rate" class="bg-white border border-slate-300 rounded-md px-2 py-1 font-medium">
+              <option value="0.8">0.8x 慢速</option>
+              <option value="1.0" selected>1.0x 正常</option>
+              <option value="1.15">1.15x 挑戰</option>
+            </select>
+          </div>
+        </div>
+      </section>
+
+      <aside class="md:col-span-5 space-y-4">
+        <div id="lookup-card" class="bg-amber-50 border border-amber-200 rounded-2xl p-4 shadow-sm">
+          <div class="flex items-center justify-between">
+            <div>
+              <span class="text-xs text-amber-700 font-semibold">點擊文章任何單字即時繁中查詢</span>
+              <div class="flex items-center gap-2 mt-0.5">
+                <h3 id="lookup-word" class="text-xl font-bold text-slate-900">—</h3>
+                <button id="btn-speak-word" onclick="speakText(document.getElementById('lookup-word').textContent, 0.9)" class="hidden text-xs bg-white/80 border border-amber-300 px-2 py-0.5 rounded-md">🔊</button>
+              </div>
+            </div>
+            <button id="btn-save-word" onclick="saveCurrentWord()" class="hidden text-xs bg-amber-500 hover:bg-amber-600 text-white px-3 py-1.5 rounded-lg font-semibold shadow-sm">
+              + 收藏生字
+            </button>
+          </div>
+          <div id="lookup-def" class="text-sm text-slate-700 mt-2 space-y-1">點擊左側任何英文單字即可聽發音並顯示繁體中文釋義。</div>
+        </div>
+
+        <div class="bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden">
+          <div class="grid grid-cols-3 border-b border-slate-200 bg-slate-50 text-sm font-semibold">
+            <button onclick="switchTab('vocab')" id="tab-vocab" class="tab-btn py-3 text-indigo-600 border-b-2 border-indigo-600 bg-white">重點生字</button>
+            <button onclick="switchTab('grammar')" id="tab-grammar" class="tab-btn py-3 text-slate-500">文法句型</button>
+            <button onclick="switchTab('quiz')" id="tab-quiz" class="tab-btn py-3 text-slate-500">理解測驗</button>
+          </div>
+          <div id="tab-content" class="p-4 md:p-5 max-h-[60vh] overflow-y-auto space-y-4"></div>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <div id="saved-modal" class="fixed inset-0 bg-black/50 z-50 hidden flex items-center justify-center p-4">
+    <div class="bg-white rounded-2xl max-w-lg w-full p-6 max-h-[80vh] flex flex-col">
+      <div class="flex justify-between items-center pb-3 border-b">
+        <h2 class="text-lg font-bold">⭐ 我的專屬生字本</h2>
+        <div class="flex items-center gap-2">
+          <button onclick="exportVocab()" class="text-xs bg-slate-100 hover:bg-slate-200 text-slate-700 px-2.5 py-1 rounded-md font-medium">匯出備份</button>
+          <label class="text-xs bg-slate-100 hover:bg-slate-200 text-slate-700 px-2.5 py-1 rounded-md font-medium cursor-pointer">
+            匯入還原
+            <input type="file" accept=".json" onchange="importVocab(event)" class="hidden" />
+          </label>
+          <button onclick="toggleSavedModal()" class="text-slate-400 hover:text-slate-700 text-2xl leading-none ml-1">&times;</button>
+        </div>
+      </div>
+      <div id="saved-list" class="py-4 overflow-y-auto space-y-3 flex-1"></div>
+    </div>
+  </div>
+
+  <script>
+    let articles = [];
+    let currentIdx = 0;
+    let currentLevel = 'B2';
+    let showTrans = false;
+    let currentTab = 'vocab';
+    let lastLookedUp = null;
+    let savedWords = JSON.parse(localStorage.getItem('ai_readle_vocab') || '[]');
+    const wordCache = {};
+
+    async function init() {
+      updateSavedCount();
+      try {
+        const res = await fetch('./data/articles.json?t=' + Date.now());
+        const data = await res.json();
+        document.getElementById('update-time').textContent = '更新：' + data.updated_at;
+        articles = data.articles || [];
+        if (articles.length > 0) {
+          renderArticleList();
+          selectArticle(0);
+        } else {
+          document.getElementById('article-list').innerHTML = 
+            '<div class="p-4 bg-amber-50 text-amber-800 rounded-xl text-sm">articles.json 暫時未有文章，請到 GitHub Actions 檢查執行紀錄。</div>';
+        }
+      } catch (e) {
+        document.getElementById('article-list').innerHTML = 
+          '<div class="p-4 bg-amber-50 text-amber-800 rounded-xl text-sm">尚未生成文章，請先到 GitHub Actions 手動執行一次 Workflow！</div>';
+      }
+    }
+
+    function renderArticleList() {
+      const container = document.getElementById('article-list');
+      container.innerHTML = articles.map((art, i) => `
+        <button onclick="selectArticle(${i})" class="shrink-0 w-64 text-left p-3.5 rounded-xl border transition ${i === currentIdx ? 'bg-slate-900 text-white border-slate-900 shadow' : 'bg-white text-slate-800 border-slate-200 hover:border-indigo-400'}">
+          <div class="text-[11px] font-bold uppercase ${i === currentIdx ? 'text-amber-400' : 'text-indigo-600'}">${art.category}</div>
+          <div class="font-semibold text-sm line-clamp-2 mt-1">${art[currentLevel].title}</div>
+        </button>
+      `).join('');
+    }
+
+    function selectArticle(idx) {
+      stopSpeech();
+      currentIdx = idx;
+      document.getElementById('reader-workspace').classList.remove('hidden');
+      renderArticleList();
+      renderReader();
+    }
+
+    function setLevel(lvl) {
+      stopSpeech();
+      currentLevel = lvl;
+      renderArticleList();
+      renderReader();
+    }
+
+    function toggleTranslation() {
+      showTrans = !showTrans;
+      document.getElementById('btn-trans').textContent = showTrans ? '隱藏逐段翻譯' : '顯示逐段翻譯';
+      renderReader();
+    }
+
+    function renderReader() {
+      const art = articles[currentIdx];
+      const content = art[currentLevel];
+
+      ['B1', 'B2', 'C1'].forEach(l => {
+        const btn = document.getElementById('btn-' + l);
+        btn.className = l === currentLevel 
+          ? 'lvl-btn px-3 py-1 text-sm font-semibold rounded-md bg-white text-indigo-600 shadow-sm'
+          : 'lvl-btn px-3 py-1 text-sm font-semibold rounded-md text-slate-600 hover:text-slate-900';
+      });
+
+      document.getElementById('art-category').textContent = art.category;
+      document.getElementById('art-source').href = art.source_url || '#';
+      document.getElementById('art-title').textContent = content.title;
+
+      const bodyHtml = content.paragraphs_en.map((p, idx) => {
+        const interactiveWords = p.split(/(\s+)/).map(token => {
+          if (/\w+/.test(token)) {
+            const clean = token.replace(/^[^\w'-]+|[^\w'-]+$/g, '');
+            return `<span class="word-token" onclick="lookupWord('${clean.replace(/'/g, "\\'")}', this)">${token}</span>`;
+          }
+          return token;
+        }).join('');
+
+        const zhHtml = showTrans ? `<p class="text-sm text-slate-500 mt-1.5 pl-3 border-l-2 border-indigo-300">${content.paragraphs_zh[idx] || ''}</p>` : '';
+        return `<div><p>${interactiveWords}</p>${zhHtml}</div>`;
+      }).join('');
+
+      document.getElementById('art-body').innerHTML = bodyHtml;
+      renderTab();
+    }
+
+    async function lookupWord(word, el) {
+      document.querySelectorAll('.word-token').forEach(e => e.classList.remove('active'));
+      if (el) el.classList.add('active');
+
+      speakText(word, 0.9);
+      document.getElementById('lookup-word').textContent = word;
+      document.getElementById('btn-speak-word').classList.remove('hidden');
+      document.getElementById('lookup-def').innerHTML = '<span class="text-slate-400">正在查詢繁體中文與詞性...</span>';
+      const saveBtn = document.getElementById('btn-save-word');
+      saveBtn.textContent = '+ 收藏生字';
+      saveBtn.classList.add('hidden');
+
+      const lowerWord = word.toLowerCase();
+
+      const preset = articles[currentIdx][currentLevel].vocab.find(v => v.word.toLowerCase() === lowerWord);
+      if (preset) {
+        const html = `<div class="font-bold text-indigo-800 text-base"><span class="text-xs bg-indigo-100 px-1.5 py-0.5 rounded mr-1">${preset.pos}</span>${preset.meaning_zh}</div>
+                      <div class="text-xs text-slate-500 italic mt-1">例句：${preset.example}</div>`;
+        lastLookedUp = { word: preset.word, def: `[${preset.pos}] ${preset.meaning_zh}` };
+        document.getElementById('lookup-def').innerHTML = html;
+        saveBtn.classList.remove('hidden');
+        return;
+      }
+
+      if (wordCache[lowerWord]) {
+        lastLookedUp = wordCache[lowerWord].record;
+        document.getElementById('lookup-def').innerHTML = wordCache[lowerWord].html;
+        saveBtn.classList.remove('hidden');
+        return;
+      }
+
+      try {
+        const [zhRes, enRes] = await Promise.allSettled([
+          fetch(`https://api.mymemory.translated.net/get?q=${encodeURIComponent(word)}&langpair=en|zh-TW`).then(r => r.json()),
+          fetch(`https://api.dictionaryapi.dev/api/v2/entries/en/${encodeURIComponent(lowerWord)}`).then(r => r.json())
+        ]);
+
+        let zhText = '';
+        if (zhRes.status === 'fulfilled' && zhRes.value?.responseData?.translatedText) {
+          zhText = zhRes.value.responseData.translatedText;
+        }
+
+        let posText = '';
+        let enDef = '';
+        if (enRes.status === 'fulfilled' && Array.isArray(enRes.value)) {
+          const m = enRes.value[0]?.meanings?.[0];
+          if (m) {
+            posText = m.partOfSpeech;
+            enDef = m.definitions?.[0]?.definition || '';
+          }
+        }
+
+        const displayZh = zhText || '（暫無中文結果）';
+        const badge = posText ? `<span class="text-xs bg-amber-200/80 text-amber-900 px-1.5 py-0.5 rounded mr-1.5 font-semibold">${posText}</span>` : '';
+        const enSub = enDef ? `<div class="text-xs text-slate-600 mt-1 leading-snug">${enDef}</div>` : '';
+        const html = `<div class="font-bold text-slate-900 text-base">${badge}${displayZh}</div>${enSub}`;
+
+        const record = { word, def: `${posText ? '[' + posText + '] ' : ''}${displayZh}${enDef ? ' — ' + enDef : ''}` };
+        wordCache[lowerWord] = { html, record };
+        lastLookedUp = record;
+
+        document.getElementById('lookup-def').innerHTML = html;
+        saveBtn.classList.remove('hidden');
+      } catch {
+        document.getElementById('lookup-def').textContent = '網路查詢失敗，請檢查連線或長按單字使用系統翻譯。';
+      }
+    }
+
+    function switchTab(tab) {
+      currentTab = tab;
+      ['vocab', 'grammar', 'quiz'].forEach(t => {
+        const btn = document.getElementById('tab-' + t);
+        btn.className = t === tab 
+          ? 'tab-btn py-3 text-indigo-600 border-b-2 border-indigo-600 bg-white'
+          : 'tab-btn py-3 text-slate-500 hover:text-slate-700';
+      });
+      renderTab();
+    }
+
+    function renderTab() {
+      const art = articles[currentIdx];
+      const content = art[currentLevel];
+      const box = document.getElementById('tab-content');
+
+      if (currentTab === 'vocab') {
+        box.innerHTML = content.vocab.map(v => `
+          <div class="p-3 rounded-xl bg-slate-50 border border-slate-100">
+            <div class="flex justify-between items-center">
+              <div>
+                <span class="font-bold text-indigo-700 text-base">${v.word}</span>
+                <span class="text-xs text-slate-400 ml-1">${v.pos}</span>
+              </div>
+              <button onclick="speakText('${v.word.replace(/'/g, "\\'")}', 0.9)" class="text-xs bg-white border px-2 py-1 rounded-md">🔊 發音</button>
+            </div>
+            <div class="text-sm font-medium text-slate-800 mt-1">${v.meaning_zh}</div>
+            <div class="text-xs text-slate-500 italic mt-1">"${v.example}"</div>
+          </div>
+        `).join('');
+      } else if (currentTab === 'grammar') {
+        box.innerHTML = content.grammar.map(g => `
+          <div class="p-3.5 rounded-xl bg-indigo-50/50 border border-indigo-100">
+            <div class="font-bold text-indigo-900 text-sm">${g.pattern}</div>
+            <p class="text-sm text-slate-700 mt-1.5 leading-relaxed">${g.explanation_zh}</p>
+          </div>
+        `).join('');
+      } else if (currentTab === 'quiz') {
+        box.innerHTML = art.quiz.map((q, qIdx) => `
+          <div class="space-y-2 pb-3 border-b border-slate-100 last:border-0">
+            <p class="font-semibold text-sm text-slate-900">${qIdx + 1}. ${q.question}</p>
+            <div class="space-y-1.5">
+              ${q.options.map((opt, oIdx) => `
+                <button onclick="checkAns(this, ${oIdx === q.answer_index})" class="w-full text-left text-xs p-2.5 rounded-lg border border-slate-200 hover:bg-slate-50 transition">
+                  ${opt}
+                </button>
+              `).join('')}
+            </div>
+          </div>
+        `).join('');
+      }
+    }
+
+    function checkAns(btn, isCorrect) {
+      btn.classList.remove('border-slate-200');
+      if (isCorrect) {
+        btn.classList.add('bg-emerald-100', 'border-emerald-500', 'text-emerald-900', 'font-bold');
+      } else {
+        btn.classList.add('bg-rose-100', 'border-rose-400', 'text-rose-900');
+      }
+    }
+
+    function speakText(text, rate = 1.0) {
+      window.speechSynthesis.cancel();
+      const utter = new SpeechSynthesisUtterance(text);
+      utter.lang = 'en-GB';
+      utter.rate = rate;
+      window.speechSynthesis.speak(utter);
+    }
+
+    function playArticle() {
+      const content = articles[currentIdx][currentLevel];
+      const fullText = content.title + '. ' + content.paragraphs_en.join(' ');
+      const rate = parseFloat(document.getElementById('speech-rate').value);
+      speakText(fullText, rate);
+    }
+
+    function stopSpeech() {
+      window.speechSynthesis.cancel();
+    }
+
+    function saveCurrentWord() {
+      if (!lastLookedUp) return;
+      if (!savedWords.some(w => w.word.toLowerCase() === lastLookedUp.word.toLowerCase())) {
+        savedWords.unshift(lastLookedUp);
+        localStorage.setItem('ai_readle_vocab', JSON.stringify(savedWords));
+        updateSavedCount();
+      }
+      document.getElementById('btn-save-word').textContent = '✓ 已收藏';
+    }
+
+    function updateSavedCount() {
+      document.getElementById('saved-count').textContent = savedWords.length;
+    }
+
+    function renderSavedList() {
+      document.getElementById('saved-list').innerHTML = savedWords.length === 0
+        ? '<p class="text-sm text-slate-400 text-center py-6">尚未收藏任何生字</p>'
+        : savedWords.map((w, idx) => `
+            <div class="flex justify-between items-start p-3 bg-slate-50 rounded-xl border border-slate-100">
+              <div class="pr-2">
+                <div class="font-bold text-indigo-700">${w.word}</div>
+                <div class="text-xs text-slate-600 mt-0.5 leading-relaxed">${w.def}</div>
+              </div>
+              <div class="flex items-center gap-2 shrink-0">
+                <button onclick="speakText('${w.word.replace(/'/g, "\\'")}', 0.9)" class="text-xs bg-white border px-2 py-1 rounded">🔊</button>
+                <button onclick="removeWord(${idx})" class="text-xs text-rose-500 px-1">刪除</button>
+              </div>
+            </div>
+          `).join('');
+    }
+
+    function toggleSavedModal() {
+      const modal = document.getElementById('saved-modal');
+      modal.classList.toggle('hidden');
+      if (!modal.classList.contains('hidden')) {
+        renderSavedList();
+      }
+    }
+
+    function removeWord(idx) {
+      savedWords.splice(idx, 1);
+      localStorage.setItem('ai_readle_vocab', JSON.stringify(savedWords));
+      updateSavedCount();
+      renderSavedList();
+    }
+
+    function exportVocab() {
+      const blob = new Blob([JSON.stringify(savedWords, null, 2)], { type: 'application/json' });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement('a');
+      a.href = url;
+      a.download = `ai-readle-vocab-${new Date().toISOString().slice(0,10)}.json`;
+      a.click();
+      URL.revokeObjectURL(url);
+    }
+
+    function importVocab(event) {
+      const file = event.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = (e) => {
+        try {
+          const imported = JSON.parse(e.target.result);
+          if (Array.isArray(imported)) {
+            savedWords = imported;
+            localStorage.setItem('ai_readle_vocab', JSON.stringify(savedWords));
+            updateSavedCount();
+            renderSavedList();
+            alert('生字本匯入成功！');
+          }
+        } catch {
+          alert('檔案格式不正確');
+        }
+      };
+      reader.readAsText(file);
+    }
+
+    init();
+  </script>
+</body>
+</html>
