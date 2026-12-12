@@ -28,6 +28,10 @@
   </header>
 
   <main class="max-w-7xl mx-auto p-3 md:p-6">
+    <!-- 分類篩選列 -->
+    <div id="category-bar" class="flex gap-2 overflow-x-auto no-scrollbar pb-2 mb-2"></div>
+
+    <!-- 文章選擇器 -->
     <div id="article-list" class="flex gap-3 overflow-x-auto no-scrollbar pb-3 mb-4"></div>
 
     <div id="reader-workspace" class="grid grid-cols-1 md:grid-cols-12 gap-5 hidden">
@@ -119,7 +123,9 @@
   </div>
 
   <script>
-    let articles = [];
+    let allArticles = [];
+    let filteredArticles = [];
+    let selectedCategory = 'ALL';
     let currentIdx = 0;
     let currentLevel = 'B2';
     let showTrans = false;
@@ -134,10 +140,10 @@
         const res = await fetch('./data/articles.json?t=' + Date.now());
         const data = await res.json();
         document.getElementById('update-time').textContent = '更新：' + data.updated_at;
-        articles = data.articles || [];
-        if (articles.length > 0) {
-          renderArticleList();
-          selectArticle(0);
+        allArticles = data.articles || [];
+        if (allArticles.length > 0) {
+          renderCategoryBar();
+          applyFilter('ALL');
         } else {
           document.getElementById('article-list').innerHTML = 
             '<div class="p-4 bg-amber-50 text-amber-800 rounded-xl text-sm">articles.json 暫時未有文章，請到 GitHub Actions 檢查執行紀錄。</div>';
@@ -148,9 +154,28 @@
       }
     }
 
+    function renderCategoryBar() {
+      const categories = ['ALL', ...new Set(allArticles.map(a => a.category))];
+      const bar = document.getElementById('category-bar');
+      bar.innerHTML = categories.map(cat => {
+        const label = cat === 'ALL' ? `全部 (${allArticles.length})` : cat;
+        const active = cat === selectedCategory;
+        return `<button onclick="applyFilter('${cat.replace(/'/g, "\\'")}')" class="shrink-0 px-3 py-1 rounded-full text-xs font-semibold transition ${active ? 'bg-indigo-600 text-white shadow-sm' : 'bg-white text-slate-600 border border-slate-200 hover:border-indigo-400'}">${label}</button>`;
+      }).join('');
+    }
+
+    function applyFilter(cat) {
+      selectedCategory = cat;
+      filteredArticles = cat === 'ALL' ? allArticles : allArticles.filter(a => a.category === cat);
+      renderCategoryBar();
+      if (filteredArticles.length > 0) {
+        selectArticle(0);
+      }
+    }
+
     function renderArticleList() {
       const container = document.getElementById('article-list');
-      container.innerHTML = articles.map((art, i) => `
+      container.innerHTML = filteredArticles.map((art, i) => `
         <button onclick="selectArticle(${i})" class="shrink-0 w-64 text-left p-3.5 rounded-xl border transition ${i === currentIdx ? 'bg-slate-900 text-white border-slate-900 shadow' : 'bg-white text-slate-800 border-slate-200 hover:border-indigo-400'}">
           <div class="text-[11px] font-bold uppercase ${i === currentIdx ? 'text-amber-400' : 'text-indigo-600'}">${art.category}</div>
           <div class="font-semibold text-sm line-clamp-2 mt-1">${art[currentLevel].title}</div>
@@ -180,7 +205,7 @@
     }
 
     function renderReader() {
-      const art = articles[currentIdx];
+      const art = filteredArticles[currentIdx];
       const content = art[currentLevel];
 
       ['B1', 'B2', 'C1'].forEach(l => {
@@ -225,7 +250,7 @@
 
       const lowerWord = word.toLowerCase();
 
-      const preset = articles[currentIdx][currentLevel].vocab.find(v => v.word.toLowerCase() === lowerWord);
+      const preset = filteredArticles[currentIdx][currentLevel].vocab.find(v => v.word.toLowerCase() === lowerWord);
       if (preset) {
         const html = `<div class="font-bold text-indigo-800 text-base"><span class="text-xs bg-indigo-100 px-1.5 py-0.5 rounded mr-1">${preset.pos}</span>${preset.meaning_zh}</div>
                       <div class="text-xs text-slate-500 italic mt-1">例句：${preset.example}</div>`;
@@ -291,7 +316,7 @@
     }
 
     function renderTab() {
-      const art = articles[currentIdx];
+      const art = filteredArticles[currentIdx];
       const content = art[currentLevel];
       const box = document.getElementById('tab-content');
 
@@ -350,7 +375,7 @@
     }
 
     function playArticle() {
-      const content = articles[currentIdx][currentLevel];
+      const content = filteredArticles[currentIdx][currentLevel];
       const fullText = content.title + '. ' + content.paragraphs_en.join(' ');
       const rate = parseFloat(document.getElementById('speech-rate').value);
       speakText(fullText, rate);
