@@ -1,0 +1,102 @@
+import os
+import json
+import datetime
+import feedparser
+from openai import OpenAI
+from pydantic import BaseModel
+
+class VocabItem(BaseModel):
+    word: str
+    pos: str
+    meaning_zh: str
+    example: str
+
+class GrammarPoint(BaseModel):
+    pattern: str
+    explanation_zh: str
+
+class QuizQuestion(BaseModel):
+    question: str
+    options: list[str]
+    answer_index: int
+
+class LevelContent(BaseModel):
+    title: str
+    paragraphs_en: list[str]
+    paragraphs_zh: list[str]
+    vocab: list[VocabItem]
+    grammar: list[GrammarPoint]
+
+class GradedArticle(BaseModel):
+    id: str
+    category: str
+    published: str
+    source_url: str
+    B1: LevelContent
+    B2: LevelContent
+    C1: LevelContent
+    quiz: list[QuizQuestion]
+
+RSS_FEEDS = [
+    ("World", "https://feeds.bbci.co.uk/news/world/rss.xml"),
+    ("Science & Tech", "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml"),
+]
+
+raw_entries = []
+for category, url in RSS_FEEDS:
+    feed = feedparser.parse(url)
+    for entry in feed.entries[:3]:
+        raw_entries.append({
+            "category": category,
+            "title": entry.title,
+            "summary": getattr(entry, "summary", ""),
+            "link": entry.link,
+            "published": getattr(entry, "published", str(datetime.date.today()))
+        })
+
+client = OpenAI(
+    base_url="https://openrouter.ai/api/v1",
+    api_key=os.environ["OPENROUTER_API_KEY"].strip(),
+)
+
+articles_output = []
+for idx, item in enumerate(raw_entries):
+    prompt = f"""
+    You are an expert English language educator (like Readle).
+    Based on the following news item, create a comprehensive graded reading lesson:
+    Title: {item['title']}
+    Summary: {item['summary']}
+
+    Requirements:
+    1. Rewrite the news story into THREE CEFR levels: B1 (~200 words), B2 (~260 words), and C1 (~320 words).
+    2. Split each version into 3-4 clear paragraphs, with accurate Traditional Chinese (繁體中文) translations matching paragraph-by-paragraph.
+    3. For each level, extract 5 useful vocabulary words/phrases with part of speech, Traditional Chinese meaning in context, and an example sentence.
+    4. For each level, explain 2 key grammar structures used in that text (in Traditional Chinese).
+    5. Create 3 multiple-choice reading comprehension questions (in English) with 4 options each, and specify answer_index (0-3).
+    6. Return ONLY valid JSON matching the schema.
+    """
+
+    try:
+        completion = client.beta.chat.completions.parse(
+            model="openrouter/free",
+            messages=[
+                {"role": "system", "content": "Output strictly valid JSON matching the requested schema."},
+                {"role": "user", "content": prompt}
+            ],
+            response_format=GradedArticle,
+        )
+        article_data = completion.choices[0].message.parsed.model_dump()
+        article_data["id"] = f"{datetime.date.today()}-{idx}"
+        article_data["category"] = item["category"]
+        article_data["source_url"] = item["link"]
+        articles_output.append(article_data)
+        print(f"Processed: {item['title']}")
+    except Exception as e:
+        print(f"Error processing {item['title']}: {e}")
+
+os.makedirs("data", exist_ok=True)
+with open("data/articles.json", "w", encoding="utf-8") as f:
+    json.dump({
+        "updated_at": datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=8))).strftime("%Y-%m-%d %H:%M HKT"),
+        "articles": articles_output
+    }, f, ensure_ascii=False, indent=2)
