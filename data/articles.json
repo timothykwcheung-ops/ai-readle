@@ -1,0 +1,628 @@
+{
+  "updated_at": "2026-12-12 11:26 HKT",
+  "articles": [
+    {
+      "id": "2026-12-12-1",
+      "category": "World",
+      "published": "2026-03-24T15:06:54.000Z",
+      "source_url": "https://www.bbc.co.uk/news/articles/cm782y0v445do?at_medium=RSS&at_campaign=rss",
+      "B1": {
+        "title": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
+        "paragraphs_en": [
+          "Ukrainian President Volodymyr Zelensky has strongly criticized a Russian attack on buses in a Ukrainian city. He called the strike 'insane' and said Russia is attacking ordinary people, not only soldiers. Officials said at least 25 people were killed in the strikes on the buses.",
+          "The attack happened earlier this week. Rescue workers quickly went to the scene to help the victims. Many people were badly hurt and taken to hospital. Local leaders said the buses were carrying workers and civilians. Ukraine said there were no military targets in the area.",
+          "At the same time, three senior Ukrainian military leaders died in Kyiv. They were killed by a car explosion in the capital. The three men were important figures in the army. Police are now investigating who caused the explosion.",
+          "In total, at least 29 people have died in the attacks, officials reported. Zelensky promised to help the families of the victims and asked other countries for more support. He said Ukraine will continue to defend itself. Meanwhile, rescue teams continued their search and families waited for news of loved ones. The war is still causing great suffering for people across the country every day."
+        ],
+        "paragraphs_zh": [
+          "烏克蘭總統弗拉基米爾·澤連斯基強烈批評俄羅斯對烏克蘭一座城市巴士的攻擊。他稱這次打擊「瘋狂」，並表示俄羅斯攻擊的是普通民眾，而不僅僅是士兵。官員表示，巴士遭受襲擊後至少有25人死亡。",
+          "這起攻擊發生在本週稍早。救援人員迅速前往現場協助受害者。許多人傷勢嚴重，被送往醫院。當地領袖表示，巴士上載的是工人與平民。烏克蘭表示，該地區並不存在軍事目標。",
+          "與此同時，三名烏克蘭高階軍事領袖在基輔喪生。他們在首都死於汽車爆炸。這三人是軍方的重要人物。警方目前正調查爆炸的原因。",
+          "官員通報，攻擊總共造成至少29人死亡。澤連斯基承諾協助受害者家屬，並要求其他國家提供更多支援。他表示，烏克蘭將繼續保衛自己。與此同時，救援團隊持續進行搜尋，家屬則等待親人的消息。戰爭每天仍在全國各地為人民帶來巨大的苦難。"
+        ],
+        "vocab": [
+          {
+            "word": "criticize",
+            "pos": "verb",
+            "meaning_zh": "強烈批評、譴責；在此指公開批評俄羅斯對平民的攻擊",
+            "example": "The president criticized the attack on civilians."
+          },
+          {
+            "word": "strike",
+            "pos": "noun",
+            "meaning_zh": "打擊、攻擊；在此指針對巴士的軍事攻擊",
+            "example": "The strike happened near the bus station this morning."
+          },
+          {
+            "word": "victim",
+            "pos": "noun",
+            "meaning_zh": "受害者；在此指在攻擊中受傷或死亡的人",
+            "example": "Rescue workers tried to help every victim."
+          },
+          {
+            "word": "senior",
+            "pos": "adjective",
+            "meaning_zh": "高階的、資深的；在此形容軍方高層人物",
+            "example": "A senior officer met reporters in Kyiv."
+          },
+          {
+            "word": "explosion",
+            "pos": "noun",
+            "meaning_zh": "爆炸；在此指汽車爆炸事件",
+            "example": "The explosion destroyed the car completely."
+          }
+        ],
+        "grammar": [
+          {
+            "pattern": "Present perfect tense (has / have + past participle)",
+            "explanation_zh": "現在完成式使用 has 或 have 加過去分詞，表示已經發生、且結果影響到現在的事件。文中 has strongly criticized 表示澤連斯基已公開作出譴責，have died 表示死亡事件已發生並帶來現今的影響。"
+          },
+          {
+            "pattern": "Passive voice (be + past participle)",
+            "explanation_zh": "被動語態使用 be 動詞加過去分詞，強調動作的承受者，而非執行者。文中 were killed 與 were taken 分別表示人們被殺及被送往醫院，突顯受害者的處境，這也是新聞報導常用的表達方式。"
+          }
+        ]
+      },
+      "B2": {
+        "title": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
+        "paragraphs_en": [
+          "Ukrainian President Volodymyr Zelensky has condemned a Russian strike on buses in a Ukrainian city, describing the attack as 'insane'. Officials said at least 25 people were killed when the buses were hit. The president argued that Russia was deliberately targeting civilians rather than military forces, and he demanded stronger international support for Ukraine.",
+          "The strikes took place earlier this week and caused widespread panic and destruction. Emergency services rushed to the scene, while injured survivors were taken to nearby hospitals for urgent treatment. Local authorities confirmed that the buses were transporting workers and ordinary civilians. Ukraine insisted that there were no military targets in the area at the time.",
+          "In a separate incident in Kyiv, three senior Ukrainian military figures were killed in a car explosion. The blast, which destroyed the vehicle, claimed the lives of the experienced officers in the capital. Investigators are examining evidence to determine who was responsible for the attack and whether it was directly linked to the wider conflict.",
+          "In total, officials reported that at least 29 people had lost their lives in the attacks. Zelensky vowed to support the victims' families and urged Ukraine's allies to provide additional air defence and humanitarian aid. He maintained that Ukraine would continue to defend its population despite the escalating violence. As rescue operations continued, grief and anger spread across the country, where civilians have endured months of fear and loss since the war began. International leaders expressed sympathy and called for restraint, but fighting showed no sign of stopping. For many families, the waiting was almost unbearable."
+        ],
+        "paragraphs_zh": [
+          "烏克蘭總統弗拉基米爾·澤連斯基譴責俄羅斯對烏克蘭一座城市巴士的打擊，並形容這次攻擊為「瘋狂」。官員表示，巴士遭襲時至少有25人死亡。總統主張，俄羅斯刻意以平民為目標，而非攻擊軍事力量，並要求國際社會加強對烏克蘭的支持。",
+          "這些打擊發生在本週稍早，造成廣泛的恐慌與破壞。緊急服務人員衝往現場，傷者被送往附近醫院接受緊急治療。當地當局證實，巴士載運的是工人與一般平民。烏克蘭堅稱，當時該地區並無軍事目標。",
+          "在基輔另一起事件中，三名烏克蘭高階軍事人物死於汽車爆炸。這起摧毀了車輛的爆炸，奪走了這些資深軍官的生命。調查人員正檢視證據，以判斷誰應為這起攻擊負責，以及它是否與更廣泛的衝突直接相關。",
+          "官員通報，攻擊總計造成至少29人喪生。澤連斯基誓言支持受害者家屬，並敦促烏克蘭的盟友提供額外的防空與人道援助。他主張，儘管暴力不斷升級，烏克蘭仍將繼續保衛其人民。隨著救援行動持續進行，悲傷與憤怒在全國蔓延，自戰爭開始以來，平民已承受數月的恐懼與損失。國際領袖表達同情並呼籲克制，但戰鬥仍無停止跡象。對許多家庭來說，這段等待幾乎令人難以承受。"
+        ],
+        "vocab": [
+          {
+            "word": "condemn",
+            "pos": "verb",
+            "meaning_zh": "譴責；在此指總統公開強烈譴責對平民的攻擊",
+            "example": "World leaders condemned the attack on the buses."
+          },
+          {
+            "word": "widespread",
+            "pos": "adjective",
+            "meaning_zh": "廣泛的、大規模的；在此形容恐慌與破壞的範圍",
+            "example": "The attack caused widespread panic in the city."
+          },
+          {
+            "word": "blast",
+            "pos": "noun",
+            "meaning_zh": "爆炸；在此指摧毀車輛的汽車爆炸",
+            "example": "The blast damaged buildings near the road."
+          },
+          {
+            "word": "vow",
+            "pos": "verb",
+            "meaning_zh": "誓言、鄭重承諾；在此指承諾支持受害者家屬",
+            "example": "The president vowed to support the victims' families."
+          },
+          {
+            "word": "escalating",
+            "pos": "adjective",
+            "meaning_zh": "不斷升級的；在此形容暴力持續升高",
+            "example": "Escalating violence forced many families to leave their homes."
+          }
+        ],
+        "grammar": [
+          {
+            "pattern": "Relative clauses with which and where",
+            "explanation_zh": "關係子句使用 which 或 where 等關係詞，補充說明前面的名詞，使句子更完整。文中 which destroyed the vehicle 補充說明 blast 的情況；where civilians have endured... 則補充說明國家面臨的處境，避免句子過於零碎。"
+          },
+          {
+            "pattern": "Past perfect in reported speech (had + past participle)",
+            "explanation_zh": "在轉述他人說法時，若事件發生在轉述時間之前，常將完成式轉為過去完成式 had 加過去分詞。文中 reported that at least 29 people had lost their lives，表示官員報告時，這些人已經死亡。"
+          }
+        ]
+      },
+      "C1": {
+        "title": "Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine",
+        "paragraphs_en": [
+          "President Volodymyr Zelensky has condemned what he described as an 'insane' Russian strike on buses in a Ukrainian city, an attack that underscored the escalating brutality of the war against civilians. Officials confirmed that at least 25 people were killed when the vehicles were struck. Zelensky contended that the assault was a deliberate attempt to terrorise ordinary citizens, rather than a legitimate military operation, and he appealed once again for unwavering international backing.",
+          "The incident, which occurred earlier this week, triggered scenes of chaos and devastation. Emergency responders were deployed immediately, and numerous survivors sustained serious injuries requiring urgent medical attention in hospitals across the region. Local authorities maintained that the buses had been carrying workers and other civilians, and they emphatically denied that any military targets were present in the vicinity at the time. Witnesses described panic among passengers as the explosions tore through the area.",
+          "In Kyiv, meanwhile, three senior Ukrainian military figures lost their lives in a car explosion that has intensified concerns about security in the capital. The explosion destroyed the vehicle outright and killed the experienced officers almost instantaneously. Investigators are now scrutinising forensic evidence to establish responsibility and to determine whether the bombing was connected to the broader conflict or constituted a separate act of sabotage.",
+          "Taken together, the attacks have claimed at least 29 lives, according to officials, deepening a national sense of grief and defiance. Zelensky pledged comprehensive support for bereaved families and pressed Ukraine's allies to accelerate deliveries of air defence systems and humanitarian assistance. He asserted that Ukraine would persist in protecting its population despite relentless bombardment and mounting casualties. International leaders offered condolences and called for restraint, yet there was little indication that hostilities would abate. For communities already exhausted by prolonged warfare, the latest violence reinforced both their resilience and their anguish, as rescue teams continued their work amid uncertainty and sorrow across the country that night."
+        ],
+        "paragraphs_zh": [
+          "總統弗拉基米爾·澤連斯基譴責他所形容的俄羅斯對烏克蘭一座城市巴士的「瘋狂」打擊，這起攻擊凸顯了戰爭對平民日益升級的殘暴程度。官員證實，車輛遭襲時至少有25人死亡。澤連斯基主張，這次襲擊是蓄意企圖恐嚇一般公民，而非合法的軍事行動，並再次呼籲獲得國際社會堅定不移的支持。",
+          "這起事件發生在本週稍早，引發混亂與嚴重破壞的場面。緊急救援人員立即被部署到場，眾多倖存者傷勢嚴重，需要在該地區各家醫院接受緊急醫療。地方當局主張，巴士當時載運的是工人及其他平民，並堅決否認事發時現場附近存在任何軍事目標。目擊者形容，爆炸席捲該地區時，乘客之間一片恐慌。",
+          "與此同時，在基輔，三名烏克蘭高階軍事人物死於一場汽車爆炸，該事件加劇了對首都安全的擔憂。這場爆炸當場摧毀了車輛，幾乎立即奪走了這些資深軍官的生命。調查人員現正仔細審視法醫證據，以確立責任歸屬，並判斷這起爆炸是否與更廣泛的衝突有關，抑或構成一起獨立的破壞行動。",
+          "官員表示，綜合來看，這些攻擊已造成至少29人喪生，加深了全國悲傷與抵抗的感受。澤連斯基承諾為喪親家屬提供全面支持，並向烏克蘭的盟友施壓，要求加速交付防空系統與人道援助。他斷言，儘管轟炸持續不斷、傷亡不斷攀升，烏克蘭仍將持續保護其人民。國際領袖表達哀悼並呼籲克制，但幾乎沒有跡象顯示敵對行動將會減弱。對已因長期戰爭而精疲力竭的社區而言，最新的暴力既強化了他們的韌性，也加深了他們的痛苦，救援團隊當晚在全國各地的不確定與悲傷中持續工作。"
+        ],
+        "vocab": [
+          {
+            "word": "underscore",
+            "pos": "verb",
+            "meaning_zh": "凸顯、強調；在此指凸顯戰爭對平民的殘暴",
+            "example": "The tragic incident underscores the human cost of war."
+          },
+          {
+            "word": "devastation",
+            "pos": "noun",
+            "meaning_zh": "嚴重破壞、浩劫；在此形容攻擊造成的破壞景象",
+            "example": "Witnesses described scenes of chaos and devastation after the explosions."
+          },
+          {
+            "word": "scrutinise",
+            "pos": "verb",
+            "meaning_zh": "仔細審視、檢查；在此指調查人員檢視法醫證據",
+            "example": "Investigators are scrutinising forensic evidence from the scene."
+          },
+          {
+            "word": "relentless",
+            "pos": "adjective",
+            "meaning_zh": "不斷的、無情的；在此形容持續不斷的轟炸",
+            "example": "Relentless bombardment has exhausted residents across the region."
+          },
+          {
+            "word": "bereaved",
+            "pos": "adjective",
+            "meaning_zh": "喪失親人的；在此形容失去家人的家庭",
+            "example": "The president pledged support for bereaved families."
+          }
+        ],
+        "grammar": [
+          {
+            "pattern": "Nominal what-clause",
+            "explanation_zh": "what 可引導名詞子句，整體子句可作動詞的受詞，用來代替抽象的概念。文中 condemned what he described as an 'insane' Russian strike，以 what 子句表示他所形容的那次攻擊，使正式書面語更凝練精確。"
+          },
+          {
+            "pattern": "Present participle phrases (-ing phrases for result and detail)",
+            "explanation_zh": "現在分詞片語能簡潔地補充結果、原因或細節，不必另造一句。文中 requiring urgent medical attention 補充說明傷者需要的治療，deepening a national sense of grief and defiance 則說明攻擊造成的後續影響，常見於進階的新聞與學術寫作。"
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "question": "Who described the Russian strike on buses as 'insane'?",
+          "options": [
+            "The mayor of Kyiv",
+            "President Volodymyr Zelensky",
+            "A senior military officer",
+            "A rescue worker"
+          ],
+          "answer_index": 1
+        },
+        {
+          "question": "According to officials, at least how many people were killed in the strikes on the buses?",
+          "options": [
+            "At least 25",
+            "At least three",
+            "At least 100",
+            "No one was killed"
+          ],
+          "answer_index": 0
+        },
+        {
+          "question": "What happened to the three senior Ukrainian military leaders in Kyiv?",
+          "options": [
+            "They were taken to hospital with injuries",
+            "They resigned from the army",
+            "They died in a car explosion",
+            "They condemned the Russian attacks"
+          ],
+          "answer_index": 2
+        }
+      ]
+    },
+    {
+      "id": "2026-12-12-2",
+      "category": "World",
+      "published": "2026-04-27T01:00:00Z",
+      "source_url": "https://www.bbc.co.uk/news/articles/cq4gnd3v81dro?at_medium=RSS&at_campaign=rss",
+      "B1": {
+        "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
+        "paragraphs_en": [
+          "A serious attack happened at a mosque in Milwaukee on Friday. One person was killed and another person was hurt. Police said the attack was targeted at the Muslim community. The mosque is a place where Muslims pray. Many people in the city are shocked and sad.",
+          "The suspect was 19 years old. He went to the mosque with a gun. He wore body armour, and there was a swastika on it. The swastika is a hate symbol. An armed person at the mosque shot the suspect. The suspect died, but he also killed one person.",
+          "Police came quickly to the mosque. They helped the hurt person and took him to hospital. Officers are still investigating the attack. They want to know why the young man did this and if he worked with other people. The area near the mosque is closed now.",
+          "Leaders of the Muslim community asked people to stay calm. They said they need protection and support. Neighbours brought food and flowers to the mosque. People from different religions also came to show they stand together. The city says hate will not make people afraid. They will continue to pray and help each other safely."
+        ],
+        "paragraphs_zh": [
+          "週五，美國密爾瓦基的一座清真寺發生了嚴重攻擊事件。一人死亡，另一人受傷。警方表示，這起攻擊是針對穆斯林社群的。清真寺是穆斯林祈禱的地方。城裡許多人都感到震驚和悲傷。",
+          "嫌疑犯今年19歲。他帶著槍來到清真寺。他穿著防彈衣，上面有一個納粹萬字符號。納粹萬字符號是一種仇恨象徵。一名清真寺內持槍的人員向嫌疑犯開槍。嫌疑犯死亡，但他也殺害了一人。",
+          "警方迅速趕到清真寺。他們幫助受傷的人並將他送往醫院。警方人員仍在調查這起攻擊事件。他們想知道這名年輕男子為什麼這樣做，以及他是否與其他人合作。清真寺附近的區域目前已封閉。",
+          "穆斯林社群的領袖呼籲人們保持冷靜。他們表示需要保護與支持。鄰居們帶來食物和鮮花到清真寺。來自不同宗教的人們也前來表達他們團結在一起。市政府表示，仇恨不會讓人們感到害怕。他們將繼續平安地祈禱並互相幫助。"
+        ],
+        "vocab": [
+          {
+            "word": "mosque",
+            "pos": "noun",
+            "meaning_zh": "清真寺；穆斯林進行禮拜的地方",
+            "example": "Muslims go to the mosque to pray on Friday."
+          },
+          {
+            "word": "targeted",
+            "pos": "adjective",
+            "meaning_zh": "針對特定對象的；作為目標的",
+            "example": "The police said the attack was targeted at the Muslim community."
+          },
+          {
+            "word": "suspect",
+            "pos": "noun",
+            "meaning_zh": "嫌疑犯；被懷疑犯罪的人",
+            "example": "The suspect was only 19 years old."
+          },
+          {
+            "word": "body armour",
+            "pos": "noun phrase",
+            "meaning_zh": "防彈衣；身體護甲",
+            "example": "He wore body armour with a swastika on it."
+          },
+          {
+            "word": "investigate",
+            "pos": "verb",
+            "meaning_zh": "調查；查明真相",
+            "example": "Officers are still investigating the attack."
+          }
+        ],
+        "grammar": [
+          {
+            "pattern": "Past simple passive: was/were + past participle",
+            "explanation_zh": "被動語態用來強調承受動作的人或事物，而不是執行者。was killed 表示「被殺害」，was hurt 表示「受傷」，was targeted 表示「成為針對的目標」。結構是 was/were 加過去分詞。新聞報導常用被動語態，因為受害者與事件本身是焦點。"
+          },
+          {
+            "pattern": "Relative clause with where",
+            "explanation_zh": "where 是關係副詞，用來引導定語從句，修飾表示地點的名詞。a place where Muslims pray 直譯為「一個穆斯林祈禱的地方」。先find出被修飾的名詞 place，再看 where 從句如何補充它的用途。"
+          }
+        ]
+      },
+      "B2": {
+        "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
+        "paragraphs_en": [
+          "One person has been killed in an attack at a mosque in Milwaukee, in what police have described as a targeted attack on the Muslim community. Another person was injured and taken to hospital. The incident, which took place on Friday, has shocked residents in the city and raised serious concerns about safety and hate crime. Worshippers were inside the building when the gunman entered during the evening.",
+          "The suspect has been identified as a 19-year-old man. According to police, he arrived at the mosque carrying a firearm and wearing body armour marked with a swastika, a symbol associated with hatred and extremism. He was fatally shot by an armed individual who was present at the mosque at the time of the attack. His name has not yet been released by police.",
+          "Emergency services responded quickly, and the surrounding area was closed while officers carried out an investigation. Detectives are now trying to establish the suspect's motive and whether he acted alone or had any links to extremist groups. Police have appealed for calm and have urged anyone with information to come forward. Mosque leaders said security cameras recorded part of the incident and will be handed to investigators.",
+          "Community leaders condemned the attack and called for unity and stronger protection for places of worship. Neighbours and religious leaders from different faiths visited the mosque to offer support, while flowers and messages were left outside. Local officials said the city would not be intimidated by hatred, and efforts are under way to reassure residents. A vigil is planned for this weekend."
+        ],
+        "paragraphs_zh": [
+          "密爾瓦基一座清真寺發生攻擊事件，一人喪生，警方稱此為一起針對穆斯林社群的針對性攻擊。另一人受傷並被送往醫院。這起於週五發生的事件震驚了當地居民，並引發對安全與仇恨犯罪的嚴重擔憂。當傍晚槍手進入建築物時，禮拜者正在裡面。",
+          "嫌疑犯已被確認為一名19歲男子。據警方表示，他攜帶槍枝抵達清真寺，身穿標有納粹萬字符號的防彈衣，該符號與仇恨和極端主義相關。他在攻擊發生時被一名在清真寺內的持槍人員開槍擊斃。其姓名尚未由警方公布。",
+          "緊急服務人員迅速應對，周邊區域在警方調查期間被封閉。偵探目前正試圖確定嫌疑犯的動機，以及他是獨自行動還是與極端組織有任何關聯。警方呼籲保持冷靜，並敦促任何知情者提供資訊。清真寺領袖表示，安全攝影機記錄了部分事件過程，將移交給調查人員。",
+          "社群領袖譴責這起攻擊，並呼籲團結以及加強對禮拜場所的保護。鄰居和不同信仰的宗教領袖造訪清真寺以表達支持，門外留下了鮮花和留言。當地官員表示，這座城市不會被仇恨嚇倒，目前正努力安撫居民。本週末將舉行悼念守夜活動。"
+        ],
+        "vocab": [
+          {
+            "word": "targeted attack",
+            "pos": "noun phrase",
+            "meaning_zh": "針對性攻擊；蓄意針對特定群體的攻擊",
+            "example": "Police described it as a targeted attack on the Muslim community."
+          },
+          {
+            "word": "fatally",
+            "pos": "adverb",
+            "meaning_zh": "致命地；導致死亡地",
+            "example": "He was fatally shot by an armed individual."
+          },
+          {
+            "word": "motive",
+            "pos": "noun",
+            "meaning_zh": "動機；做事背後的原因",
+            "example": "Detectives are trying to establish the suspect's motive."
+          },
+          {
+            "word": "condemn",
+            "pos": "verb",
+            "meaning_zh": "譴責；公開強烈反對",
+            "example": "Community leaders condemned the attack."
+          },
+          {
+            "word": "under way",
+            "pos": "phrase",
+            "meaning_zh": "正在進行中；進行著",
+            "example": "Efforts are under way to reassure residents."
+          }
+        ],
+        "grammar": [
+          {
+            "pattern": "Present perfect passive: has/have been + past participle",
+            "explanation_zh": "現在完成時被動語態由 has/have been + 過去分詞構成，強調已發生的事件對現在的影響或結果。has been killed 表示「一人已喪生」且影響持續至今；has been identified 表示身分「已被確認」。主語單數用 has，複數用 have。"
+          },
+          {
+            "pattern": "Relative clauses with who / which / where",
+            "explanation_zh": "關係從句用 who 指人、which 指物或事、where 指地點來補充說明先行詞。The incident, which took place on Friday 是非限定性從句，只補充背景；an armed individual who was present 是限定性從句，用來指明是哪一個人。"
+          }
+        ]
+      },
+      "C1": {
+        "title": "One person killed in 'targeted attack on Muslim community' at Milwaukee mosque",
+        "paragraphs_en": [
+          "One person was killed and another seriously injured on Friday in an attack at a mosque in Milwaukee that authorities have condemned as a deliberate, targeted assault on the Muslim community. The shooting, which unfolded during evening prayers, prompted an immediate security response and renewed anxiety among worshippers and local residents, many of whom have called for stronger safeguards for places of worship in the wake of the violence.",
+          "The suspect, a 19-year-old man, was fatally shot at the scene by an armed individual who intervened during the attack. Police said he had entered the mosque carrying a firearm while wearing body armour emblazoned with a swastika, an emblem widely recognised as a potent symbol of antisemitism, racism and extremist ideology. Although his identity has not been formally released, investigators believe the nature of his clothing and equipment points to a premeditated act motivated by hatred rather than a spontaneous confrontation.",
+          "In the hours that followed, emergency services treated the wounded victim at the scene before transferring him to hospital, while officers cordoned off the surrounding streets and launched a full investigation. Detectives are examining surveillance footage, interviewing witnesses, and scrutinising the suspect's background and possible affiliations in an effort to determine whether he acted alone. Officials have urged the public to refrain from speculation, stressing that conclusions will only be drawn once forensic evidence has been thoroughly assessed.",
+          "Leaders from Muslim, Christian, Jewish and other faith communities gathered outside the mosque on Saturday to express solidarity, lay flowers and call for calm, insisting that intimidation would not dilute their collective resilience. Municipal authorities, meanwhile, announced measures to increase patrols around religious sites and to provide additional support to traumatised congregations. As vigils are held across the city this weekend, community representatives have reiterated that protecting freedom of worship must remain a shared civic responsibility, not merely a matter of law enforcement. The investigation remains ongoing at present."
+        ],
+        "paragraphs_zh": [
+          "週五，密爾瓦基一座清真寺發生的攻擊事件中，一人喪生、另一人重傷，當局譴責這是一次針對穆斯林社群蓄意策劃的針對性襲擊。這起在晚間祈禱期間發生的槍擊事件引發立即的安全應對，並在禮拜者和當地居民中重新引發焦慮，許多人呼籲在暴力之後加強對禮拜場所的保護。",
+          "嫌疑犯是一名19歲男子，在現場被一名在攻擊期間介入的持槍人員開槍擊斃。警方表示，他進入清真寺時攜帶槍枝，身穿印有納粹萬字符號的防彈衣——該標誌被廣泛認為是反猶太主義、種族主義和極端主義意識形態的強烈象徵。儘管其身分尚未正式公布，調查人員相信其服裝和裝備的性質顯示，這是一次由仇恨驅使的預謀行為，而非臨時爆發的衝突。",
+          "事件發生後的數小時內，緊急服務人員在現場救治受傷的受害者，然後將他轉送至醫院，同時警員封鎖了周圍街道並展開全面調查。偵探人員正在檢視監控畫面、訪談目擊者，並仔細審查嫌疑犯的背景和可能的關係，試圖確定他是否獨自行動。官員呼籲公眾不要臆測，強調只有在法醫證據經過徹底評估後才能得出結論。",
+          "來自穆斯林、基督教、猶太教及其他信仰社群的領袖週六聚集在清真寺外，表達聲援、獻花並呼籲保持冷靜，堅持威嚇不會削弱他們共同的韌性。同時，市政當局宣布將增加在宗教場所周圍的巡邏，並為受創的會眾提供額外支持。本週末全市各地舉行悼念守夜之際，社群代表重申，保護禮拜自由必須是共同的公民責任，而不僅僅是執法問題。目前調查仍在進行中。"
+        ],
+        "vocab": [
+          {
+            "word": "emblazoned",
+            "pos": "adjective",
+            "meaning_zh": "印有醒目標誌的；裝飾有圖案的",
+            "example": "He wore body armour emblazoned with a swastika."
+          },
+          {
+            "word": "premeditated",
+            "pos": "adjective",
+            "meaning_zh": "預謀的；事先計劃好的",
+            "example": "Investigators believe it was a premeditated act motivated by hatred."
+          },
+          {
+            "word": "cordon off",
+            "pos": "phrasal verb",
+            "meaning_zh": "封鎖（某區域）；設置警戒線隔離",
+            "example": "Officers cordoned off the surrounding streets."
+          },
+          {
+            "word": "solidarity",
+            "pos": "noun",
+            "meaning_zh": "團結；聲援；共同支持",
+            "example": "Leaders gathered to express solidarity with the Muslim community."
+          },
+          {
+            "word": "resilience",
+            "pos": "noun",
+            "meaning_zh": "韌性；從逆境中恢復的能力",
+            "example": "Intimidation would not dilute their collective resilience."
+          }
+        ],
+        "grammar": [
+          {
+            "pattern": "Concessive and adverbial clauses: although / while / as",
+            "explanation_zh": "Although 引導讓步從句，表達「儘管……，但是……」的對比，主句才是主要觀點；while 可表時間或對比，as 可表原因或隨著狀況變化。這些從句讓長句同時包含背景、轉折與結論，是正式書寫常見的高級結構。"
+          },
+          {
+            "pattern": "Participle clauses and reduced relative clauses",
+            "explanation_zh": "過去分詞片語可省略關係代詞與 be 動詞，形成簡化的被動子句，如 emblazoned with... 等於 which was emblazoned with...；現在分詞片語則表示同時動作，如 carrying... while wearing...。這種寫法使資訊更密集、語氣更正式。"
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "question": "Where did the attack happen (B1)?",
+          "options": [
+            "At a school in Milwaukee",
+            "At a mosque in Milwaukee",
+            "At a church in Chicago",
+            "At a police station"
+          ],
+          "answer_index": 1
+        },
+        {
+          "question": "What did the suspect wear (B1)?",
+          "options": [
+            "A police uniform",
+            "A black suit",
+            "Body armour with a swastika on it",
+            "A red hat"
+          ],
+          "answer_index": 2
+        },
+        {
+          "question": "Who fatally shot the suspect (B1)?",
+          "options": [
+            "A police officer arriving later",
+            "An armed person at the mosque",
+            "Another suspect",
+            "A hospital doctor"
+          ],
+          "answer_index": 1
+        }
+      ]
+    },
+    {
+      "id": "2026-12-12-5",
+      "category": "Science & Tech",
+      "published": "2024-02-14",
+      "source_url": "https://www.bbc.co.uk/news/articles/cm752x02zy57o?at_medium=RSS&at_campaign=rss",
+      "B1": {
+        "title": "Scientists try to solve mystery of skeletons unearthed at Tower of London",
+        "paragraphs_en": [
+          "Scientists are trying to solve a mystery at the Tower of London. Workers found old human skeletons during building work near the castle. The bones are very old, but scientists do not know who these people were or why they were buried there.",
+          "Experts from Historic Royal Palaces and archaeologists studied the remains. They found bones from many different times. The earliest bones are from the 11th century, when William the Conqueror built the Tower. The latest bones are from the 17th century. So the remains show 600 years of London history.",
+          "The team is now using modern science to learn more. They check the age and sex of each person from the bones and teeth. They also look at old records and maps. Some skeletons were found in special places, so experts think some people may have been important or may have died in a sad way.",
+          "This is the biggest study of old bones at the Tower ever. Scientists hope their work will tell new stories about the people who lived and died there. The Tower is famous for kings, queens, and prisoners, but these unknown people also helped make its long history."
+        ],
+        "paragraphs_zh": [
+          "科學家正試圖解開倫敦塔的一項謎團。工人在城堡附近進行建築工程時發現了人類骸骨。這些骨骼非常古老，但科學家不知道這些人是誰，也不知道他們為何被埋在那裡。",
+          "歷史皇家宮殿的專家和考古學家研究了這些遺骸。他們發現骨骸來自不同的時期。最早的骨骸來自11世紀，當時征服者威廉建造了倫敦塔。最晚的骨骸來自17世紀。因此，這些遺骸展現了600年的倫敦歷史。",
+          "團隊現在正運用現代科學來了解更多資訊。他們根據骨骼和牙齒來判斷每個人的年齡和性別。他們也查閱舊紀錄和地圖。有些骸骨是在特殊地點發現的，因此專家認為有些人可能很重要，或者他們可能以悲慘的方式死去。",
+          "這是倫敦塔有史以來最大規模的骨骸研究。科學家希望他們的工作能講述關於在那裡生活和逝世的人們的新故事。倫敦塔以國王、王后和囚犯聞名，但這些不知名的人也共同譜寫了它的悠久歷史。"
+        ],
+        "vocab": [
+          {
+            "word": "mystery",
+            "pos": "noun",
+            "meaning_zh": "謎團；未解之謎",
+            "example": "Scientists are trying to solve the mystery of the skeletons."
+          },
+          {
+            "word": "skeleton",
+            "pos": "noun",
+            "meaning_zh": "骸骨；骨架",
+            "example": "The skeleton was found near the castle."
+          },
+          {
+            "word": "remains",
+            "pos": "noun",
+            "meaning_zh": "遺骸；遺體",
+            "example": "The remains were sent to a laboratory for study."
+          },
+          {
+            "word": "archaeologist",
+            "pos": "noun",
+            "meaning_zh": "考古學家",
+            "example": "An archaeologist studies old bones to learn about the past."
+          },
+          {
+            "word": "buried",
+            "pos": "verb (past participle)",
+            "meaning_zh": "被埋葬；埋藏",
+            "example": "The bones were buried there hundreds of years ago."
+          }
+        ],
+        "grammar": [
+          {
+            "pattern": "Present continuous tense (am/is/are + verb-ing)",
+            "explanation_zh": "表示目前正在進行的動作，結構為 be 動詞加現在分詞，如 are trying、is using，強調科學家此刻正在進行的研究行動。"
+          }
+        ]
+      },
+      "B2": {
+        "title": "Scientists try to solve mystery of skeletons unearthed at Tower of London",
+        "paragraphs_en": [
+          "Scientists are attempting to unravel a mystery at the Tower of London after human skeletons were discovered during recent building work near the castle. Although the remains are clearly ancient, experts are still uncertain about who these individuals were and why they were buried in this particular location.",
+          "A team from Historic Royal Palaces, working with archaeologists, has examined the remains and found that they date from a wide range of periods. The earliest burials come from the 11th century, around the time William the Conqueror built the White Tower, while the most recent date to the 17th century. Together, they cover roughly 600 years of the site's history. This makes the collection particularly valuable.",
+          "Researchers are now applying scientific analysis to identify each person more precisely. By studying bones and teeth, they can estimate age at death, biological sex, and sometimes aspects of health or diet. They are also comparing the findings with historical documents and maps, as some burials were located in unusual positions that may suggest high status or a violent death.",
+          "The project is described as the largest investigation of human remains ever carried out at the Tower. While the fortress is well known for kings, queens, and state prisoners, specialists hope the research will reveal less familiar stories. In doing so, they aim to give a fuller picture of the ordinary people who lived, worked, and died within its walls over the centuries. The findings will eventually be displayed to visitors and used to guide the future care of the historic site."
+        ],
+        "paragraphs_zh": [
+          "在倫敦塔附近最近的建築工程中發現人類骸骨後，科學家正試圖解開一項謎團。儘管這些遺骸顯然十分古老，專家仍不確定這些人是誰，也不知道他們為何被埋在這個特定地點。",
+          "歷史皇家宮殿的一個團隊與考古學家合作，已經檢視了這些遺骸，並發現它們來自廣泛的不同時期。最早的埋葬來自11世紀，即征服者威廉建造白塔的時期，而最近的遺骸則可追溯至17世紀。加總起來，它們涵蓋了該遺址約600年的歷史。這使這批收藏特別珍貴。",
+          "研究人員現在運用科學分析，更精確地辨識每個人。透過研究骨骼和牙齒，他們可以推估死亡年齡、生理性別，有時還能推估健康或飲食的某些面向。他們也將研究結果與歷史文件和地圖進行比對，因為有些埋葬位置不尋常，可能暗示身分顯赫或死於暴力。",
+          "該計畫被描述為倫敦塔有史以來最大規模的人類遺骸調查。雖然這座要塞以國王、王后和國家囚犯聞名，專家希望這項研究能揭示較不為人熟知的故事。如此一來，他們旨在更完整地描繪那些在數百年間於城牆內生活、工作和逝世的普通人。研究結果最終將向訪客展示，並用以指導這處歷史遺址未來的維護工作。"
+        ],
+        "vocab": [
+          {
+            "word": "unravel",
+            "pos": "verb",
+            "meaning_zh": "解開；揭開（謎團）",
+            "example": "Scientists hope to unravel the mystery behind the ancient burials."
+          },
+          {
+            "word": "remains",
+            "pos": "noun",
+            "meaning_zh": "遺骸；遺體",
+            "example": "The remains date from several different centuries."
+          },
+          {
+            "word": "burial",
+            "pos": "noun",
+            "meaning_zh": "埋葬；墓葬",
+            "example": "The earliest burial comes from the 11th century."
+          },
+          {
+            "word": "estimate",
+            "pos": "verb",
+            "meaning_zh": "推估；估計",
+            "example": "Researchers can estimate a person's age from their bones."
+          },
+          {
+            "word": "investigation",
+            "pos": "noun",
+            "meaning_zh": "調查；研究",
+            "example": "The investigation will reveal stories about ordinary people."
+          }
+        ],
+        "grammar": [
+          {
+            "pattern": "Passive voice (were discovered / is described as)",
+            "explanation_zh": "被動語態由 be 動詞加過去分詞構成，強調動作的接受者而非執行者，常見於新聞報導中，如 were discovered、were buried、is described as。"
+          },
+          {
+            "pattern": "Present perfect tense (has examined)",
+            "explanation_zh": "現在完成時用 has/have 加過去分詞，表示過去已完成並與現在有關的動作，如 has examined 表示團隊已經檢視並發現結果，常與 already、ever 等副詞連用。"
+          }
+        ]
+      },
+      "C1": {
+        "title": "Scientists try to solve mystery of skeletons unearthed at Tower of London",
+        "paragraphs_en": [
+          "Archaeologists and conservation specialists are working to reconstruct the lives of dozens of people whose skeletons have been unearthed in the shadow of the Tower of London, in a project that promises to shed new light on six centuries of the fortress's turbulent history. The remains, recovered during development work close to the castle walls, span from the 11th century, shortly after William the Conqueror founded the Tower, to the 17th century.",
+          "The investigation, led by Historic Royal Palaces in collaboration with university researchers, represents the most comprehensive osteological study ever undertaken at the site. Rather than treating the burials as a homogeneous group, scientists are analysing each skeleton individually, integrating skeletal and dental evidence with grave location, stratigraphy, and documentary records to build a nuanced demographic portrait. Such an interdisciplinary approach reflects a broader shift in heritage archaeology towards community engagement and ethical stewardship of human remains, ensuring that scientific inquiry remains sensitive to their cultural significance.",
+          "Preliminary findings suggest considerable diversity among those interred at the Tower, encompassing laborers, craftsmen, and possibly individuals of higher social standing whose anomalous burial positions hint at distinctive funerary practices, or, in some cases, violent ends. Advances in bioarchaeological techniques now permit estimates of age at death, sex, stature, pathological conditions, and even dietary patterns derived from stable isotope analysis, enabling researchers to move beyond speculation. The team also intends to publish the full dataset openly, allowing independent verification and fostering public interest in the site's lesser-known occupants.",
+          "Although the Tower is indelibly associated in the public imagination with royalty, statecraft, and imprisonment, the curators emphasize that its significance extends far beyond these iconic narratives. By illuminating the experiences of largely anonymous inhabitants, the project seeks to rebalance historical understanding, acknowledging that the monument's enduring fascination derives not solely from elite figures, but also from the cumulative, often overlooked, lives shaped by its formidable walls. These were lives that unfolded there over successive generations."
+        ],
+        "paragraphs_zh": [
+          "考古學家與保育專家正致力於重建數十位人士的生活，他們的骸骨在倫敦塔的陰影下被挖掘出來；這項計畫有望為這座要塞六世紀的動盪歷史帶來新的認識。這些遺骸是在城堡圍牆附近的開發工程期間出土的，時間橫跨11世紀至17世紀；11世紀正是征服者威廉建立倫敦塔後不久的時期。",
+          "這項由歷史皇家宮殿主導、並與大學研究人員合作的調查，是該遺址有史以來最全面的一次骨骼學研究。科學家並未將這些埋葬視為一個同質群體，4232 而是逐一分析每一具骸骨，4232 將骨骼與牙齒證據、墓穴位置、地層學與文件紀錄相互整合，4232 以建立細緻的人口輪廓。4232 這種跨領域方法反映了文物考古學的更廣泛轉變，4232 朝向社群參與與對人類遺骸的倫理守護，4232 確保科學探究對其文化意義保持敏感。",
+          "初步發現顯示，埋葬於倫敦塔的人群具有相當多樣性，4232 包括勞工、工匠，4232 以及可能擁有較高社會地位的個體，4232 他們異常的埋葬位置暗示著獨特的喪葬習俗，4232 或在某些情況下暗示死於暴力。4232 生物考古技術的進步如今能推估死亡年齡、性別、身高、病理狀況，4232 甚至從穩定同位素分析得出的飲食模式，4232 使研究人員能超越臆測。4232 團隊也計畫公開發表完整資料集，4232 允許獨立驗證，4232 並培養大眾對該遺址較少為人知的居民的興趣。",
+          "儘管倫敦塔在公眾想像中與王室、治國之術和監禁深深相連，4232 策展人強調其意義遠遠超越這些標誌性的敘事。4232 透過揭示這些大多默默無名的居民的經歷，4232 該計畫旨在重新平衡歷史理解，4232 認為這座紀念建築持久的魅力不僅來自精英人物，4232 也來自那些被其巍峨圍牆所塑造的、4232 累積而常被忽視的生活。4232 這些人都是在該地歷代相傳中生活過的人。"
+        ],
+        "vocab": [
+          {
+            "word": "unearthed",
+            "pos": "verb",
+            "meaning_zh": "挖掘出；出土",
+            "example": "The skeletons were unearthed during building work near the castle."
+          },
+          {
+            "word": "reconstruct",
+            "pos": "verb",
+            "meaning_zh": "重建；還原",
+            "example": "Experts try to reconstruct the lives of people from the past."
+          },
+          {
+            "word": "comprehensive",
+            "pos": "adjective",
+            "meaning_zh": "全面的；詳盡的",
+            "example": "The team carried out a comprehensive study of every skeleton."
+          },
+          {
+            "word": "anomalous",
+            "pos": "adjective",
+            "meaning_zh": "異常的；不尋常的",
+            "example": "His anomalous burial position suggested he had high status."
+          },
+          {
+            "word": "stewardship",
+            "pos": "noun",
+            "meaning_zh": "守護；管理責任",
+            "example": "Ethical stewardship means treating human remains with respect."
+          }
+        ],
+        "grammar": [
+          {
+            "pattern": "Present perfect passive (have been unearthed)",
+            "explanation_zh": "現在完成被動態由 have/has been 加過去分詞構成，強調過去的動作對現在的影響，且省略執行者，常用於學術與新聞語境，如 have been unearthed 表示骸骨已被挖掘出土。"
+          },
+          {
+            "pattern": "Participial clauses (encompassing..., integrating..., enabling...)",
+            "explanation_zh": "分詞片語以現在分詞 -ing 修飾主句，補充說明性質、範圍或結果，使句子更精煉，如 encompassing...（包括）、integrating...（結合）、enabling...（使能夠），其隱含主詞與主句相同。"
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "question": "Where were the skeletons found?",
+          "options": [
+            "Near the Tower of London during building work",
+            "Inside a royal tomb",
+            "In a river near the castle",
+            "In a museum"
+          ],
+          "answer_index": 0
+        },
+        {
+          "question": "What period do the remains cover?",
+          "options": [
+            "The 18th to the 20th century",
+            "The 11th to the 17th century",
+            "Only the 11th century",
+            "Only the 17th century"
+          ],
+          "answer_index": 1
+        },
+        {
+          "question": "How are scientists learning more about each person?",
+          "options": [
+            "By reading only modern newspapers",
+            "By interviewing local residents",
+            "By checking bones, teeth, old records, and maps",
+            "By asking prisoners at the Tower"
+          ],
+          "answer_index": 2
+        }
+      ]
+    }
+  ]
+}
