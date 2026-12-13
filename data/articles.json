@@ -1,1537 +1,628 @@
 {
-  "updated_at": "2026-12-12 14:47 HKT",
+  "updated_at": "2026-12-13 08:00 HKT",
   "articles": [
-    {
-      "id": "2026-12-12-0",
-      "category": "Tech & AI",
-      "published": "2026",
-      "source_url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
-      "B1": {
-        "title": "Zoox co-founder's newest project is a shape-shifting delivery robot",
-        "paragraphs_en": [
-          "Tim Kentley-Klay helped start Zoox, a company that makes self-driving cars. Amazon bought Zoox in 2020. Now Kentley-Klay has a new project. His new company is called Hyprlabs. It is making a delivery robot that can change its shape.",
-          "Most delivery robots have one fixed size and shape. The Hyprlabs robot is different. It can become taller, wider, or smaller. It can carry a small letter or a big box of groceries. Its body can also change when it goes up stairs or through a narrow door.",
-          "The robot uses cameras and sensors to see around it. It can drive on sidewalks and stop for people. Hyprlabs wants restaurants and stores to use the robot to bring food and other things to customers' homes. The company hopes the robot will make delivery faster and safer.",
-          "Hyprlabs also wants to change how companies pay for delivery. Many companies now pay a delivery fee for each order. Hyprlabs says businesses will not need to pay that fee. Because of this new business model, stores can deliver things to customers for free. Kentley-Klay says this will help small stores compete with big online companies. The robot is still being tested. Hyprlabs plans to sell it soon."
-        ],
-        "paragraphs_zh": [
-          "Tim Kentley-Klay 曾協助創立 Zoox——一家製造自駕車的公司。Amazon 在 2020 年收購了 Zoox。現在，Kentley-Klay 有一個新計畫。他創立的新公司叫 Hyprlabs，正在開發一台可以改變形狀的送貨機器人。",
-          "大多數送貨機器人的尺寸和形狀都是固定的。Hyprlabs 機器人則不同。它能變高、變寬或變小。它能運送一封小信件，也能運送一大箱雜貨。當它上樓梯或穿過狹窄的門時，身體也能改變。",
-          "這台機器人使用攝影機和感測器觀察周遭環境。它能在人行道上行駛，並為行人停下。Hyprlabs 希望餐廳與商店使用這台機器人，把食物及其他物品送到顧客家中。公司希望機器人能讓配送更快、更安全。",
-          "Hyprlabs 也想改變企業支付配送費用的方式。許多公司現在每筆訂單都要付一筆配送費。Hyprlabs 表示，企業將不必再支付這筆費用。由於採用這種新商業模式，商店可以免費向顧客送貨。Kentley-Klay 表示，這將幫助小商店與大型線上公司競爭。機器人目前仍在測試中，Hyprlabs 計畫很快上市銷售。"
-        ],
-        "vocab": [
-          {
-            "word": "shape-shifting",
-            "pos": "adjective",
-            "meaning_zh": "可改變形狀的",
-            "example": "The robot can change its shape to fit through a narrow door."
-          },
-          {
-            "word": "compete",
-            "pos": "verb",
-            "meaning_zh": "競爭",
-            "example": "The small store cannot compete with a big online company."
-          },
-          {
-            "word": "delivery fee",
-            "pos": "noun phrase",
-            "meaning_zh": "配送費",
-            "example": "Many families pay a delivery fee for each online order."
-          },
-          {
-            "word": "sensor",
-            "pos": "noun",
-            "meaning_zh": "感測器",
-            "example": "A sensor helps the robot see people on the sidewalk."
-          },
-          {
-            "word": "sidewalk",
-            "pos": "noun",
-            "meaning_zh": "人行道",
-            "example": "Please stay on the sidewalk when you walk."
-          }
-        ],
-        "grammar": [
-          {
-            "pattern": "can + base verb",
-            "explanation_zh": "「can + 動詞原形」表示能力或可能性，後面的動詞不需要加 s，也不會因人稱而改變。例如 can change、can become 和 can carry 都表示機器人能夠改變、變得更高或運送物品。"
-          },
-          {
-            "pattern": "relative clauses with that; too ... to ...",
-            "explanation_zh": "關係子句用 that 修飾前面的名詞，補充說明其特性。例如 a delivery robot that can change its shape 是「一台能改變形狀的配送機器人」；too ... to ... 則表示「太……以至於不能……」，例如 too small to carry a big box。"
-          }
-        ]
-      },
-      "B2": {
-        "title": "Zoox共同創辦人的最新計畫：一台會變形的送貨機器人",
-        "paragraphs_en": [
-          "Tim Kentley-Klay is best known as the co-founder of Zoox, the self-driving vehicle company that Amazon acquired in 2020. After leaving Zoox, he started a new company called Hyprlabs. Its first product is a delivery robot designed to change shape depending on what it is carrying and where it needs to go. Kentley-Klay believes future cities will need delivery systems that are more efficient and less wasteful.",
-          "Unlike conventional delivery robots, which have a fixed body, the Hyprlabs robot is modular and adaptable. It can stretch upward to carry tall items, widen to hold several grocery bags, or fold down to become more compact in crowded elevators. The company says this flexibility could allow one robot to handle tasks that would otherwise require several different machines.",
-          "The robot uses cameras, lidar, and other sensors to navigate sidewalks and avoid pedestrians. It is designed for the final stretch of delivery, often called the last mile, between a local store and a customer's home. Restaurants, grocery stores, and small retailers could load goods onto the robot, which would then deliver them autonomously without a human driver. The company is currently testing prototypes in controlled environments before wider trials.",
-          "Perhaps the most ambitious part of the plan is its business model. Hyprlabs says it is committed to eliminating delivery fees for customers. Instead of charging retailers for every trip, the company plans to earn money from selling robots and related services. If that model works, local businesses could offer free delivery and compete more effectively with large online platforms that already deliver quickly and cheaply."
-        ],
-        "paragraphs_zh": [
-          "Tim Kentley-Klay 最為人所知的是 Zoox 的共同創辦人——這家自駕車公司於 2020 年被 Amazon 收購。離開 Zoox 後，他創辦了一家名為 Hyprlabs 的新公司。其首項產品是一台配送機器人，會依所載物品與目的地改變形狀。Kentley-Klay 認為，未來的城市將需要更有效率、也更不浪費的配送系統。",
-          "與機身固定的傳統配送機器人不同，Hyprlabs 機器人採模組化、可調適的設計。它可以向上伸展以載運高大的物品、變寬以裝下數袋雜貨，或摺疊縮小，在擁擠的電梯裡變得更緊湊。公司表示，這種靈活性可讓一台機器人承擔原本需要數台不同機器才能完成的任務。",
-          "這台機器人使用攝影機、光達（lidar）及其他感測器在人行道上導航並避開行人。它專為配送最後一段、通常稱為「最後一哩」的路程而設計，也就是從在地商店到顧客住家之間。餐廳、雜貨店與小型零售商可把貨物裝上機器人，機器人便能無人駕駛地自動送達。公司目前正在受控環境中測試原型，之後才會進行更廣泛的試驗。",
-          "這項計畫最具雄心壯志之處，或許是其商業模式。Hyprlabs 表示，它致力於消除顧客的配送費。公司並非按每次配送向零售商收費，而是計畫靠銷售機器人與相關服務獲利。若此模式奏效，在地商家就能提供免費配送，更有效地與早已能快速且低價送貨的大型線上平台競爭。"
-        ],
-        "vocab": [
-          {
-            "word": "business model",
-            "pos": "noun phrase",
-            "meaning_zh": "商業模式",
-            "example": "His business model is based on subscriptions, not delivery fees."
-          },
-          {
-            "word": "conventional",
-            "pos": "adjective",
-            "meaning_zh": "傳統的；慣常的",
-            "example": "The robot can stretch upward to carry tall items."
-          },
-          {
-            "word": "be committed to",
-            "pos": "verb phrase",
-            "meaning_zh": "致力於（做某事）",
-            "example": "The company is committed to eliminating delivery fees."
-          },
-          {
-            "word": "lidar",
-            "pos": "noun",
-            "meaning_zh": "光達（一種測距感測技術）",
-            "example": "Lidar helps the robot detect pedestrians."
-          },
-          {
-            "word": "retailer",
-            "pos": "noun",
-            "meaning_zh": "零售商",
-            "example": "Small retailers could compete more effectively with online platforms."
-          }
-        ],
-        "grammar": [
-          {
-            "pattern": "comparatives with than; become + adjective",
-            "explanation_zh": "「形容詞比較級 + than」用來比較兩者程度。例如 more efficient and less wasteful than ...；「must / become + 形容詞」則表示狀態的改變，如 become more compact。"
-          },
-          {
-            "pattern": "be designed to do; be committed to doing",
-            "explanation_zh": "「be designed to + 動詞原形」表示被設計來做某事，常見於科技報導；「be committed to + V-ing」表示致力於做某事，注意 to 後面接動名詞而非原形，後者如 be committed to eliminating delivery fees。"
-          }
-        ]
-      },
-      "C1": {
-        "title": "Zoox共同創辦人的新創事業：挑戰電商物流的變形配送機器人",
-        "paragraphs_en": [
-          "Tim Kentley-Klay, who co-founded the autonomous vehicle startup Zoox before its acquisition by Amazon in 2020, has embarked on a new venture that reflects his long-standing fascination with reimagining urban mobility. His latest company, Hyprlabs, is developing a shape-shifting delivery robot designed not merely to transport goods, but to challenge the economic assumptions that underpin contemporary e-commerce logistics. The project remains in prototype testing, with commercial trials expected soon.",
-          "At the heart of the design is morphological adaptability. Whereas a conventional autonomous courier is constrained by a rigid chassis and a predetermined cargo capacity, the Hyprlabs platform can expand, contract, and reconfigure itself in response to varying payloads and spatial constraints. It might elongate to accommodate bulky parcels, widen to stabilize multiple grocery bags, or compress itself to navigate narrow corridors and crowded elevators, thereby consolidating functions that would otherwise necessitate a heterogeneous fleet.",
-          "Equipped with cameras, lidar arrays, and sophisticated perception systems, the robot is intended primarily for the last mile, the short but notoriously inefficient segment between a distribution hub and the end customer. By traversing sidewalks autonomously and yielding to pedestrians, it seeks to alleviate congestion caused by vans idling at curbside, while reducing labor costs and emissions associated with conventional delivery. Local retailers, from restaurants to pharmacies, would load orders directly onto the platform, which would then complete the journey without human intervention.",
-          "Perhaps even more radical than the hardware itself is the company's underlying business proposition. Hyprlabs has publicly committed to a model that eliminates delivery fees for consumers, a pledge that directly contests the prevailing fee structures imposed by third-party platforms. Rather than extracting a per-order commission from merchants, the startup intends to generate revenue through hardware sales, subscriptions, and ancillary services. If commercially viable, such an approach could democratize access to rapid delivery, enabling independent businesses to compete on logistical footings once reserved exclusively for dominant e-commerce conglomerates operating at immense scale."
-        ],
-        "paragraphs_zh": [
-          "共同創辦自動駕駛新創公司 Zoox、後來在 2020 年該公司被 Amazon 收購的 Tim Kentley-Klay，展開了一項新事業，反映出他長久以來重新想像城市移動方式的熱情。他最新的公司 Hyprlabs 正開發一台可變形配送機器人，其設計不只意在運送貨物，更意在挑戰當代電子商務物流背後的經濟假設。此專案仍處於原型測試階段，商業試驗預計不久後展開。",
-          "此設計的核心在於形態上的可適應性。傳統自動快遞受制於剛性底盤與預先決定的載貨容量，Hyprlabs 平台則能因應不同酬載與空間限制而伸展、收縮與重新組態。它可能拉長以容納大型包裹、變寬以穩定多袋雜貨，或壓縮自身以穿梭狹窄走廊與擁擠電梯，從而整合原本需要多樣化車隊才能完成的功能。",
-          "這台機器人配備攝影機、光達陣列與精密感知系統，主要用於「最後一哩」——配送中心到最終顧客之間短短卻出了名低效率的一段路。它自主行走人行道並禮讓行人，試圖紓解送貨車在路邊怠速造成的壅塞，同時降低傳統配送的人力成本與排放。在地零售商——從餐廳到藥局——可直接把訂單放到平台上，平臺隨後便能無人介入地完成運送。",
-          "或許比硬體本身更激進的，是公司的根本商業主張。Hyprlabs 公開承諾採用一種消除消費者配送費的模式，直接挑戰第三方平台現行的收費結構。新創公司不打算向商家抽取每筆訂單佣金，而是透過硬體銷售、訂閱與附加服務創造營收。若此模式在商業上可行，將使快速配送不再是少數人的專利，讓獨立商家得以在物流上與規模龐大的電子商務巨頭公平競爭。"
-        ],
-        "vocab": [
-          {
-            "word": "reconfigure",
-            "pos": "verb",
-            "meaning_zh": "重新組態；重新配置",
-            "example": "The platform can reconfigure itself for bulky parcels."
-          },
-          {
-            "word": "constrained",
-            "pos": "adjective",
-            "meaning_zh": "受限於；受制約的",
-            "example": "The design is constrained by a rigid chassis."
-          },
-          {
-            "word": "alleviate",
-            "pos": "verb",
-            "meaning_zh": "紓解；減輕",
-            "example": "The robot seeks to alleviate congestion in cities."
-          },
-          {
-            "word": "yield to",
-            "pos": "verb",
-            "meaning_zh": "讓路；禮讓",
-            "example": "The robot yields to pedestrians on the sidewalk."
-          },
-          {
-            "word": "ancillary",
-            "pos": "adjective",
-            "meaning_zh": "附屬的；附加的",
-            "example": "The startup intends to generate revenue from ancillary services."
-          }
-        ],
-        "grammar": [
-          {
-            "pattern": "not merely... but...; nominalization",
-            "explanation_zh": "「not merely... but...」是正式文體中用來強調不只是前項、更是後項的對比結構，語氣比 simply... but 強。名詞化如 the acquisition、the elimination 把動詞轉為名詞，使句子更精簡正式，是 C1 學術寫作常見手法。"
-          },
-          {
-            "pattern": "whereas contrast clauses; participial phrases (thereby doing / while doing)",
-            "explanation_zh": "「whereas」引導對比子句，之後常用逗號接主句，語氣較 while 正式；分詞片語如 thereby consolidating、while reducing 則用非限定結構附加結果或同時發生的動作，避免重複主詞，使長句流暢。"
-          }
-        ]
-      },
-      "quiz": [
-        {
-          "question": "What is Hyprlabs' stated goal for its business model?",
-          "options": [
-            "To eliminate delivery fees for customers through a new business model",
-            "To sell self-driving cars to Amazon",
-            "To replace all human drivers in taxis",
-            "To build a robot that only carries letters"
-          ],
-          "answer_index": 0
-        },
-        {
-          "question": "How is the Hyprlabs robot different from most delivery robots?",
-          "options": [
-            "It has a fixed size, like most delivery robots",
-            "It can change its shape and size depending on what it carries",
-            "It can only carry small letters",
-            "It needs a human driver at all times"
-          ],
-          "answer_index": 1
-        },
-        {
-          "question": "Which statement about Zoox and Tim Kentley-Klay is true?",
-          "options": [
-            "Zoox is a grocery delivery company",
-            "Tim Kentley-Klay still runs Zoox",
-            "Amazon bought Zoox in 2020",
-            "Hyprlabs was founded by Amazon"
-          ],
-          "answer_index": 2
-        },
-        {
-          "question": "How does Hyprlabs plan to make money if it eliminates delivery fees?",
-          "options": [
-            "By selling robots and related services instead of charging per delivery",
-            "By charging customers a higher delivery fee",
-            "By asking local stores to pay for advertising",
-            "By selling the robots to Amazon"
-          ],
-          "answer_index": 0
-        },
-        {
-          "question": "In the article, what does \"the last mile\" refer to?",
-          "options": [
-            "The longest part of a delivery route",
-            "The final day of a business's operation",
-            "The last robot in a fleet",
-            "The final stretch between a store and the customer's home"
-          ],
-          "answer_index": 3
-        },
-        {
-          "question": "According to the C1 text, how does Hyprlabs intend to generate revenue?",
-          "options": [
-            "Charge retailers for every trip",
-            "Earn revenue from hardware sales, subscriptions, and ancillary services",
-            "Stop operating after testing",
-            "Focus only on restaurant delivery"
-          ],
-          "answer_index": 1
-        }
-      ]
-    },
     {
       "id": "2026-12-12-1",
       "category": "Tech & AI",
-      "published": "2024-07-20",
-      "source_url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
-      "B1": {
-        "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
-        "paragraphs_en": [
-          "SpaceX is building a very tall wall around its big data center in Memphis, Tennessee. The wall will be 64 feet high, about the height of a six-story building. The company says the wall will help reduce noise and make the center look better from the street.",
-          "The data center is called Colossus. It uses thousands of powerful computers to train artificial intelligence, or AI. These computers need a lot of cooling fans. Local people say the fans are very loud, day and night. The sound has bothered people who live near the center.",
-          "Some neighbors have started lawsuits against SpaceX. They say the noise is a nuisance and hurts their health and daily life. The city has also given the company fines for breaking noise rules. SpaceX says it is trying to fix the problem.",
-          "Will the wall solve everything? Experts say a wall can block some sound, but it may not stop all the noise. The company hopes the wall will show neighbors that it respects the community and wants to be a good neighbor. People in the area will watch and wait. If complaints continue, SpaceX may need to do more than build a wall."
-        ],
-        "paragraphs_zh": [
-          "SpaceX 正在其位於田納西州曼菲斯的大型資料中心周圍興建一堵非常高大的圍牆。這堵牆將有 64 英尺高，大約是一棟六層樓建築的高度。該公司表示，這堵圍牆將有助於降低噪音，並讓資料中心從街道上看起來更好看。",
-          "這個資料中心稱為 Colossus。它使用數千台強大的電腦來訓練人工智慧，也就是 AI。這些電腦需要大量的冷卻風扇。當地居民表示，這些風扇日夜都非常吵。這些聲音已經困擾了住在資料中心附近的人。",
-          "一些鄰居已經對 SpaceX 提起訴訟。他們說噪音是一種妨害，損害了他們的健康和日常生活。市政府也因該公司違反噪音規定而對其開罰。SpaceX 表示，它正在努力解決這個問題。",
-          "這堵圍牆能解決一切問題嗎？專家表示，圍牆可以阻擋一些聲音，但它可能無法阻隔所有噪音。該公司希望這堵圍牆能向鄰居展現，它尊重社區，並想成為一個好鄰居。當地居民將會觀察並等待。如果投訴持續，SpaceX 可能需要做的就不只是建一堵圍牆了。"
-        ],
-        "vocab": [
-          {
-            "word": "data center",
-            "pos": "noun phrase",
-            "meaning_zh": "資料中心",
-            "example": "The new data center will create jobs in our town."
-          },
-          {
-            "word": "artificial intelligence",
-            "pos": "noun phrase",
-            "meaning_zh": "人工智慧",
-            "example": "Artificial intelligence helps computers learn from examples."
-          },
-          {
-            "word": "nuisance",
-            "pos": "noun",
-            "meaning_zh": "妨害；惱人的事物",
-            "example": "Loud construction at night became a nuisance for nearby families."
-          },
-          {
-            "word": "lawsuit",
-            "pos": "noun",
-            "meaning_zh": "訴訟",
-            "example": "The neighbors filed a lawsuit because of the constant noise."
-          },
-          {
-            "word": "complaint",
-            "pos": "noun",
-            "meaning_zh": "投訴",
-            "example": "The city received a complaint about the loud fans."
-          }
-        ],
-        "grammar": [
-          {
-            "pattern": "present perfect: has bothered / have started / has given",
-            "explanation_zh": "現在完成式用 has / have + 過去分詞，表示過去發生的動作對現在造成影響，例如噪音已困擾居民、居民已提起訴訟。閱讀時要注意它與一般過去式不同，重點在現在的狀態或結果。"
-          },
-          {
-            "pattern": "first conditional: If + present simple, will / may ...",
-            "explanation_zh": "第一條件句用 If + 現在簡單式，主句用 will 或 may 表示未來可能發生的結果；如果條件成立，結果就可能實現。注意 if 從句中不用 will。"
-          },
-          {
-            "pattern": "passive voice: is expected to block / are often built",
-            "explanation_zh": "被動語態使用 be 動詞 + 過去分詞，強調動作的承受者或整體預期，而不是執行者。例如 is expected to block 表示「預期能阻擋」，are often built 表示「經常被興建」，常見於新聞報導。"
-          },
-          {
-            "pattern": "-ing participle clauses: requiring ... / adding ...",
-            "explanation_zh": "現在分詞片語放在句末，可表示伴隨狀況或額外結果，主詞與前句相同但可以省略。例如 requiring fans 表示冷卻需求，adding pressure 表示帶來壓力，這種寫法讓句子更流暢，資訊也更密集。"
-          },
-          {
-            "pattern": "concessive clauses with although / while",
-            "explanation_zh": "Although 和 while 可引導讓步從句，表示「儘管……但是……」。前者通常放在句首或句中，後者放在句中時也可表示雖然。這種結構常用於呈現正反雙方的觀點，使論述更平衡。"
-          },
-          {
-            "pattern": "resultative -ing clause: revealing how ...",
-            "explanation_zh": "句末的現在分詞片語，例如 revealing how ...，修飾前面的主句，表示該情況所揭示的結果或含意。這種結構常見於正式寫作，可避免另起一句，並把分析與事實連結起來。"
-          }
-        ]
-      },
-      "B2": {
-        "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
-        "paragraphs_en": [
-          "SpaceX is constructing a 64-foot-high wall around its Colossus data center in Memphis, Tennessee, in an effort to respond to persistent noise complaints from nearby residents. The barrier, roughly the height of a six-story building, is expected to block some sound from the facility's cooling systems and improve its appearance from surrounding streets.",
-          "Colossus is one of the world's largest data centers dedicated to training artificial intelligence models. Its thousands of powerful computers generate enormous heat, requiring industrial-grade fans that operate around the clock. Residents in nearby neighborhoods claim the constant hum has disrupted sleep, affected their health, and reduced their quality of life. The rapid expansion of AI has created similar conflicts in other communities across the United States, where data centers are often built near homes and schools.",
-          "Frustrated by what they describe as a prolonged noise nuisance, some residents have filed lawsuits against SpaceX and pushed local officials to enforce noise ordinances. The city has cited the company for violations and imposed fines, adding pressure on SpaceX to demonstrate good faith efforts to address community concerns, even as demand for AI computing continues to grow rapidly.",
-          "Whether the wall will resolve the dispute remains uncertain. Acoustic experts note that barriers can deflect and absorb certain frequencies, but their effectiveness depends on distance, weather, and the height of noise sources. For now, residents will be monitoring decibel levels closely. SpaceX representatives say the wall is only one part of a broader plan to reduce noise and be a more responsible neighbor. If complaints persist, further legal action and stricter regulations may follow."
-        ],
-        "paragraphs_zh": [
-          "SpaceX 正在其位於田納西州曼菲斯的 Colossus 資料中心周圍興建一堵 64 英尺高的圍牆，以回應附近居民持續不斷的噪音投訴。這道屏障大約與一棟六層樓建築同高，預計能阻擋設施冷卻系統的部分聲音，並改善它從周圍街道看起來的外觀。",
-          "Colossus 是全球最大的資料中心之一，專門用於訓練人工智慧模型。它數千台強大的電腦會產生大量的熱能，需要工業級風扇全天候運作。附近社區的居民聲稱，這種持續的嗡嗡聲擾亂了睡眠，影響了健康，並降低了生活品質。AI 的快速擴張已在美國其他社區造成類似衝突，這些地方的資料中心往往建在住家和學校附近。",
-          "居民對他們所描述的長期噪音妨害感到挫折，一些居民已對 SpaceX 提起訴訟，並推動地方官員執行噪音條例。市政府已因違規行為對該公司開出傳票並處以罰款，這使 SpaceX 面臨壓力，必須展現善意解決社區關切，儘管 AI 運算的需求仍在快速成長。",
-          "這堵圍牆是否能解決爭議仍不確定。聲學專家指出，屏障可以偏轉並吸收某些頻率的聲音，但其效果取決於距離、天氣和噪音來源的高度。目前，居民將密切監測分貝值。SpaceX 代表表示，這堵牆只是降低噪音並成為更負責任鄰居的更廣泛計畫的一部分。如果投訴持續，可能會引發進一步的法律行動和更嚴格的法規。"
-        ],
-        "vocab": [
-          {
-            "word": "persistent",
-            "pos": "adjective",
-            "meaning_zh": "持續存在的；不斷的",
-            "example": "Persistent noise can affect sleep and health."
-          },
-          {
-            "word": "nuisance",
-            "pos": "noun",
-            "meaning_zh": "妨害；令人困擾的事物",
-            "example": "Residents described the factory noise as a nuisance."
-          },
-          {
-            "word": "ordinance",
-            "pos": "noun",
-            "meaning_zh": "條例；法規（尤指地方政府所頒布者）",
-            "example": "The city passed a new ordinance to control nighttime noise."
-          },
-          {
-            "word": "cite",
-            "pos": "verb",
-            "meaning_zh": "開出違規傳票；正式指控違規",
-            "example": "The city cited the company for breaking noise rules."
-          },
-          {
-            "word": "acoustic",
-            "pos": "adjective",
-            "meaning_zh": "聲學的；與聲音有關的",
-            "example": "Acoustic experts measured how much sound the wall could block."
-          }
-        ],
-        "grammar": [
-          {
-            "pattern": "passive voice: is expected to block / are often built",
-            "explanation_zh": "被動語態使用 be 動詞 + 過去分詞，強調動作的承受者或整體預期，而不是執行者。例如 is expected to block 表示「預期能阻擋」，are often built 表示「經常被興建」，常見於新聞報導。"
-          },
-          {
-            "pattern": "-ing participle clauses: requiring ... / adding ...",
-            "explanation_zh": "現在分詞片語放在句末，可表示伴隨狀況或額外結果，主詞與前句相同但可以省略。例如 requiring fans 表示冷卻需求，adding pressure 表示帶來壓力，這種寫法讓句子更流暢，資訊也更密集。"
-          }
-        ]
-      },
-      "C1": {
-        "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
-        "paragraphs_en": [
-          "When SpaceX began erecting a 64-foot wall around its Colossus data center in Memphis, Tennessee, the project was presented as both a practical sound barrier and a public-relations gesture. Towering roughly six stories high, the structure is intended to muffle the relentless drone of its cooling systems and present a less industrial facade to surrounding neighborhoods long disrupted by noise.",
-          "Colossus ranks among the largest AI training complexes in the world, housing tens of thousands of high-performance processors whose operation generates immense heat. Consequently, industrial fans run continuously to prevent overheating, producing a low-frequency hum that residents describe as intrusive and inescapable. Critics argue that the facility, approved with inadequate noise mitigation, exemplifies a broader pattern in which the rapid expansion of artificial intelligence outpaces local regulation and community consultation.",
-          "The backlash has manifested in lawsuits alleging that prolonged exposure to noise constitutes a public nuisance, as well as in municipal enforcement actions and fines for violating local ordinances. Although SpaceX attributes such complaints to misconceptions and insists it is investing in attenuation measures, opponents contend that a single perimeter wall is an insufficient remedy for a problem rooted in the facility's original siting and relentless round-the-clock operations. Company officials maintain that Colossus is essential to advancing American competitiveness in generative AI, a rationale that has persuaded some policymakers even as residents question who bears the environmental costs.",
-          "Acoustical consultants caution that barriers are most effective against high-frequency, line-of-sight sounds and far less reliable when noise originates above their crest or travels under varied meteorological conditions. They add that decibel reductions, while measurable, may not translate into perceptible relief inside nearby homes. Unless the wall yields demonstrable results, pressure for operational modifications, curfews, or even relocation is likely to intensify, revealing how infrastructure built for a digital future continues to collide with the most immediate demands of everyday life. Local debate now centers less on the wall itself than on whether mitigation can restore trust."
-        ],
-        "paragraphs_zh": [
-          "當 SpaceX 開始在其位於田納西州曼菲斯的 Colossus 資料中心周圍興建一堵 64 英尺高的圍牆時，這項工程被呈現為既是實用的隔音屏障，也是一種公關姿態。這座結構高約六層樓，旨在減弱其冷卻系統持續不斷的嗡嗡聲，並向長期受噪音干擾的周邊社區呈現較不工業化的外觀。",
-          "Colossus 是全世界最大的 AI 訓練設施之一，擁有數萬台高效能處理器，其運作會產生巨大的熱量。因此，工業風扇必須持續運作以防止過熱，產生一種居民形容為侵擾性且無處可避的低頻嗡鳴。批評者認為，這座設施在未有充分噪音緩解措施的情況下獲准興建，顯示出一種更廣泛的模式：人工智慧的快速擴張超越了地方監管和社區諮詢的速度。",
-          "這種反彈已表現為訴訟，指控長期暴露於噪音構成公共妨害，同時也體現在市政府的執法行動，以及因違反地方條例而開出的罰款。儘管 SpaceX 將這些投訴歸因於誤解，並堅稱其正在投資隔音減弱措施，反對者仍主張，單一一堵周界圍牆不足以解決一個根源在於設施最初選址及其不間斷全天候運作的問題。公司官員主張，Colossus 對提升美國在生成式 AI 方面的競爭力至關重要，這個理由已說服一些政策制定者，儘管居民質疑這些環境成本應由誰來承擔。",
-          "聲學顧問警告，屏障對於高頻且視線所及範圍內的聲音最有效，但當噪音來自屏障頂端之上，或在不同天氣條件下傳播時，其效果就遠不可靠。他們補充，儘管分貝的降低可以測量出來，卻未必能轉化為附近住家內可感知的緩解。除非這堵牆能產生可證明的成果，要求營運調整、限制夜間營運，甚至搬遷的壓力都可能加劇，凸顯了為數位未來而建的基礎設施如何持續與日常生活最直接的需求衝突。當地辯論現在的重點，與其說是圍牆本身，不如說是緩解措施能否重建信任。"
-        ],
-        "vocab": [
-          {
-            "word": "relentless",
-            "pos": "adjective",
-            "meaning_zh": "持續不斷的（尤指噪音或工作）",
-            "example": "The relentless drone from the fans lasted through the night."
-          },
-          {
-            "word": "mitigation",
-            "pos": "noun",
-            "meaning_zh": "緩解；減輕措施",
-            "example": "Noise mitigation should be planned before a data center is approved."
-          },
-          {
-            "word": "attenuation",
-            "pos": "noun",
-            "meaning_zh": "（聲音的）衰減；減弱",
-            "example": "Engineers measured sound attenuation behind the new wall."
-          },
-          {
-            "word": "nuisance",
-            "pos": "noun",
-            "meaning_zh": "妨害；法律上令人不快的滋擾",
-            "example": "In court, residents argued that the noise was a public nuisance."
-          },
-          {
-            "word": "perceptible",
-            "pos": "adjective",
-            "meaning_zh": "可感知的；明顯察覺得到的",
-            "example": "The reduction in noise was barely perceptible inside nearby homes."
-          }
-        ],
-        "grammar": [
-          {
-            "pattern": "concessive clauses with although / while",
-            "explanation_zh": "Although 和 while 可引導讓步從句，表示「儘管……但是……」。前者通常放在句首或句中，後者放在句中時也可表示雖然。這種結構常用於呈現正反雙方的觀點，使論述更平衡。"
-          },
-          {
-            "pattern": "resultative -ing clause: revealing how ...",
-            "explanation_zh": "句末的現在分詞片語，例如 revealing how ...，修飾前面的主句，表示該情況所揭示的結果或含意。這種結構常見於正式寫作，可避免另起一句，並把分析與事實連結起來。"
-          }
-        ]
-      },
-      "quiz": [
-        {
-          "question": "Why is SpaceX building the 64-foot wall?",
-          "options": [
-            "To make the data center larger",
-            "To help reduce noise near the center",
-            "To stop people from using AI",
-            "To build a new six-story office"
-          ],
-          "answer_index": 1
-        },
-        {
-          "question": "What does the Colossus data center do?",
-          "options": [
-            "It trains artificial intelligence",
-            "It makes cooling fans",
-            "It sells houses to neighbors",
-            "It teaches people about noise"
-          ],
-          "answer_index": 0
-        },
-        {
-          "question": "According to the text, what may SpaceX need to do if complaints continue?",
-          "options": [
-            "Build a taller road",
-            "Close all lawsuits",
-            "Do more than build a wall",
-            "Move the city to another place"
-          ],
-          "answer_index": 2
-        },
-        {
-          "question": "According to the passage, why is the wall being built?",
-          "options": [
-            "To stop residents from filing lawsuits immediately",
-            "To block some cooling-system sound and improve the center's appearance",
-            "To replace the cooling fans inside the facility",
-            "To move the data center away from Memphis"
-          ],
-          "answer_index": 1
-        },
-        {
-          "question": "Why do Colossus's fans operate around the clock?",
-          "options": [
-            "Because residents asked for constant cooling",
-            "Because artificial intelligence models require nighttime training only",
-            "Because powerful computers generate enormous heat that must be removed",
-            "Because the city ordinance requires fans to run continuously"
-          ],
-          "answer_index": 2
-        },
-        {
-          "question": "What remains uncertain about the wall?",
-          "options": [
-            "Whether it will fully resolve the noise dispute",
-            "Whether SpaceX will continue building data centers",
-            "Whether residents will pay the fines imposed by the city",
-            "Whether the facility will be closed next year"
-          ],
-          "answer_index": 0
-        },
-        {
-          "question": "In the passage, the wall is presented as serving what two purposes?",
-          "options": [
-            "A sound barrier and a public-relations gesture",
-            "A legal defense and a technological upgrade",
-            "A cooling system and a power generator",
-            "A residential project and a municipal regulation"
-          ],
-          "answer_index": 0
-        },
-        {
-          "question": "Critics argue that Colossus exemplifies a broader pattern in which...",
-          "options": [
-            "Data centers are always welcomed by local communities",
-            "Artificial intelligence expands faster than regulation and consultation",
-            "Noise ordinances are unnecessary for advanced facilities",
-            "Public relations are more important than sound reduction"
-          ],
-          "answer_index": 1
-        },
-        {
-          "question": "According to acoustical consultants, barriers are less reliable when...",
-          "options": [
-            "Sounds are high-frequency and originate near the ground",
-            "Residents measure decibels inside their homes",
-            "Noise originates above the wall or travels in varied weather",
-            "The wall is presented to surrounding neighborhoods"
-          ],
-          "answer_index": 2
-        }
-      ]
-    },
-    {
-      "id": "2026-12-12-4",
-      "category": "Science & Tech",
-      "published": "2026-01-27T00:00:00Z",
-      "source_url": "https://arstechnica.com/gadgets/2026/12/discord-is-ditching-electron-for-a-new-rust-based-client/",
+      "published": "2026-06-13",
+      "source_url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
       "B1": {
         "title": "B1",
         "paragraphs_en": [
-          "Discord is making a big change to its desktop app. The company will stop using Electron, a tool that many apps use to run on computers. Instead, Discord is building a new app called Phoenix with Rust, a modern programming language. The new app should start faster and feel smoother to use.",
-          "Electron makes it easy for developers to build apps for Windows and Mac at the same time. However, it also uses a lot of memory. If you open Discord while you play a game, your computer may become slow. Many users have also complained about long waiting times when the app opens.",
-          "Phoenix is written in Rust, so it can talk directly to your computer's hardware. This means Discord will use much less memory and load more quickly. Voice calls, messages, and screen sharing should also work better. The new app will also be smaller to download and easier to update in the future.",
-          "Discord says the change will happen slowly. First, a small group of users will test Phoenix. If it works well, more people will get it on Windows and Mac later. For most users, their messages and settings will stay the same. Discord hopes Phoenix will make everyday chats feel fast, light, and reliable."
+          "Google may have paused its work with Mercor, a startup that pays experts to label data and test AI models. The company recently stopped sending new projects to Mercor, according to people familiar with the matter. Google has not confirmed the reports, and it is unclear how long the pause will last.",
+          "Mercor was founded in 2023 by three young entrepreneurs. It became popular quickly because major AI companies needed skilled workers to check data, write questions, and find mistakes in AI answers. Mercor connects companies with experts in areas such as science, coding, law, and medicine. Investors now value the company at billions of dollars.",
+          "The pause comes at a difficult time for Mercor. Recently, it has faced questions about its work with China. Critics say it may have used workers there, although AI technology is sensitive and governments worry about security. Mercor denies doing anything wrong and says it follows all the rules.",
+          "People familiar with Google's decision say the two issues are not connected. In other words, the pause is apparently not about China. However, the timing has made people in the tech industry ask more questions. For now, both companies are staying quiet, and it is too early to say what will happen next."
         ],
         "paragraphs_zh": [
-          "Discord 正在對其桌面應用程式進行一項重大改變。該公司將不再使用 Electron，這是一種許多應用程式用來在電腦上運行的工具。取而代之的是，Discord 正在使用 Rust（一種現代程式語言）開發一款名為 Phoenix 的新應用程式。新應用程式應該啟動更快，使用起來也更流暢。",
-          "Electron 讓開發者可以同時為 Windows 和 Mac 建立應用程式，因此很方便。然而，它也會使用大量的記憶體。如果你一邊玩遊戲一邊開啟 Discord，電腦可能會變慢。許多使用者也抱怨，應用程式開啟時要等很久。",
-          "Phoenix 使用 Rust 撰寫，因此可以直接與你電腦的硬體溝通。這表示 Discord 將使用少得多的記憶體，載入速度也會更快。語音通話、訊息和畫面分享應該也會運作得更好。新應用程式的下載大小也會更小，未來更新也更容易。",
-          "Discord 表示，這項改變將緩慢進行。首先，一小群使用者將測試 Phoenix。如果運作良好，之後更多人將能在 Windows 和 Mac 上使用它。對大多數使用者而言，他們的訊息和設定將保持不變。Discord 希望 Phoenix 能讓日常聊天感覺快速、輕便又可靠。"
+          "Google 可能已暫停與 Mercor 的合作，Mercor 是一家聘請專家標記資料並測試 AI 模型的新創公司。根據知情人士的消息，該公司最近已停止向 Mercor 派發新專案。Google 尚未證實相關報導，目前也不清楚這次暫停將持續多久。",
+          "Mercor 於 2023 年由三位年輕創業家創立。由於主要 AI 公司需要熟練的員工檢查資料、撰寫問題，並找出 AI 回答中的錯誤，它迅速受到歡迎。Mercor 將公司與科學、程式設計、法律和醫學等領域的專家連結起來。投資人現在對這家公司的估值已達數十億美元。",
+          "這次暫停正值 Mercor 面臨困難時期。最近，它因與中國的業務合作而受到質疑。批評者表示，它可能在當地使用工作人員，儘管 AI 技術敏感，各國政府也擔心安全問題。Mercor 否認有任何不當行為，並表示遵守所有規定。",
+          "知情人士表示，這兩件事並無關聯。換句話說，這次暫停表面上與中國無關。然而，這個時間點已引起科技界人士的更多疑問。目前，兩家公司都保持沉默，現在要說接下來會發生什麼還為時過早。"
         ],
         "vocab": [
           {
-            "word": "desktop app",
+            "word": "data labeling",
             "pos": "noun phrase",
-            "meaning_zh": "桌面應用程式（安裝在電腦上使用的應用程式）",
-            "example": "I open the desktop app every day to chat with my classmates."
+            "meaning_zh": "資料標記：為資料加上標籤，讓 AI 能夠學習",
+            "example": "Data labeling is important for training AI models."
           },
           {
-            "word": "memory",
+            "word": "startup",
             "pos": "noun",
-            "meaning_zh": "記憶體（電腦儲存和處理資訊的空間；此處指應用程式占用的記憶體）",
-            "example": "This new game uses too much memory and makes my computer slow."
+            "meaning_zh": "新創公司",
+            "example": "The startup is growing very fast."
           },
           {
-            "word": "hardware",
+            "word": "confirm",
+            "pos": "verb",
+            "meaning_zh": "證實、確認",
+            "example": "The company has not confirmed the report."
+          },
+          {
+            "word": "critics",
             "pos": "noun",
-            "meaning_zh": "硬體（電腦的實體部件）",
-            "example": "The new app can use the hardware directly, so it runs faster."
+            "meaning_zh": "批評者、質疑者",
+            "example": "Critics say the company must follow the rules."
           },
           {
-            "word": "complain about",
-            "pos": "verb phrase",
-            "meaning_zh": "抱怨；對……表示不滿",
-            "example": "Users often complain about slow responses and long loading times."
-          },
-          {
-            "word": "reliable",
-            "pos": "adjective",
-            "meaning_zh": "可靠的；值得信賴的",
-            "example": "I need a reliable app for voice calls with my family."
+            "word": "apparently",
+            "pos": "adverb",
+            "meaning_zh": "表面上、看起來",
+            "example": "Apparently, the pause is not about China."
           }
         ],
         "grammar": [
           {
-            "pattern": "will + base verb",
-            "explanation_zh": "用來表達未來的計畫與預測，結構為 will 加動詞原形，例如 will stop using、will use、will test。will 後面不加 s，動詞也不使用過去式。"
+            "pattern": "may have + past participle：對過去可能事件的推測",
+            "explanation_zh": "may have 後面加上過去分詞，用來表示說話者對過去事件的推測，語氣不確定。例如 may have paused 表示「可能已經暫停了」，而不是已證實的事實。"
           },
           {
-            "pattern": "First conditional: If + present simple, will + base verb",
-            "explanation_zh": "用於可能發生的未來情況，結構為 If 加現在式子句，主句使用 will 加動詞原形，例如 If it works well, more people will get it，意思是「如果……，就將會……」。"
+            "pattern": "have/has + past participle：現在完成式",
+            "explanation_zh": "have/has 加過去分詞表示過去發生但影響仍持續到現在，或最近完成的事。若主詞是單數第三人稱，用 has；I、you 或複數主詞則用 have。本課如 has faced、has raised。"
           }
         ]
       },
       "B2": {
         "title": "B2",
         "paragraphs_en": [
-          "Discord has announced that it will replace Electron with a completely new desktop client called Phoenix, built with the Rust programming language. The move marks one of the most significant technical changes in the company's history. According to Discord, Phoenix is designed to start much faster, use far less memory, and provide a smoother experience during voice calls, gaming, and multitasking.",
-          "Electron allows developers to build desktop applications using web technologies such as HTML, JavaScript, and Chromium. This approach saves time because one version can run on Windows, macOS, and Linux. However, it also carries much of a web browser's overhead. Discord has long been criticized for consuming excessive memory, especially when users keep it running in the background while playing games or streaming video.",
-          "Phoenix takes a different approach by using Rust, a language known for its speed, safety, and direct access to system hardware. Engineers can control memory more precisely and avoid many common crashes. Discord says early tests show noticeably shorter loading times and a smaller memory footprint. Features such as messages, servers, voice chat, and screen sharing are being rebuilt to take full advantage of the new foundation.",
-          "Switching platforms is not risk-free. Rebuilding popular features such as overlays, push-to-talk, and third-party integrations will take careful testing to avoid disruption. Discord plans a gradual rollout, beginning with a limited group of desktop users before expanding to a broader audience. If Phoenix performs as promised, it could set a new standard for communication apps that have relied on Electron for years."
+          "Google may have temporarily paused its work with Mercor, a fast-growing data-labeling startup that helps AI companies train their models. According to people familiar with the matter, Google has stopped giving new projects to Mercor in recent weeks. Neither company has publicly confirmed the arrangement, and it remains unclear whether the pause is brief or part of a longer change in their relationship.",
+          "Mercor, founded in 2023, rose quickly as demand grew for expert data work. It connects leading AI labs with specialists in coding, science, law, and medicine. These experts label data, evaluate model answers, and create difficult questions to find weaknesses in AI systems. As demand for high-quality training data has surged, Mercor has expanded rapidly and reached a valuation in the billions of dollars.",
+          "The reported pause comes amid growing scrutiny of Mercor's operations in China. Critics have accused the startup of relying on China-based contractors, raising concerns about national security, data protection, and compliance with restrictions on sensitive AI technology. Mercor has rejected those accusations, stating that it operates in accordance with applicable laws and maintains strict safeguards for its workers.",
+          "Sources familiar with Google's thinking insist that the two matters are unrelated. On the surface, at least, the pause appears to have nothing to do with the controversy over China. Nevertheless, the timing has fueled speculation in the technology industry, especially as AI companies face increasing pressure to check their supply chains and be more transparent about where their data comes from."
         ],
         "paragraphs_zh": [
-          "Discord 已經宣布，它將以一款名為 Phoenix 的全新桌面用戶端取代 Electron，這款用戶端使用 Rust 程式語言開發。此舉是該公司歷史上最重大的技術變革之一。Discord 表示，Phoenix 的設計目標是啟動速度快得多、使用記憶體少得多，並在語音通話、遊戲和多工處理時提供更流暢的體驗。",
-          "Electron 讓開發者可以使用 HTML、JavaScript 和 Chromium 等網頁技術建立桌面應用程式。這種方法可以節省時間，因為一個版本就能在 Windows、macOS 和 Linux 上運行。然而，它也帶來了大量網頁瀏覽器的額外負擔。Discord 長期以來一直因記憶體消耗過多而受到批評，尤其是當使用者在玩遊戲或串流影片時，讓它在背景持續運行的情況下更是如此。",
-          "Phoenix 採取不同的方法，使用以速度、安全性和直接存取系統硬體而聞名的 Rust 程式語言。工程師可以更精確地控制記憶體，並避免許多常見的當機問題。Discord 表示，早期測試顯示載入時間明顯縮短，記憶體占用也更小。訊息、伺服器、語音聊天和畫面分享等功能正在重建，以充分利用這個新架構。",
-          "更換平台並非沒有風險。重建疊加視窗、按住說話和第三方整合等熱門功能，將需要仔細測試，以避免造成干擾。Discord 計畫逐步推出，先讓有限的桌面使用者群測試，然後再擴展到更廣大的使用者。如果 Phoenix 如承諾般表現出色，它可能為多年來依賴 Electron 的通訊應用程式樹立新標準。"
+          "Google 可能已暫時暫停與 Mercor 的合作，Mercor 是一家快速成長的資料標記新創公司，協助 AI 公司訓練模型。根據知情人士的消息，Google 近幾週已停止將新專案交給 Mercor。兩家公司都尚未公開證實這項安排，目前也不清楚這次暫停是短暫的，還是雙方關係將出現更長期的變化。",
+          "Mercor 於 2023 年創立，隨著對專業資料工作的需求成長而迅速崛起。它將領先的 AI 實驗室與程式設計、科學、法律和醫學領域的專家連結起來。這些專家標記資料、評估模型回答，並提出困難的問題來找出 AI 系統的弱點。隨著對高品質訓練資料的需求激增，Mercor 迅速擴張，估值已達數十億美元。",
+          "據報導的暫停正值 Mercor 在中國的營運受到日益嚴格審查之際。批評者指控這家新創公司依賴中國承包商，引發對國家安全、資料保護，以及遵守敏感 AI 技術限制規定的擔憂。Mercor 已否認這些指控，聲明其營運符合適用法律，並對其員工提供嚴格保障。",
+          "熟悉 Google 想法的人士堅持，這兩件事並無關聯。至少表面上，暫停看似與中國爭議無關。然而，這個時機已在科技產業引發揣測，尤其 AI 公司正承受越來越大的壓力，必須檢查其供應鏈，並更透明地說明資料的來源。"
         ],
         "vocab": [
           {
-            "word": "desktop client",
+            "word": "scrutiny",
+            "pos": "noun",
+            "meaning_zh": "嚴密審查、密切注意",
+            "example": "The company's work in China is under scrutiny."
+          },
+          {
+            "word": "valuation",
+            "pos": "noun",
+            "meaning_zh": "估值，公司被評價的價值",
+            "example": "Investors discussed the startup's valuation after its rapid growth."
+          },
+          {
+            "word": "compliance",
+            "pos": "noun",
+            "meaning_zh": "遵守法規、合規",
+            "example": "Companies must ensure compliance with data rules."
+          },
+          {
+            "word": "supply chain",
             "pos": "noun phrase",
-            "meaning_zh": "桌面用戶端（安裝在電腦上的應用程式主體）",
-            "example": "Discord is rebuilding its desktop client to make it faster."
+            "meaning_zh": "供應鏈",
+            "example": "AI firms want a secure supply chain for chips and data."
           },
           {
-            "word": "overhead",
-            "pos": "noun",
-            "meaning_zh": "額外負擔；額外開銷（系統額外占用的資源）",
-            "example": "Running a whole browser inside an app creates a lot of overhead."
-          },
-          {
-            "word": "excessive",
+            "word": "unrelated",
             "pos": "adjective",
-            "meaning_zh": "過多的；過量的（此處指記憶體消耗過多）",
-            "example": "Excessive background apps can slow down your computer."
-          },
-          {
-            "word": "rollout",
-            "pos": "noun",
-            "meaning_zh": "逐步推出；上線推廣（新產品或新功能的發布過程）",
-            "example": "The company plans a gradual rollout for the new version next month."
-          },
-          {
-            "word": "integrations",
-            "pos": "noun",
-            "meaning_zh": "整合功能；與其他系統或服務結合的功能",
-            "example": "Third-party integrations let users connect other tools to Discord."
+            "meaning_zh": "無關的、沒有關聯的",
+            "example": "The two matters are unrelated, according to sources."
           }
         ],
         "grammar": [
           {
-            "pattern": "Present perfect passive: has/have been + past participle",
-            "explanation_zh": "用於強調一件從過去開始並持續影響現在的事，結構為 has/have been 加過去分詞，例如 Discord has long been criticized for…，表示 Discord 長期以來一直因記憶體消耗過多而受到批評。"
+            "pattern": "accuse somebody of + -ing",
+            "explanation_zh": "accuse sb of doing sth 表示「指控某人做某事」。of 後面用動名詞形式，例如 relying。注意不要說 accuse sb to do。"
           },
           {
-            "pattern": "Modal verb could + base verb for possible results",
-            "explanation_zh": "could 用來表示可能但不確定的結果，常與 if 子句一起使用，例如 If Phoenix performs as promised, it could set a new standard。此語氣比 will 更保守，表示可能性而非保證。"
+            "pattern": "whether...or...：whether 引導的名詞子句",
+            "explanation_zh": "whether 表示「是否、是不是」，常接在 unclear、whether...or 的結構中，用來表達不确定的情況。例如 whether the pause is brief or not 表示「這次暫停是否短暫」。"
           }
         ]
       },
       "C1": {
         "title": "C1",
         "paragraphs_en": [
-          "Discord is abandoning Electron, the cross-platform framework that has underpinned its desktop application for years, in favor of Phoenix, a new client developed natively in Rust. The transition, one of the most ambitious engineering undertakings in the company's history, represents a deliberate trade-off: sacrificing development convenience for substantially better performance, responsiveness, and efficiency. Discord presents Phoenix as a fundamentally lighter, faster application, particularly for users who keep the client running continuously alongside games, browsers, and streaming software.",
-          "Electron's appeal lies in its pragmatism. By embedding Chromium and Node.js, it enables developers to write a single codebase using familiar web technologies and deploy it across Windows, macOS, and Linux with minimal duplication. Yet that convenience comes at a considerable cost. Each Electron application effectively ships an entire browser, resulting in large install sizes, sluggish cold starts, and a memory footprint that can rival or exceed that of the browser itself — a persistent source of frustration for gamers and power users alike.",
-          "Phoenix seeks to resolve these bottlenecks at the architectural level. Rust offers low-level control over memory and hardware without sacrificing safety, largely through its ownership model, which prevents entire classes of bugs before runtime. In practical terms, Discord says this should translate into markedly faster launch times, reduced RAM consumption, and more fluid voice, video, and real-time interactions. Rebuilding core systems such as messaging, presence, and media handling from scratch also gives engineers an opportunity to eliminate legacy inefficiencies accumulated over nearly a decade.",
-          "Nevertheless, abandoning a mature framework is inherently risky. Discord must faithfully reproduce beloved features — overlays, accessibility support, hardware acceleration, and a sprawling ecosystem of third-party integrations — without alienating its community or destabilizing a platform used by hundreds of millions. The company therefore intends to proceed incrementally, testing Phoenix with select desktop users before any wider deployment. Should it succeed, Phoenix could pressure other Electron-based applications to reconsider their foundations, signaling a broader industry shift toward native performance over web-based convenience."
+          "Google may have suspended its collaboration with Mercor, a prominent data-labeling startup that supplies expert assistance for training artificial intelligence models. According to people familiar with the matter, Google has ceased assigning new work to Mercor in recent weeks. Neither company has issued a public statement confirming the change, and it remains unclear whether the suspension is temporary or a more fundamental reassessment of the relationship.",
+          "Founded in 2023, Mercor rose rapidly as demand for specialized human expertise in training advanced AI models surged. The company recruits experts in software engineering, scientific research, law, and medicine to annotate data, identify errors in model outputs, and design challenging prompts intended to expose weaknesses. By positioning itself as a premium alternative in a crowded labeling market, Mercor secured contracts with major developers and attained a multibillion-dollar valuation.",
+          "The reported halt comes amid mounting scrutiny of Mercor's footprint in China. Critics have alleged that the startup engaged China-based contractors to perform data work, thereby raising acute concerns about national security, intellectual property, data sovereignty, and compliance with evolving export controls on sensitive AI capabilities. Mercor has categorically denied any unlawful conduct, maintaining that its operations conform to applicable legal requirements and that robust safeguards govern where its workforce operates.",
+          "Individuals familiar with Google's deliberations contend, however, that the suspension is ostensibly unrelated to those allegations. In other words, the decision appears, at least superficially, to stem from considerations distinct from the China controversy. Nevertheless, the conspicuous timing has raised eyebrows, particularly as frontier AI developers face intense pressure to audit their supply chains, mitigate geopolitical risk, and demonstrate transparency regarding the provenance of the data underpinning their most powerful systems."
         ],
         "paragraphs_zh": [
-          "Discord 正在放棄 Electron（多年來其桌面應用程式所仰賴的跨平台框架），轉而採用以 Rust 原生開發的全新用戶端 Phoenix。這項轉變——該公司歷史上最具雄心的工程計畫之一——代表了一項刻意的取捨：犧牲開發便利性，以換取大幅提升的效能、回應速度與效率。Discord 將 Phoenix 定位為一款根本上更輕量、更快速的應用程式，尤其是對於那些在遊戲、瀏覽器和串流軟體旁持續保持用戶端運行的使用者而言。",
-          "Electron 的吸引力在於其務實性。透過內嵌 Chromium 和 Node.js，它讓開發者能使用熟悉的網頁技術編寫單一程式碼庫，並以極少的重複作業部署到 Windows、macOS 和 Linux。然而，這種便利性代價不菲。每個 Electron 應用程式實質上都打包了整個瀏覽器，導致安裝檔案龐大、冷啟動遲緩，記憶體占用甚至可能與瀏覽器本身相當——這長期以來一直是遊戲玩家和高階使用者不滿的來源。",
-          "Phoenix 旨在從架構層面解決這些瓶頸。Rust 在不犧牲安全性的前提下，提供對記憶體與硬體的低階控制，主要是透過其所有權模型，在執行階段之前就防止整類錯誤的發生。實際而言，Discord 表示，這應能轉化為明顯更快的啟動時間、更低的 RAM 消耗，以及更流暢的語音、視訊與即時互動。從零重建訊息、線上狀態和媒體處理等核心系統，也讓工程師有機會消除近十年來累積的舊有低效率問題。",
-          "儘管如此，放棄一個成熟的框架本身就帶有風險。Discord 必須忠實地重現備受喜愛的功能——疊加視窗、無障礙支援、硬體加速，以及龐大的第三方生態系整合——同時不能疏遠其社群，或使一個擁有數億使用者的平台變得不穩定。因此，該公司打算逐步推進，先讓選定的桌面使用者測試 Phoenix，然後再進行更廣泛的部署。如果成功，Phoenix 可能迫使其他以 Electron 為基礎的應用程式重新思考其架構基礎，預示了整個產業從網頁式的便利性轉向原生效能的更廣泛趨勢。"
+          "Google 可能已暫停與 Mercor 的合作，Mercor 是一家知名的資料標記新創公司，為訓練人工智慧模型提供專家協助。根據知情人士的消息，Google 近幾週已停止將新工作指派給 Mercor。兩家公司都尚未發表公開聲明證實這項改變，目前也不清楚此次暫停是暫時性的，還是對雙方關係更根本的重新評估。",
+          "Mercor 於 2023 年創立，隨著市場對用於訓練先進 AI 模型的專業人力需求激增，迅速崛起。該公司招募軟體工程、科學研究、法律和醫學領域的專家，來標註資料、找出模型輸出中的錯誤，並設計具挑戰性的提示，以暴露系統弱點。透過將自身定位為擁擠標記市場中的高端選擇，Mercor 贏得主要開發商的合約，估值達數十億美元。",
+          "據報導的暫停，正值外界對 Mercor 在中國的布局進行日益嚴格審查之際。批評者指控該新創公司聘用中國承包商從事資料工作，從而引發對國家安全、智慧財產權、資料主權，以及遵守敏感 AI 技術最新出口管制規定的嚴重疑慮。Mercor 已斷然否認任何非法行為，聲稱其營運符合相關法律要求，且員工工作地點受到嚴格保障措施規範。",
+          "然而，熟悉 Google 決策過程的人士認為，此次暫停表面上與那些指控無關。換句話說，這項決定至少表面上似乎源於與中國爭議無關的考量。儘管如此，這個顯眼的時機仍引發質疑，尤其當尖端 AI 開發商正承受巨大壓力，必須審查供應鏈、降低地緣政治風險，並就其最強大系統背後資料的來源展現透明度時。"
         ],
         "vocab": [
           {
-            "word": "abandon",
-            "pos": "verb",
-            "meaning_zh": "放棄；不再使用（既有的框架或技術）",
-            "example": "The team decided to abandon the old framework and build a native app."
-          },
-          {
-            "word": "cross-platform framework",
-            "pos": "noun phrase",
-            "meaning_zh": "跨平台框架（可在多種作業系統上運行的開發框架）",
-            "example": "A cross-platform framework helps developers release one app for Windows and macOS."
-          },
-          {
-            "word": "memory footprint",
-            "pos": "noun phrase",
-            "meaning_zh": "記憶體占用量（程式執行時使用的記憶體規模）",
-            "example": "A smaller memory footprint means the app leaves more room for games."
-          },
-          {
-            "word": "bottleneck",
-            "pos": "noun",
-            "meaning_zh": "瓶頸（阻礙系統效能或效率的限制點）",
-            "example": "Outdated code became a bottleneck that slowed every new feature."
-          },
-          {
-            "word": "incrementally",
+            "word": "ostensibly",
             "pos": "adverb",
-            "meaning_zh": "逐步地；漸進地",
-            "example": "The company will test Phoenix incrementally before releasing it to everyone."
+            "meaning_zh": "表面上、名義上（實際未必如此）",
+            "example": "The decision was ostensibly unrelated to the allegations."
+          },
+          {
+            "word": "suspension",
+            "pos": "noun",
+            "meaning_zh": "暫停、中斷",
+            "example": "The suspension of the partnership surprised many observers."
+          },
+          {
+            "word": "allege",
+            "pos": "verb",
+            "meaning_zh": "指控、聲稱（尚未證實）",
+            "example": "Critics alleged that the startup used overseas contractors."
+          },
+          {
+            "word": "provenance",
+            "pos": "noun",
+            "meaning_zh": "來源、出處",
+            "example": "Regulators asked about the provenance of the training data."
+          },
+          {
+            "word": "geopolitical risk",
+            "pos": "noun phrase",
+            "meaning_zh": "地緣政治風險",
+            "example": "Companies must manage geopolitical risk in global supply chains."
           }
         ],
         "grammar": [
           {
-            "pattern": "Conditional inversion with should: Should + subject + verb",
-            "explanation_zh": "這是省略 if 的條件句倒裝，意思是「如果」。例如 Should it succeed, Phoenix could pressure… 等同於 If it should succeed,…。將 should 放在主詞之前可使語氣更正式，常見於新聞與學術寫作。"
+            "pattern": "whether...or...：主語從句",
+            "explanation_zh": "whether...or... 引導名詞子句或主語從句，表示「無論是……還是……」。例如 whether the suspension represents a temporary adjustment or a reassessment，強調尚不確定是哪一種情況。"
           },
           {
-            "pattern": "Participial phrases (-ing clauses) for means, purpose, and result",
-            "explanation_zh": "現在分詞片語可簡潔表達方式、目的或結果。例如 By embedding Chromium and Node.js, it enables developers… 表示藉由……；sacrificing convenience for performance 表示以……換取……；signaling a broader shift 表示呈現出……。這些片語使句型更緊湊正式。"
+            "pattern": "-ing 分詞片語表結果或附加說明",
+            "explanation_zh": "ing 分詞片語可簡潔表達原因、結果或伴隨情況，如 raising concerns 表「因而引發擔憂」。它能讓句子更緊湊，是新聞寫作常見形式。"
           }
         ]
       },
       "quiz": [
         {
-          "question": "What is Discord replacing?",
+          "question": "According to the reports, what may Google have done?",
           "options": [
-            "Rust, a programming language",
-            "Screen sharing",
-            "Electron, a tool for building apps",
-            "Messages and settings"
-          ],
-          "answer_index": 2
-        },
-        {
-          "question": "Why was Electron a problem for many users?",
-          "options": [
-            "It used a lot of memory and could open slowly",
-            "It made computer games impossible to play",
-            "It only worked on Windows computers",
-            "It was difficult to download"
-          ],
-          "answer_index": 0
-        },
-        {
-          "question": "What will happen first when Phoenix is ready?",
-          "options": [
-            "It will be given to everyone at once",
-            "A small group of users will test it first",
-            "Users will have to create new accounts",
-            "It will only be available on mobile phones"
+            "Mercor was valued at billions of dollars.",
+            "Google may have paused its work with Mercor.",
+            "Mercor admitted using workers in China.",
+            "Google confirmed the pause publicly."
           ],
           "answer_index": 1
         },
         {
-          "question": "What language is Phoenix built with?",
+          "question": "Why did Mercor grow quickly?",
           "options": [
-            "Electron",
-            "JavaScript only",
-            "Chromium",
-            "Rust"
-          ],
-          "answer_index": 3
-        },
-        {
-          "question": "According to the article, why is Electron criticized despite being convenient?",
-          "options": [
-            "It cannot run on macOS or Linux",
-            "It carries much of a browser's overhead and uses excessive memory",
-            "It does not support voice chat or screen sharing",
-            "It prevents Discord from sending messages"
+            "It founded Mercor in 2023.",
+            "AI labs needed skilled workers for data work.",
+            "It hired experts in law and medicine.",
+            "It raised questions about China."
           ],
           "answer_index": 1
         },
         {
-          "question": "How does Discord plan to release Phoenix?",
+          "question": "What do people familiar with Google's decision say?",
           "options": [
-            "By replacing the desktop app for all users immediately",
-            "By releasing it only for mobile users first",
-            "Gradually, starting with a limited group of desktop users",
-            "By removing popular features such as overlays"
+            "The timing has nothing to do with China.",
+            "Mercor denied doing anything wrong.",
+            "The pause is apparently not about China.",
+            "Google paused work because of China."
           ],
           "answer_index": 2
-        },
-        {
-          "question": "What trade-off does Discord accept by leaving Electron?",
-          "options": [
-            "Slower development in exchange for better performance and efficiency",
-            "Higher memory use in exchange for easier updates",
-            "Fewer features in exchange for a larger download size",
-            "Less security in exchange for faster web access"
-          ],
-          "answer_index": 0
-        },
-        {
-          "question": "How does Rust help prevent bugs, according to the passage?",
-          "options": [
-            "By embedding an entire browser in every application",
-            "By allowing developers to write only web code",
-            "Through its ownership model, which prevents classes of bugs before runtime",
-            "By eliminating the need for testing and updates"
-          ],
-          "answer_index": 2
-        },
-        {
-          "question": "Why will Discord proceed incrementally with Phoenix?",
-          "options": [
-            "To avoid reproducing popular integrations and accessibility features",
-            "To test the new client carefully without destabilizing the platform or alienating users",
-            "To force users to abandon Discord on desktop computers",
-            "To delay screen sharing and voice calls indefinitely"
-          ],
-          "answer_index": 1
         }
       ]
     },
     {
-      "id": "2026-12-12-6",
-      "category": "Public Health",
-      "published": "2024-12-17",
-      "source_url": "https://www.statnews.com/2026/12/11/congress-stopgap-funding-bill-health-care/?utm_campaign=rss",
+      "id": "2026-12-12-2",
+      "category": "Tech & AI",
+      "published": "2026-12-01",
+      "source_url": "https://techcrunch.com/2026/12/12/done-obsessing-over-spotify-wrapped-meet-the-copycats/",
       "B1": {
-        "title": "B1 - Stopgap funding bill passed",
+        "title": "Done obsessing over Spotify Wrapped? Meet the copycats",
         "paragraphs_en": [
-          "After weeks of difficult talks, Congress passed a short-term funding bill on Tuesday night. The bill will keep the federal government open for three more months and prevent a government shutdown before the holidays. Leaders in both parties said they wanted to avoid closing offices and stopping important services.",
-          "The original plan was much bigger. Lawmakers from both parties had agreed on a large health care package. It included money for community health centers, new rules for drug middlemen, and help for hospitals in rural areas. Many people supported this plan, and health groups asked Congress to pass it quickly.",
-          "However, the final bill is much smaller. Some people call it a “skinny” health package. Congress chose not to pass the big plan. Instead, it extended important Medicare programs for three months. This includes telehealth services, which let patients see doctors by video or phone from home.",
-          "The bill also stops a planned cut in payments to doctors and gives more time for two hospital programs that are about to end. Supporters say the short extension is better than a shutdown, but critics say Congress still needs a longer plan for health care costs and drug prices before March."
+          "Every December, millions of music fans check Spotify Wrapped. It is a colorful report that shows your favorite songs, artists, and playlists from the past year. People love to share their results on social media. It feels fun, personal, and a little strange to see your whole year in music in just a few minutes.",
+          "In 2026, Spotify added a new feature called your Audio Twin. It is a mysterious digital copy of your music taste. The app tries to imagine what songs you might like in the future. Many users were surprised, and they talked about it online for days.",
+          "Now, other apps offer similar year-end reports. YouTube Music has Recap, and Apple Music has Replay. These tools also show your top songs and how long you listened. Amazon Music provides a report called Delivered. If you use many services, you can compare all the results.",
+          "There are also copycats outside music. Movie fans can check Letterboxd, and book fans can check Goodreads. Runners use Strava to see their Year in Sport. These reports help us remember our habits. They also show how companies want us to share more data online."
         ],
         "paragraphs_zh": [
-          "經過數週的艱難談判後，國會於週二晚間通過了一項短期撥款法案。該法案將讓聯邦政府繼續運作三個月，並避免在假期前出現政府停擺。兩黨領袖表示，他們希望避免辦公室關閉和重要服務中斷。",
-          "原來的計畫要大得多。兩黨的立法者已就一項大型醫療保健方案達成共識。其中包括為社區健康中心提供資金、針對藥品中介商的新規範，以及對農村地區醫院的援助。許多人支持這項計畫，醫療團體也呼籲國會迅速通過。",
-          "然而，最終的法案要小得多。有些人稱之為「精簡版」醫療方案。國會選擇不通過原先的大計畫。相反地，它將數項重要的 Medicare 計畫延長三個月。其中包括遠距醫療服務，讓病患可以在家中透過視訊或電話看診。",
-          "這項法案也阻止了對醫師給付的預定刪減，並為兩個即將到期的醫院計畫爭取了更多時間。支持者表示，短期的延長總比政府停擺好，但批評者則說，國會在三月之前仍需要為醫療費用和藥品價格制定更長期的計畫。"
+          "每年十二月，數百萬音樂愛好者都會查看 Spotify Wrapped。這是一份色彩繽紛的報告，顯示你過去一年最喜歡的歌曲、歌手和播放清單。人們喜歡在社群媒體上分享自己的結果。能用短短幾分鐘看到自己一整年的音樂生活，感覺有趣、個人化，又有點奇妙。",
+          "2026 年，Spotify 新增了一項名為「你的 Audio Twin（聲音分身）」的新功能。它是你音樂品味的神祕數位複製品。這個應用程式試著預測你未來可能會喜歡哪些歌曲。許多用戶感到驚訝，並在線上討論了好幾天。",
+          "現在，其他應用程式也提供類似的年終報告。YouTube Music 有 Recap，Apple Music 有 Replay。這些工具也會顯示你最喜歡的歌曲，以及你聽了多久。Amazon Music 提供一份名為 Delivered 的報告。如果你使用很多服務，你可以比較所有結果。",
+          "音樂之外也有模仿者。電影迷可以查看 Letterboxd，書迷可以查看 Goodreads。跑者使用 Strava 查看他們的「運動年回顧」。這些報告幫助我們記住自己的習慣，也顯示公司希望我們在線上分享更多資料。"
         ],
         "vocab": [
           {
-            "word": "short-term",
+            "word": "copycat",
+            "pos": "noun",
+            "meaning_zh": "模仿者；仿效他人產品的人或事物（此處指模仿 Spotify Wrapped 的其他應用程式）",
+            "example": "YouTube Music Recap is a copycat of Spotify Wrapped."
+          },
+          {
+            "word": "mysterious",
             "pos": "adjective",
-            "meaning_zh": "短期的；文中指僅三個月的",
-            "example": "The school offered a short-term course in cooking for beginners."
+            "meaning_zh": "神祕的；令人好奇、不解的（此處形容 Audio Twin 令人難以理解）",
+            "example": "Many users wanted to learn more about the mysterious Audio Twin."
           },
           {
-            "word": "funding bill",
-            "pos": "noun phrase",
-            "meaning_zh": "撥款法案（政府經費法案）",
-            "example": "Congress must pass a funding bill before the end of the month."
-          },
-          {
-            "word": "shutdown",
+            "word": "playlist",
             "pos": "noun",
-            "meaning_zh": "政府停擺（因經費不足而關閉非必要政府服務）",
-            "example": "A government shutdown can close national parks and delay public services."
+            "meaning_zh": "播放清單",
+            "example": "Spotify Wrapped shows your most-played songs in a playlist."
           },
           {
-            "word": "extend",
+            "word": "compare",
             "pos": "verb",
-            "meaning_zh": "延長（期限或計畫）",
-            "example": "The library extended the loan period for holiday books."
+            "meaning_zh": "比較",
+            "example": "You can compare your results from different music apps."
           },
           {
-            "word": "telehealth",
+            "word": "habit",
             "pos": "noun",
-            "meaning_zh": "遠距醫療（透過視訊或電話看診）",
-            "example": "Telehealth lets patients talk to a doctor online."
+            "meaning_zh": "習慣（此處指聆聽習慣）",
+            "example": "The report helps me remember my music habits."
           }
         ],
         "grammar": [
           {
-            "pattern": "will + base verb (future fact or intention)",
-            "explanation_zh": "「will + 原形動詞」用來表達未來的事實、意圖或承諾。文中 will keep 表示法案通過後將維持政府運作三個月。注意 will 後直接加原形動詞，不加 to 或 -s。"
+            "pattern": "Relative clause with that",
+            "explanation_zh": "在英文中，that 可引導關係子句，修飾前面的名詞，例如 report that shows... 表示「會顯示……的報告」。子句補充說明該名詞的內容，讓句子比簡單句更完整。翻譯時可譯為「……的報告」。"
           },
           {
-            "pattern": "defining and non-defining relative clauses with that / which",
-            "explanation_zh": "關係子句用 that 或 which 修飾前面的名詞，補充說明其特性。programs that are about to end 修飾即將結束的計畫；services, which let patients... 則補充說明遠距醫療服務。翻譯時常譯為「……的」，或拆成另一句。"
+            "pattern": "First conditional with if + present simple",
+            "explanation_zh": "if 引導條件子句，主句常用 can 表示可能發生的結果，結構為 If + 現在式, 主句 can...，意為「如果……，就可以……」。此處說明使用多個服務時可以比較結果的條件與可能性。"
           }
         ]
       },
       "B2": {
-        "title": "B2 - Senate passes stopgap bill, drops larger health package",
+        "title": "Done obsessing over Spotify Wrapped? Meet the copycats",
         "paragraphs_en": [
-          "The Senate on Tuesday passed a stopgap spending bill that will keep the federal government funded through mid-March and avert a shutdown during the holiday season. The measure, which had already cleared the House, now heads to the president for his signature. The vote ended weeks of tense negotiations, with leaders scrambling to find an agreement before federal agencies ran out of money.",
-          "What disappeared from the final deal was a much larger bipartisan health package that lawmakers had negotiated for months. That broader agreement would have extended funding for community health centers, tightened oversight of pharmacy benefit managers, and provided additional support for rural hospitals and teaching hospitals. Health policy experts said the package had rare support from both parties, but it became a casualty of last-minute disputes over unrelated spending priorities.",
-          "Instead of the comprehensive package, Congress settled for a so-called “skinny” extension of expiring Medicare programs. The bill extends telehealth flexibilities and the Hospital at Home program for three months, allowing patients to continue receiving care remotely. It also prevents a scheduled cut to physician payments and delays reductions in Medicaid payments to hospitals that serve a large number of low-income patients.",
-          "Supporters argued that a short-term extension was preferable to a shutdown or allowing popular programs to lapse. Critics, however, warned that repeatedly patching expiring programs creates uncertainty for hospitals, doctors, and patients. Lawmakers now have until March to revive the broader health negotiations, which are expected to resume in January with renewed pressure from industry groups and patient advocates before the next funding deadline arrives."
+          "If you spend too much time obsessing over Spotify Wrapped, you are not alone. Every December, the streaming giant releases a personalized summary of your listening habits, complete with your top artists, songs, genres, and the total number of minutes you spent listening. For many fans, sharing these results online has become a modern holiday ritual.",
+          "This year, Spotify attracted even more attention with a mysterious new feature known as Audio Twin. The tool creates a virtual version of the listener, analyzes years of data, and predicts which unfamiliar songs and artists might appeal to you next. Although some users found the idea impressive, others considered it unsettling to see an algorithm describe their identity so accurately. Social media was quickly filled with screenshots, jokes, and debates about whether the prediction truly understood each person's taste.",
+          "Meanwhile, rival platforms have developed their own versions. YouTube Music offers Recap, Apple Music provides Replay, and Amazon Music delivers Delivered, each highlighting listening trends in a slightly different way. Independent services such as Last.fm and Stats.fm go further by allowing users to track their habits throughout the year, not just in December.",
+          "The trend now extends beyond music. Readers can review their Year in Books on Goodreads, film fans can examine their viewing patterns on Letterboxd, and athletes can summarize their training with Strava's Year in Sport. For some people, comparing services is simply fun, yet for others it reveals how deeply technology shapes daily choices. Together, these copycats raise an enjoyable but important question: when companies know our tastes so well, how much of our identity are we willing to share?"
         ],
         "paragraphs_zh": [
-          "參議院週二通過了一項臨時撥款法案，該法案將使聯邦政府獲得資金至三月中旬，並避免在假期期間出現政府停擺。這項措施已先在眾議院通過，現將送交總統簽署。這次表決結束了數週充滿緊張氣氛的談判，期間領袖們急於在聯邦機構耗盡經費之前達成協議。",
-          "在最終協議中消失的，是一項由立法者談判數月、規模大得多的跨黨派醫療方案。那項更廣泛的協議原本會延長對社區健康中心的資助、加強對藥品福利管理商的監督，並為農村醫院與教學醫院提供額外支援。健康政策專家表示，該方案罕見地獲得兩黨支持，但它卻成為最後一刻圍繞不相關支出優先事項爭議的犧牲品。",
-          "國會捨棄了這項全面性方案，改為採納所謂「精簡版」的短期延長措施，針對即將到期的 Medicare 計畫。該法案將遠距醫療彈性措施與「醫院在家」（Hospital at Home）計畫延長三個月，讓病患能繼續以遠端方式接受照護。它也阻止了原定對醫師給付的刪減，並推遲了對服務大量低收入病患之醫院的 Medicaid 給付削減。",
-          "支持者主張，短期延長總勝過政府停擺，或讓受歡迎的計畫失效。然而，批評者警告，一再以權宜措施修補即將到期的計畫，會為醫院、醫師與病患帶來不確定性。立法者現在必須在三月前重啟更廣泛的醫療談判，預計這些談判將於一月恢復，且業界團體與病患倡議者將在下一次撥款期限到來之前帶來新的壓力。"
+          "如果你花太多時間沉迷於 Spotify Wrapped，你並不孤單。每年十二月，這家串流巨頭都會發布一份個人化的聆聽習慣摘要，其中包括你最喜歡的歌手、歌曲、音樂類型，以及你總共花了多少分鐘聆聽。對許多粉絲來說，在線上分享這些結果已成為一種現代的節日儀式。",
+          "今年，Spotify 因為一項名為 Audio Twin 的神祕新功能而吸引了更多關注。這個工具會建立一個虛擬的聆聽者分身，分析多年的資料，並預測你接下來可能喜歡哪些不熟悉的歌曲和歌手。儘管有些用戶覺得這個想法令人印象深刻，其他人則認為看到演算法如此準確地描述自己的身分令人不安。社群媒體很快被截圖、笑話，以及關於這項預測是否真的了解每個人的品味的辯論填滿。",
+          "同時，競爭對手平台也開發了自己的版本。YouTube Music 提供 Recap，Apple Music 提供 Replay，Amazon Music 提供 Delivered，每一個都以略有不同的方式呈現聆聽趨勢。Last.fm 和 Stats.fm 等獨立服務更進一步，允許用戶全年追蹤自己的習慣，而不僅僅是在十二月。",
+          "這個趨勢現在已經超越音樂。讀者可以在 Goodreads 上回顧他們的「年度書籍」，電影迷可以在 Letterboxd 上檢視他們的觀影模式，運動員則可以用 Strava 的「運動年回顧」總結他們的訓練。對某些人來說，比較不同服務純粹是為了好玩，但對其他人來說，它揭示了科技如何深刻地塑造日常選擇。這些模仿者共同提出一個有趣但重要的問題：當公司如此了解我們的品味時，我們願意分享多少自己的身分認同？"
         ],
         "vocab": [
           {
-            "word": "stopgap",
-            "pos": "adjective / noun",
-            "meaning_zh": "臨時的；權宜措施（文中指短期應急法案）",
-            "example": "The city built a stopgap bridge while the main bridge was repaired."
+            "word": "obsess over",
+            "pos": "verb phrase",
+            "meaning_zh": "過度沉迷於；對……著迷（此處指不斷想著、查看 Spotify Wrapped）",
+            "example": "Do not obsess over your listening minutes all year."
           },
           {
-            "word": "avert",
-            "pos": "verb",
-            "meaning_zh": "避免、防止（壞事發生）",
-            "example": "Quick action by firefighters averted a serious disaster."
-          },
-          {
-            "word": "bipartisan",
+            "word": "personalized",
             "pos": "adjective",
-            "meaning_zh": "跨黨派的；兩黨共同支持的",
-            "example": "The bipartisan bill received support from Democrats and Republicans."
+            "meaning_zh": "個人化的；根據個人資料量身打造的",
+            "example": "Wrapped is a personalized summary made just for you."
           },
           {
-            "word": "oversight",
+            "word": "algorithm",
             "pos": "noun",
-            "meaning_zh": "監督、監管",
-            "example": "New oversight rules require hospitals to report their prices clearly."
+            "meaning_zh": "演算法（用來分析資料並預測偏好的電腦程式邏輯）",
+            "example": "Spotify's algorithm tries to predict your future taste."
           },
           {
-            "word": "lapse",
+            "word": "unsettling",
+            "pos": "adjective",
+            "meaning_zh": "令人不安的；讓人不自在的",
+            "example": "It was unsettling to see how well the app knew me."
+          },
+          {
+            "word": "track",
             "pos": "verb",
-            "meaning_zh": "（計畫或授權）到期失效",
-            "example": "If Congress does nothing, the program will lapse next month."
+            "meaning_zh": "追蹤；持續記錄（此處指全年記錄聆聽習慣）",
+            "example": "Last.fm can track your music habits throughout the year."
           }
         ],
         "grammar": [
           {
-            "pattern": "past perfect: had + past participle",
-            "explanation_zh": "過去完成式「had + 過去分詞」表示在過去某一時間點之前已完成的動作，比一般過去式更早。文中 had already cleared 表示法案在送交總統之前已先在眾議院通過；had negotiated 則表示談判在最後協議形成之前已進行數月。"
+            "pattern": "Present perfect for recent change or development",
+            "explanation_zh": "現在完成式 have/has + 過去分詞表示過去發生並影響現在的狀態或變化，例如 has become 表示「已經成為」、have developed 表示「已經開發出」。它強調結果對現在的重要性，不只說明過去的一次動作。"
           },
           {
-            "pattern": "would have + past participle (counterfactual past)",
-            "explanation_zh": "「would have + 過去分詞」表示與過去事實相反的假設，意為「本來會……但實際上沒有」。文中 would have extended... 指原本的大方案若通過，本來會延長社區健康中心的經費，但最後被刪除了。"
+            "pattern": "Concessive clause with although",
+            "explanation_zh": "although 意為「儘管」，用於引導讓步子句，先提出一種情況，再以主句表達相反或不同的看法，例如儘管有些人覺得印象深刻，另一些人卻感到不安。翻譯時可譯為「儘管……，但是……」。"
           }
         ]
       },
       "C1": {
-        "title": "C1 - Congress enacts stopgap measure with minimalist health extension",
+        "title": "Done obsessing over Spotify Wrapped? Meet the copycats",
         "paragraphs_en": [
-          "Congress on Tuesday night enacted a stopgap appropriations measure that averts a federal government shutdown and maintains funding through mid-March, following days of protracted and often opaque negotiations. The bill, which passed the Senate after clearing the House earlier in the day, largely preserves the status quo. For health policy observers, however, the more consequential development was what the legislation conspicuously omitted: a sweeping bipartisan package negotiated over several months.",
-          "The discarded agreement would have delivered substantial reforms across multiple sectors. It proposed extending mandatory funding for community health centers—a lifeline for underserved populations—while imposing new transparency requirements and restrictions on pharmacy benefit managers, whose opaque pricing practices have drawn bipartisan scrutiny. It also included provisions to bolster rural hospitals, which operate on precarious margins, and to address site-neutral payment disparities that distort incentives for where care is delivered.",
-          "In its place, lawmakers opted for a deliberately minimalist “skinny” bill focused exclusively on preventing disruptions to expiring programs. The legislation extends pandemic-era telehealth flexibilities and the Acute Hospital Care at Home waiver for three months, averting abrupt curtailments to remote care. Crucially, it also forestalls a statutorily mandated reduction in physician reimbursement under Medicare and defers planned Medicaid cuts affecting safety-net hospitals, thereby providing temporary financial relief to providers already strained by workforce shortages and inflationary pressures.",
-          "Proponents contend that the abbreviated extension, while suboptimal, is preferable to a lapse in funding or politically fraught brinkmanship that could jeopardize patient access. Detractors counter that Congress's reliance on serial stopgaps perpetuates regulatory uncertainty, impedes long-term planning, and postpones structural reforms to drug pricing and hospital payments. With the next deadline looming in March, negotiators are expected to revive talks in January, under mounting pressure from provider groups, insurers, and patient advocates who argue that incremental patches are no longer a sustainable substitute for comprehensive legislation that stakeholders have sought for much of the current congressional session despite repeated assurances from leadership."
+          "By early December, the annual ritual is already under way: millions of Spotify users open their Wrapped summaries, scrutinize their listening statistics with a mixture of pride and disbelief, and promptly broadcast the results across social media. Ostensibly a marketing triumph, Wrapped has evolved into something far more culturally significant—a personalized archive that transforms opaque behavioral data into a vivid narrative about identity, taste, and the passage of time in an age of algorithmic self-knowledge.",
+          "The 2026 edition, however, pushed the concept into uncannier territory with the introduction of Audio Twin, a mysterious digital counterpart constructed from years of streaming history. Rather than merely reporting what users have heard, the feature purports to model who they are and, more provocatively, who they might become. It recommends unfamiliar artists aligned with latent preferences, prompting some listeners to marvel at its precision while others recoil at the sensation of being known, perhaps too well, by a machine.",
+          "Spotify is by no means alone in capitalizing on this impulse. YouTube Music's Recap, Apple Music Replay, and Amazon Music Delivered each distill listening behavior into shareable highlights, albeit with differing emphases and aesthetics. Third-party ecosystems such as Last.fm and Stats.fm extend the logic further, offering continuous analytics for devotees who regard music consumption as data to be interrogated year-round, rather than a seasonal celebration.",
+          "Moreover, the copycat phenomenon now transcends music altogether. Goodreads synthesizes a Year in Books, Letterboxd charts cinematic habits, and Strava compiles a Year in Sport, each transforming everyday activity into a quantified self-portrait. Collectively, these services compel us to confront an ambivalent reality: while the summaries are entertaining and often remarkably accurate, they also normalize the continuous extraction of intimate behavioral data, monetized through engagement, prediction, and, ultimately, influence over future choices. If Wrapped fatigue has set in, alternatives abound; if curiosity prevails, the invitation is to compare, reflect, and ask what our data reveals—and what it quietly conceals."
         ],
         "paragraphs_zh": [
-          "國會於週二晚間通過一項臨時撥款措施，避免聯邦政府停擺，並維持資金至三月中旬，此前經歷了數日漫長且往往不透明的談判。該法案在稍早通過眾議院後獲得參議院通過，大致維持現狀。然而，對健康政策觀察者而言，更具影響力的發展是該立法明顯遺漏的內容：一項歷經數月談判的全面性跨黨派方案。",
-          "被捨棄的協議原本會在多個領域帶來重大改革。它提議延長對社區健康中心的法定強制性資助——這是服務未被充分滿足族群的生命線——同時對藥品福利管理商施加新的透明度要求與限制；這些管理商不透明的定價做法已引發跨黨派審查。它還包括支持農村醫院的條款，這些醫院在脆弱的財務邊際中運作，並處理場地中立給付差異，這些差異扭曲了照護提供地點的誘因。",
-          "取而代之的是，立法者選擇了一項刻意精簡的「skinny」法案，專注於防止即將到期計畫中斷。該立法將疫情期間的遠距醫療彈性措施與「急性醫院居家照護」豁免延長三個月，避免遠端照護突然縮減。關鍵的是，它也阻止了 Medicare 法定要求之醫師給付削減，並推遲了影響安全網醫院的 Medicaid 削減計畫，從而為已因人力短缺與通膨壓力而吃緊的醫療提供者帶來暫時性的財務緩解。",
-          "支持者主張，雖然這項簡化版延長並非理想，但勝過資金中斷或可能危及病患就醫管道的政治對峙。批評者則反駁，國會依賴一連串臨時措施，助長了監管不確定性，阻礙長期規劃，並推遲了藥品定價與醫院給付的結構性改革。由於下一個期限迫近至三月，談判者預計將於一月重啟談判；醫療提供者團體、保險公司與病患倡議者正施加日益增大的壓力，主張漸進式的權宜修補已不再是全面立法的可行替代，儘管領導層已多次保證，利益相關者已在本次國會會期的大部分時間裡尋求這樣的立法。"
+          "到十二月初，一年一度的儀式已經展開：數百萬 Spotify 用戶打開他們的 Wrapped 摘要，以一種混合著自豪與難以置信的心情仔細檢視自己的聆聽統計，並立即在社群媒體上發布結果。表面上看，Wrapped 是一場行銷勝利，但它已演變成更具文化意義的事物——一份個人化的檔案，將不透明的行為資料轉化為關於身分、品味與時間流逝的生動敘事，在這個演算法自我認知的時代尤為如此。",
+          "然而，2026 年的版本隨著 Audio Twin 的推出，將這個概念推向更令人不安的領域。Audio Twin 是由多年串流歷史所建構出的神祕數位分身。它不僅僅報告用戶聽過什麼，更聲稱要建立模型來描繪他們是誰，甚至更具挑釁性地，描繪他們可能成為誰。它推薦符合潛在偏好的不熟悉歌手，讓一些聆聽者驚嘆其準確性，同時讓其他人對被機器如此了解——或許是了解得太過透徹——的感覺感到退縮。",
+          "Spotify 絕不是唯一利用這種衝動的服務。YouTube Music 的 Recap、Apple Music Replay 和 Amazon Music Delivered 都將聆聽行為提煉成可分享的亮點，儘管強調和美學各不相同。Last.fm 和 Stats.fm 等第三方生態系統則更進一步，為那些將音樂消費視為全年都值得探究的資料，而非季節性慶祝的愛好者，提供持續的分析。",
+          "此外，這種模仿現象現在已完全超越音樂。Goodreads 製作「年度書籍」摘要，Letterboxd 圖表呈現電影習慣，Strava 則彙編「運動年回顧」，每一個都將日常活動轉化為量化的自我肖像。這些服務共同迫使我們面對一個矛盾的現實：雖然這些摘要既有趣又往往驚人地準確，但它們也使持續提取親密的行為資料正常化，而這些資料最終透過參與與預測而變現，並深遠影響未來的選擇。如果 Wrapped 疲勞已經出現，替代方案比比皆是；如果好奇心占上風，邀請就在於比較、反思，並追問我們的資料揭示了什麼——以及它悄悄隱藏了什麼。"
         ],
         "vocab": [
           {
-            "word": "appropriations",
-            "pos": "noun (plural)",
-            "meaning_zh": "撥款；歲出授權（美國國會對聯邦支出的核准金額）",
-            "example": "The appropriations committee debated the health budget for weeks."
-          },
-          {
-            "word": "status quo",
-            "pos": "noun phrase",
-            "meaning_zh": "現狀；既有狀態",
-            "example": "The temporary law mostly preserves the status quo until March."
-          },
-          {
-            "word": "site-neutral payment",
-            "pos": "noun phrase",
-            "meaning_zh": "場地中立給付（同一服務不論地點，給付相同）",
-            "example": "Supporters of site-neutral payment argue it would lower costs for identical outpatient services."
-          },
-          {
-            "word": "forestall",
+            "word": "scrutinize",
             "pos": "verb",
-            "meaning_zh": "預先阻止、防止（使事情無法發生）",
-            "example": "The emergency extension forestalled a cut in physician reimbursement."
+            "meaning_zh": "仔細檢視；仔細審視（此處指仔細看自己的聆聽統計）",
+            "example": "Fans scrutinize every statistic in their Wrapped summary."
           },
           {
-            "word": "brinkmanship",
+            "word": "counterpart",
             "pos": "noun",
-            "meaning_zh": "懸崖邊緣策略（以極端對抗逼迫對方妥協的政治手法）",
-            "example": "After months of brinkmanship, lawmakers finally agreed to a temporary deal."
+            "meaning_zh": "對應事物；分身（此處指 Audio Twin 這個數位分身）",
+            "example": "Audio Twin is a digital counterpart built from your listening history."
+          },
+          {
+            "word": "latent",
+            "pos": "adjective",
+            "meaning_zh": "潛在的；尚未明顯表現的",
+            "example": "The feature recommends artists aligned with your latent preferences."
+          },
+          {
+            "word": "transcend",
+            "pos": "verb",
+            "meaning_zh": "超越；超出……範圍",
+            "example": "The copycat phenomenon now transcends music altogether."
+          },
+          {
+            "word": "ambivalent",
+            "pos": "adjective",
+            "meaning_zh": "矛盾的；又喜歡又不安的",
+            "example": "Users feel ambivalent about how much data apps collect."
           }
         ],
         "grammar": [
           {
-            "pattern": "nominal wh-clause with what (what + subject + verb)",
-            "explanation_zh": "what 引導的名詞子句可以作主詞、受詞或主詞補語，意思相當於「……的事物／內容」。文中 was what the legislation conspicuously omitted 意為「是立法明顯遺漏的內容」，是正式書面語常見的強調結構，能避免重複使用抽象名詞。"
+            "pattern": "Participial clauses as post-modifiers",
+            "explanation_zh": "分詞短語可置於名詞之後，作為省略關係代詞的修飾語，例如 constructed from years of streaming history 修飾 counterpart，transforming everyday activity 修飾 services 前的 each。閱讀時先找到被修飾的名詞，再理解分詞所補充的動作或狀態，能幫助拆解長句。"
           },
           {
-            "pattern": "participial clause of result with thereby + -ing",
-            "explanation_zh": "分詞片語可表示主要動作所導致的結果或伴隨狀態。thereby providing... 意為「從而提供了……」，主語與主要子句相同而省略。翻譯時通常譯為「因此……」或「從而……」，使長句更緊密，是 C1 學術與新聞寫作的常見手法。"
+            "pattern": "Concessive contrast with while and rather than",
+            "explanation_zh": "while 可引導讓步子句表示「雖然……」，rather than 則表示「而不是……」，兩者都用來建立對比。第一種強調儘管有娛樂性，仍有隱憂；第二種用於指出功能不只是報告過去，而是進一步建模身分。理解這些連接詞能看清作者的評價立場。"
           }
         ]
       },
       "quiz": [
         {
-          "question": "What did Congress pass?",
+          "question": "What does Spotify Wrapped show users?",
           "options": [
-            "A permanent law to reform the whole health care system",
-            "A short-term bill to keep the government open for three months",
-            "A bill to close the federal government during the holidays",
-            "A bill to increase payments for all doctors permanently"
+            "Only movie recommendations from the past year",
+            "Favorite songs, artists, and playlists from the past year",
+            "The weather in December",
+            "How to create a new playlist"
           ],
           "answer_index": 1
         },
         {
-          "question": "Why do people call the final health package “skinny”?",
+          "question": "What is Audio Twin?",
           "options": [
-            "Because hospitals will receive less food money",
-            "Because doctors will work fewer hours",
-            "Because it is much smaller than the original large plan",
-            "Because it focuses only on rural hospitals"
+            "A song by a famous artist",
+            "A phone made by Spotify",
+            "A mysterious digital copy of your music taste",
+            "A concert ticket for December"
           ],
           "answer_index": 2
         },
         {
-          "question": "What does the bill do about Medicare programs?",
+          "question": "According to the article, which app is for runners?",
           "options": [
-            "It ends telehealth services immediately",
-            "It extends them for three months, including telehealth",
-            "It cuts doctor payments starting next week",
-            "It gives them permanent funding with no deadline"
-          ],
-          "answer_index": 1
-        },
-        {
-          "question": "How long will the stopgap bill keep the federal government funded? [B2]",
-          "options": [
-            "Through the next election",
-            "For one year",
-            "Through mid-March",
-            "Until the end of the holiday season only"
-          ],
-          "answer_index": 2
-        },
-        {
-          "question": "What was removed from the final deal? [B2]",
-          "options": [
-            "All Medicare programs",
-            "A larger bipartisan health package, including oversight of pharmacy benefit managers",
-            "Funding for the House of Representatives",
-            "Telehealth services for patients at home"
-          ],
-          "answer_index": 1
-        },
-        {
-          "question": "Why are critics concerned about the short-term extension? [B2]",
-          "options": [
-            "It gives doctors too much money",
-            "It will immediately close rural hospitals",
-            "Patients will lose all remote care tomorrow",
-            "Repeated short patches create uncertainty for hospitals, doctors, and patients"
+            "Goodreads",
+            "Letterboxd",
+            "YouTube Music",
+            "Strava"
           ],
           "answer_index": 3
-        },
-        {
-          "question": "Why is the omission of the bipartisan package described as consequential? [C1]",
-          "options": [
-            "Because the package had been negotiated for months and would have enacted substantial reforms across several sectors",
-            "Because the Senate failed to vote on any health legislation",
-            "Because hospitals requested that Congress not pass new rules",
-            "Because the package focused exclusively on telehealth flexibilities"
-          ],
-          "answer_index": 0
-        },
-        {
-          "question": "What concern about pharmacy benefit managers is implied? [C1]",
-          "options": [
-            "They provide too much transparency in drug pricing",
-            "Their opaque pricing practices have drawn scrutiny and prompted proposed restrictions",
-            "They operate only in rural hospitals",
-            "They are protected under site-neutral payment rules"
-          ],
-          "answer_index": 1
-        },
-        {
-          "question": "What is the critics’ main argument against repeated stopgap measures? [C1]",
-          "options": [
-            "They permanently solve drug pricing reform",
-            "They immediately increase physician reimbursement under Medicare",
-            "They perpetuate uncertainty, impede long-term planning, and postpone structural reforms",
-            "They guarantee comprehensive legislation by January"
-          ],
-          "answer_index": 2
         }
       ]
     },
     {
       "id": "2026-12-12-7",
       "category": "Public Health",
-      "published": "2026-02-28",
-      "source_url": "https://www.statnews.com/2026/12/11/cdc-measles-death-count-now-matches-states/?utm_campaign=rss",
-      "B1": {
-        "title": "CDC measles death tally now matches what's been reported by states",
-        "paragraphs_en": [
-          "On Friday, the CDC announced an important change. It said it would now count all deaths connected with measles that state health departments had reported. In the past, some deaths were not included in the national total.",
-          "Health experts had criticized the old policy for a long time. They said it made the death toll look smaller than it really was. When people died from problems caused by measles, the CDC sometimes did not record those deaths as measles deaths.",
-          "State officials said their numbers were correct because they had investigated each death carefully. Now, the CDC total will be the same as the totals reported by the states. This will give the public a clearer picture of the outbreak.",
-          "Measles spreads easily and can cause pneumonia, brain swelling, and death, especially in young children. Doctors say vaccination is the best way to protect people. Experts say accurate numbers help leaders make better decisions and protect more people."
-        ],
-        "paragraphs_zh": [
-          "星期五，疾病管制局宣布了一項重要改變。它表示，現在將把各州衛生部門報告的所有與麻疹相關的死亡個案都計入。在過去，有些死亡個案並沒有被納入全國總數。",
-          "健康專家長期以來一直批評舊政策。他們說，這讓死亡人數看起來比實際上少。當人們死於麻疹所引起的問題時，CDC 有時不會把這些死亡記錄為麻疹死亡個案。",
-          "州政府官員說他們的數字是正確的，因為他們已經仔細調查了每一起死亡個案。現在，CDC 的總數將與各州報告的總數相同。這將讓大眾更清楚地了解疫情情況。",
-          "麻疹很容易傳播，可能導致肺炎、腦部腫脹和死亡，特別是在年幼兒童身上。醫生說，接種疫苗是保護人們的最好方法。專家說，準確的數字能幫助領導者做出更好的決策，並保護更多人。"
-        ],
-        "vocab": [
-          {
-            "word": "connected with",
-            "pos": "adjective phrase",
-            "meaning_zh": "adj. 與……有關的；與……相關的（此處指與麻疹有關的死亡）",
-            "example": "Smoking is connected with many serious diseases."
-          },
-          {
-            "word": "match",
-            "pos": "verb",
-            "meaning_zh": "v. 相同；一致；相符（此處指與各州報告的數字一致）",
-            "example": "The official numbers did not match the numbers from the states."
-          },
-          {
-            "word": "criticize",
-            "pos": "verb",
-            "meaning_zh": "v. 批評；指責（此處指專家批評舊政策）",
-            "example": "The reporter criticized the official report in the newspaper."
-          },
-          {
-            "word": "pneumonia",
-            "pos": "noun",
-            "meaning_zh": "n. 肺炎（麻疹可能引起的嚴重併發症之一）",
-            "example": "The children were given the vaccine to prevent pneumonia."
-          },
-          {
-            "word": "vaccination",
-            "pos": "noun",
-            "meaning_zh": "n. 疫苗接種；接種疫苗",
-            "example": "Vaccination helps protect children from measles."
-          }
-        ],
-        "grammar": [
-          {
-            "pattern": "had + past participle (past perfect)",
-            "explanation_zh": "「had + 過去分詞」表示在過去某個時間點之前已經發生或完成的動作。文中 had criticized 表示專家在 CDC 改變政策之前，就已經對舊政策提出批評。學習時要注意它和一般過去式的差別：一般過去式只說過去發生的事，完成時則強調那件事發生在另一個過去事件之前。"
-          }
-        ]
-      },
-      "B2": {
-        "title": "CDC measles death tally now matches what's been reported by states",
-        "paragraphs_en": [
-          "On Friday, the Centers for Disease Control and Prevention said its national measles death count would now match the figures reported by state health departments. The decision ends a controversial counting policy that public health experts had criticized for undercounting deaths.",
-          "Under the old approach, the CDC used stricter standards to decide whether measles had directly caused a death. Therefore, deaths involving complications such as pneumonia or brain inflammation were sometimes left out, even when state investigators had concluded that measles played a role.",
-          "State health departments welcomed the change. They said their classifications were based on medical records, laboratory results, and interviews with families. By accepting those reports, the CDC will give a more complete picture of the disease, especially for young children and people with weak immune systems.",
-          "Measles spreads very easily, and even a small number of deaths can show that vaccination rates are falling. Experts say accurate data helps direct vaccines, staff, and money to communities with the highest risk. The CDC has not fully explained why it changed the policy now, but officials said consistency is the priority."
-        ],
-        "paragraphs_zh": [
-          "星期五，美國疾病控制與預防中心表示，其全國麻疹死亡人數現在將與各州衛生部門報告的數字一致。這項決定終結了一項備受爭議的計數政策，公共衛生專家過去一直批評該政策低估了死亡人數。",
-          "在舊作法下，美國疾病控制與預防中心使用更嚴格的標準，判斷麻疹是否直接導致死亡。因此，有些涉及肺炎或腦炎等併發症的死亡個案被排除在外，即使州調查人員已認定麻疹在其中扮演了角色。",
-          "各州衛生部門歡迎這一改變。他們表示，其歸類是根據醫療紀錄、實驗室結果，以及與家屬的訪談。藉由接受這些報告，疾病控制與預防中心將能更完整呈現這種疾病的情況，特別是對幼童與免疫系統較弱的人而言。",
-          "麻疹傳播力非常強，即使只有少數死亡個案，也能顯示疫苗接種率正在下降。專家表示，準確的資料有助於將疫苗、人力與經費引導至風險最高的社區。疾病控制與預防中心尚未完全解釋為何現在改變政策，但官員表示，保持一致性是首要考量。"
-        ],
-        "vocab": [
-          {
-            "word": "controversial",
-            "pos": "adjective",
-            "meaning_zh": "adj. 有爭議的；引發爭論的（此處指計數政策）",
-            "example": "The policy was controversial because many experts disagreed with it."
-          },
-          {
-            "word": "undercount",
-            "pos": "verb",
-            "meaning_zh": "v. 低估（此處指低估死亡總數）",
-            "example": "The old system undercounted the number of flu deaths in the country."
-          },
-          {
-            "word": "criteria",
-            "pos": "noun",
-            "meaning_zh": "n. 標準；判定準則（此處指判定死亡是否由麻疹直接造成的標準）",
-            "example": "The hospital used strict criteria to decide if a patient had measles."
-          },
-          {
-            "word": "complications",
-            "pos": "noun",
-            "meaning_zh": "n. 併發症（疾病引起的不良後果）",
-            "example": "Pneumonia is one of the complications that can follow measles."
-          },
-          {
-            "word": "vulnerable",
-            "pos": "adjective",
-            "meaning_zh": "adj. 易受傷害的；脆弱的（此處指容易受疾病影響的人）",
-            "example": "Young children are vulnerable to serious diseases like measles."
-          }
-        ],
-        "grammar": [
-          {
-            "pattern": "had + past participle (past perfect)",
-            "explanation_zh": "「had + 過去分詞」表示在過去某個時間點之前已經完成的事情。文中 had determined 表示州調查人員在得出結論之前，就已經確定那些死亡與麻疹有關。"
-          },
-          {
-            "pattern": "be + past participle (passive voice)",
-            "explanation_zh": "被動語態由 be 動詞 + 過去分詞組成，強調動作的承受者而非執行者。文中 were sometimes excluded、was directly caused 都使用被動語態，避免直接說明是哪個機構排除或判定這些死亡。"
-          }
-        ]
-      },
-      "C1": {
-        "title": "CDC measles death tally now matches what's been reported by states",
-        "paragraphs_en": [
-          "The Centers for Disease Control and Prevention formally aligned its national measles mortality tally on Friday with the totals compiled by state health departments, thereby abandoning a counting methodology that epidemiologists and infectious-disease specialists had long criticized as artificially deflating the death toll. The reversal, announced without extensive public justification, represents a significant recalibration of federal surveillance and underscores the tension between centralized reporting standards and locally verified case investigations.",
-          "Under the prior framework, federal officials reportedly applied a narrower evidentiary threshold for attributing mortality to measles itself, rather than to secondary complications such as pneumonia, acute respiratory distress, or encephalitis. Consequently, individuals whose deaths state investigators had classified as measles-associated—following chart reviews, laboratory confirmation, and discussions with treating physicians—were sometimes omitted from the CDC's figures. Critics contended that this discrepancy eroded public trust and distorted assessments of outbreak severity, vaccination gaps, and the comparative effectiveness of prevention campaigns.",
-          "State officials have consistently defended their determinations, arguing that local epidemiologists possess contextual knowledge unavailable to federal analysts reviewing summarized data at a distance. They maintain that accepting state classifications does not entail abandoning scientific rigor; rather, it leverages ground-level verification to produce a more epidemiologically coherent dataset. By harmonizing its methodology with state reports, the CDC should be better positioned to identify geographic clusters, allocate scarce immunization resources, and evaluate whether declining coverage is translating into preventable hospitalizations and deaths.",
-          "Nevertheless, questions persist regarding transparency and institutional accountability. Although the agency has framed consistency as its primary objective, it has offered limited explanation for why the narrower methodology was adopted or why it was revised now. Public health scholars note that surveillance definitions are never politically neutral: they shape resource allocation, media narratives, and perceptions of risk. In a period marked by resurgent vaccine hesitancy, aligning federal and state tallies may restore credibility, yet it will not by itself resolve underlying challenges of access, misinformation, and immunization rates that sustain transmission."
-        ],
-        "paragraphs_zh": [
-          "美國疾病控制與預防中心星期五正式將其全國麻疹死亡統計與各州衛生部門彙編的總數對齊，藉此放棄了流行病學家與傳染病專家長期批評的一種計數方法，因為該方法人為壓低了死亡人數。這項未經充分公開說明便宣布的轉變，代表聯邦監測體系出現重大重新校準，也突顯中央報告標準與地方驗證病例調查之間的緊張關係。",
-          "在先前的架構下，聯邦官員據稱採取更為狹窄的證據門檻，將死亡歸因於麻疹本身，而非歸因於肺炎、急性呼吸窘迫或腦炎等次要併發症。因此，州調查人員在查閱病歷、確認實驗室檢測結果並與主治醫師討論後，已將其歸類為與麻疹相關死亡的個案，有時仍未被列入疾病控制與預防中心的數字。批評者主張，這種落差侵蝕了公眾信任，並扭曲了對疫情嚴重程度、疫苗接種缺口與預防活動相對成效的評估。",
-          "州政府官員一貫為其判定辯護，認為地方流行病學家掌握著聯邦分析人員在遠端審查彙總資料時無法獲得的情境知識。他們主張，接受州的分類並不意味著放棄科學嚴謹性；相反地，這能利用第一線驗證，產生在流行病學上更一致的資料集。透過使其方法與州報告一致，疾病控制與預防中心將更能辨識地理群聚、分配稀缺的免疫資源，並評估接種涵蓋率下降是否正轉化為可預防的住院與死亡。",
-          "然而，關於透明度與機構問責的問題仍未消失。儘管該機構將一致性定位為首要目標，卻對為何最初採用較狹窄的方法，或為何此刻修訂，僅提供有限說明。公共衛生學者指出，監測定義從不是政治中立的：它們塑造資源分配、媒體敘事與公眾對風險的認知。在疫苗猶豫再度升高之際，對齊聯邦與州的統計或許能恢復公信力，卻本身無法解決持續助長傳播的醫療可近性、誤資訊與免疫率等根本挑戰。"
-        ],
-        "vocab": [
-          {
-            "word": "mortality tally",
-            "pos": "noun phrase",
-            "meaning_zh": "n. 死亡統計；死亡總數（此處指全國麻疹死亡人數的統計）",
-            "example": "The preliminary mortality tally was later revised after states submitted additional records."
-          },
-          {
-            "word": "methodology",
-            "pos": "noun",
-            "meaning_zh": "n. 方法論；方法體系（此處指判定死亡歸因的計數方法）",
-            "example": "A flawed methodology can undermine confidence in official data."
-          },
-          {
-            "word": "surveillance",
-            "pos": "noun",
-            "meaning_zh": "n. 監測；監視系統（此處指公共衛生疾病監測）",
-            "example": "Effective disease surveillance depends on timely and consistent reporting."
-          },
-          {
-            "word": "discrepancy",
-            "pos": "noun",
-            "meaning_zh": "n. 歧異；落差（此處指聯邦與州數字之間的不一致）",
-            "example": "The discrepancy between federal and state data raised questions about transparency."
-          },
-          {
-            "word": "harmonize",
-            "pos": "verb",
-            "meaning_zh": "v. 使一致；協調（此處指使 CDC 方法與州報告一致）",
-            "example": "Officials moved to harmonize reporting standards across jurisdictions."
-          }
-        ],
-        "grammar": [
-          {
-            "pattern": "had + past participle (past perfect)",
-            "explanation_zh": "過去完成式用於表示在過去某個時間點以前已發生的動作。文中 had criticized、had classified、had determined 都指出這些事件發生在 CDC 修改方法之前，因此不只是單純的過去敘述。"
-          },
-          {
-            "pattern": "be + past participle (passive voice)",
-            "explanation_zh": "be 動詞加過去分詞構成被動語態，常用於正式新聞與學術寫作，強調動作本身或結果，而非行為者。文中 were sometimes omitted、were based、was adopted 等被動形式，讓焦點放在資料、判定與政策本身。"
-          }
-        ]
-      },
-      "quiz": [
-        {
-          "question": "What did the CDC change on Friday?",
-          "options": [
-            "It stopped reporting measles deaths to the states.",
-            "It decided to count all measles deaths reported by state health departments.",
-            "It asked states to stop investigating deaths.",
-            "It created a new vaccine for measles."
-          ],
-          "answer_index": 1
-        },
-        {
-          "question": "Why did health experts criticize the old policy?",
-          "options": [
-            "It made vaccine shots too expensive.",
-            "It counted too many deaths from other diseases.",
-            "It made the number of measles deaths look smaller than it really was.",
-            "It forced hospitals to close during the outbreak."
-          ],
-          "answer_index": 2
-        },
-        {
-          "question": "According to the passage, what is the best way to prevent measles?",
-          "options": [
-            "Vaccination",
-            "Checking medical records",
-            "Counting deaths more carefully",
-            "Avoiding public health reports"
-          ],
-          "answer_index": 0
-        }
-      ]
-    },
-    {
-      "id": "2026-12-12-8",
-      "category": "Public Health",
-      "published": "2026-01-27",
-      "source_url": "https://www.statnews.com/2026/12/11/biotech-news-nih-will-study-ozempic-as-long-covid-treatment/?utm_campaign=rss",
+      "published": "2024-12-01",
+      "source_url": "https://www.statnews.com/2026/12/12/beam-therapeutics-crispr-therapy-sickle-cell-disease/?utm_campaign=rss",
       "B1": {
         "title": "B1",
         "paragraphs_en": [
-          "The National Institutes of Health (NIH) in the United States is planning a new study. Doctors will test whether Ozempic can help people with long Covid. Ozempic is a well-known medicine made by the Danish company Novo Nordisk. Many people know it as a drug for type 2 diabetes. It is also used for weight loss under a different name.",
-          "The active ingredient in Ozempic is called semaglutide. It belongs to a group of medicines called GLP-1 drugs. These drugs were first made to control blood sugar. However, scientists now think they may also reduce inflammation in the body. Some people with long Covid may have inflammation that does not go away.",
-          "Long Covid can cause many problems, such as tiredness, pain, and problems with thinking. There is still no clear cure for it. Because of this, researchers are looking for medicines that already exist. Testing an old medicine in a new way may be faster and safer. The study will check if semaglutide is safe for these patients and if it really helps their symptoms.",
-          "The results may take some time. If the drug works, it could give new hope to millions of people. But doctors say more research is still needed before it can be used for long Covid."
+          "Beam Therapeutics has reported strong results from a key study of its new CRISPR therapy for sickle cell disease. The treatment is given only once. In the study, it stopped episodes of severe pain in patients. These painful episodes, called vaso-occlusive crises, are a major problem for people with this disease.",
+          "The therapy, called BEAM-101, works by editing DNA inside blood stem cells taken from the patient. Scientists remove the cells, change them in a laboratory, and then put them back into the body. The edited cells make healthy fetal hemoglobin, a type of protein in red blood cells that helps carry oxygen.",
+          "Doctors said the results were encouraging. Patients in the study did not have severe pain episodes after receiving the treatment. They also did not show serious side effects linked to the therapy. However, the study included only a small number of patients, and scientists need to follow them for a longer time.",
+          "If future results stay positive, the therapy could help many people around the world. Sickle cell disease affects millions of people and can cause pain, organ damage, and early death. Beam Therapeutics plans to continue the study and share more data with regulators. For patients and families, the news brings new hope."
         ],
         "paragraphs_zh": [
-          "美國國家衛生研究院（NIH）正計畫進行一項新研究。醫師將測試 Ozempic 是否能幫助長新冠患者。Ozempic 是丹麥公司 Novo Nordisk 生產的知名藥物。許多人知道它是治療第二型糖尿病的藥物。它也以不同的名稱用於減重。",
-          "Ozempic 的有效成分稱為 semaglutide。它屬於一類稱為 GLP-1 藥物的藥物。這些藥物最初是為了控制血糖而開發。然而，科學家現在認為它們也可能減少身體的發炎。有些長新冠患者可能有不會消退的發炎。",
-          "長新冠可能造成許多問題，例如疲倦、疼痛和思考困難。目前仍沒有明確的治癒方法。因此，研究人員正在尋找已經存在的藥物。以新的方式測試舊藥物，可能更快也更安全。該研究將檢視 semaglutide 對這些患者是否安全，以及是否真的能改善他們的症狀。",
-          "結果可能需要一段時間。如果這種藥物有效，可能為數百萬人帶來新希望。但醫師表示，在它能夠用於長新冠之前，仍需要更多研究。"
+          "Beam Therapeutics 發表了其新型 CRISPR 療法治療鐮狀細胞疾病的關鍵研究的強勁成果。該療法只需接受一次。在研究中，它使患者的嚴重疼痛發作停止。這些疼痛發作被稱為血管阻塞性危象，是這種疾病患者的一個主要問題。",
+          "這個被稱為 BEAM-101 的療法，是透過編輯取自患者的血液幹細胞內部的 DNA 來運作。科學家取出細胞，在實驗室中改變它們，然後將它們放回體內。經過編輯的細胞會製造健康的胎兒血紅蛋白，這是一種位於紅血球內、能幫助輸送氧氣的蛋白質。",
+          "醫生表示，這些結果令人鼓舞。研究中的患者在接受治療後並未出現嚴重的疼痛發作。他們也沒有出現與該療法相關的嚴重副作用。然而，這項研究只包含少數患者，科學家需要追蹤他們更長的時間。",
+          "如果未來的結果保持正面，這種療法可能幫助世界上的許多人。鐮狀細胞疾病影響數百萬人，並可能造成疼痛、器官損傷和早逝。Beam Therapeutics 計劃繼續進行這項研究，並與監管機構分享更多數據。對患者和家屬而言，這則新聞帶來了新希望。"
         ],
         "vocab": [
           {
-            "word": "ingredient",
+            "word": "therapy",
             "pos": "noun",
-            "meaning_zh": "成分（此處指藥物的主要有效成分）",
-            "example": "Semaglutide is the main ingredient in Ozempic."
+            "meaning_zh": "療法；治療（指以編輯基因治療疾病的方法）",
+            "example": "The new therapy is given only once to patients."
           },
           {
-            "word": "blood sugar",
+            "word": "episode",
+            "pos": "noun",
+            "meaning_zh": "一次發作；一次事件（指嚴重疼痛的一次發作）",
+            "example": "She had a severe pain episode last night."
+          },
+          {
+            "word": "severe",
+            "pos": "adjective",
+            "meaning_zh": "嚴重的；劇烈的（修飾疼痛或副作用的強度）",
+            "example": "He experienced severe pain before the treatment."
+          },
+          {
+            "word": "stem cells",
+            "pos": "noun",
+            "meaning_zh": "幹細胞（體內能製造新血球的細胞）",
+            "example": "Doctors took stem cells from the patient's blood."
+          },
+          {
+            "word": "side effects",
             "pos": "noun phrase",
-            "meaning_zh": "血糖",
-            "example": "GLP-1 medicines help control blood sugar."
-          },
-          {
-            "word": "inflammation",
-            "pos": "noun",
-            "meaning_zh": "發炎；炎症反應",
-            "example": "Persistent inflammation may make long Covid symptoms worse."
-          },
-          {
-            "word": "symptoms",
-            "pos": "noun",
-            "meaning_zh": "症狀",
-            "example": "Tiredness is a common symptom of long Covid."
-          },
-          {
-            "word": "cure",
-            "pos": "noun",
-            "meaning_zh": "治癒方法；療法",
-            "example": "There is still no clear cure for long Covid."
+            "meaning_zh": "副作用（治療可能帶來的不良反應）",
+            "example": "The study found no serious side effects."
           }
         ],
         "grammar": [
           {
-            "pattern": "will + base verb for future plans",
-            "explanation_zh": "使用 will 加動詞原形來表達未來的計畫或預測，如 will test、will check，後面接動詞原形，不加 to。"
+            "pattern": "has + past participle",
+            "explanation_zh": "現在完成式使用 has 或 have 加上過去分詞，表示過去已發生但結果仍與現在有關的事件或最新消息。本文用 has reported 報導研究結果，強調這是最新的進展與成果。"
           },
           {
-            "pattern": "be + past participle (passive voice)",
-            "explanation_zh": "當動作的執行者不重要，或主詞是被處理的對象時，使用 be 動詞加過去分詞構成被動語態，如 is called、were made、is used。"
+            "pattern": "If + present simple, ... could + verb",
+            "explanation_zh": "第一條件句的 If 子句使用現在簡單式，表達未來可能實現的情況；主句使用 could 加動詞原形，表達可能的結果。本文用 If future results stay positive, the therapy could help ... 表示如果未來結果持續正面，療法可能幫助許多人。"
           }
         ]
       },
       "B2": {
         "title": "B2",
         "paragraphs_en": [
-          "The National Institutes of Health (NIH) plans to test a widely known diabetes drug as a possible treatment for long Covid. The study will focus on semaglutide, the active ingredient in Ozempic, which is sold by the Danish pharmaceutical company Novo Nordisk. Although Ozempic is best known for type 2 diabetes and weight management, researchers believe the drug may also affect the immune system in ways that could help patients who remain ill months after a Covid infection.",
-          "Semaglutide belongs to a class of drugs known as GLP-1 receptor agonists. These medicines were originally developed to lower blood sugar and reduce appetite. Over time, however, scientists noticed that they also appeared to calm inflammation. This observation is important because long Covid is increasingly understood as a condition linked to persistent immune problems, rather than lasting viral infection alone.",
-          "People with long Covid can experience fatigue, brain fog, muscle pain, and difficulty exercising. Symptoms vary widely and may come and go, making the condition hard to study. There is currently no proven cure, so researchers see value in repurposing a drug that is already widely used and whose safety profile is relatively well understood.",
-          "The trial will examine whether semaglutide can reduce inflammation and improve symptoms compared with usual care or a placebo. Researchers will also monitor side effects, since GLP-1 drugs can cause nausea and digestive problems. If the results are positive, the findings could support larger studies and perhaps lead to a new treatment option. Until then, experts urge caution and stress that Ozempic should not yet be considered a long Covid therapy."
+          "Beam Therapeutics announced strong results on Tuesday from a key study of BEAM-101, its one-time CRISPR therapy for sickle cell disease. According to the company, the treatment eliminated episodes of severe pain, known as vaso-occlusive crises, in patients who received it. Previously, these unpredictable episodes were a defining feature of the disease and a major cause of hospital visits.",
+          "Sickle cell disease is caused by a single error in the gene for hemoglobin, the protein that carries oxygen in red blood cells. This error changes the shape of the cells, making them stiff and sickle-shaped. As a result, they can block small blood vessels, cut off oxygen supply, and trigger intense pain. BEAM-101 aims to solve this problem at its source by editing the patients' own blood stem cells.",
+          "In the procedure, doctors collect stem cells from a patient and send them to a laboratory, where scientists use CRISPR base editing to switch on fetal hemoglobin production. The corrected cells are then infused back into the patient, where they grow and produce healthy red blood cells. In the study, patients experienced no severe pain episodes during the months after treatment, and investigators reported no serious safety signals linked to the therapy.",
+          "Experts say the findings are promising, although the study is still small and follow-up has been relatively short. Researchers will need to track patients longer to confirm that the benefit lasts and to watch for rare side effects. Beam Therapeutics plans to enroll more patients and discuss the data with regulators. If the therapy proves durable, it could offer a long-term solution for millions worldwide."
         ],
         "paragraphs_zh": [
-          "美國國家衛生研究院（NIH）計畫測試一種廣為人知的糖尿病藥物，作為長新冠的可能治療方法。該研究將聚焦於 semaglutide，也就是 Ozempic 的主要成分，此藥由丹麥製藥公司 Novo Nordisk 銷售。儘管 Ozempic 最為人知的是用於第二型糖尿病與體重管理，研究人員相信此藥也可能以某些方式影響免疫系統，進而幫助在感染新冠病毒數月後仍持續生病的患者。",
-          "Semaglutide 屬於一類稱為 GLP-1 受體促效劑的藥物。這些藥物最初是為了降低血糖並抑制食慾而開發。然而，隨著時間推移，科學家注意到它們似乎也能緩解發炎。這個觀察很重要，因為長新冠越來越被理解為一種與持續免疫問題有關的病況，而不僅僅是病毒感染持續存在。",
-          "長新冠患者可能經歷疲倦、腦霧、肌肉疼痛以及運動困難。症狀差異很大，而且可能時好時壞，這使得這種病況很難研究。目前尚無經過證實的治癒方法，因此研究人員認為，重新將一種已經廣泛使用、安全性相對較明確的藥物用於新用途，具有價值。",
-          "該臨床試驗將檢視 semaglutide 是否能比常規照護或安慰劑更能減少發炎並改善症狀。研究人員也會監測副作用，因為 GLP-1 藥物可能引起噁心和消化問題。如果結果正面，這些發現可能支持更大規模的研究，並導向一種新的治療選項。在此之前，專家呼籲謹慎，並強調 Ozempic 目前不應被視為長新冠治療藥物。"
+          "Beam Therapeutics 於週二宣布，其一次性 CRISPR 療法 BEAM-101 在鐮狀細胞疾病關鍵研究中取得了強勁的成果。根據該公司的說法，這項治療消除了接受治療患者的嚴重疼痛發作，這類發作被稱為血管阻塞性危象。先前，這些難以預測的發作是該疾病的典型特徵，也是住院就醫的主要原因。",
+          "鐮狀細胞疾病是由血紅蛋白基因中的一個錯誤所引起的，血紅蛋白是紅血球中負責輸送氧氣的蛋白質。這個錯誤改變了細胞的形狀，使它們變硬並呈鐮刀形。結果是，它們可能阻塞小血管、切斷氧氣供應，並引發劇烈疼痛。BEAM-101 旨在透過編輯患者自身的血液幹細胞，從源頭解決這個問題。",
+          "在這個程序中，醫生從患者體內收集幹細胞，並將它們送往實驗室，科學家在那裡使用 CRISPR 鹼基編輯來啟動胎兒血紅蛋白的生成。經過修正的細胞隨後被輸回患者體內，並在那裡生長、產生健康的紅血球。在研究中，患者在治療後的幾個月內沒有經歷嚴重的疼痛發作，研究人員也未報告與這項療法相關的嚴重安全訊號。",
+          "專家表示，這些發現雖然令人鼓舞，但這項研究規模仍然很小，追蹤時間也相對較短。研究人員將需要更長時間地追蹤患者，以確認效益是否持續，並留意罕見的副作用。Beam Therapeutics 計劃招募更多患者，並與監管機構討論這些數據。如果這項療法被證實具有持久性，它可能為全球數百萬人提供長期的解決方案。"
         ],
         "vocab": [
           {
-            "word": "GLP-1 receptor agonist",
-            "pos": "noun phrase",
-            "meaning_zh": "GLP-1 受體促效劑（模擬 GLP-1 作用以調節血糖與食慾的一類藥物）",
-            "example": "Semaglutide is a GLP-1 receptor agonist originally developed for diabetes."
-          },
-          {
-            "word": "persistent",
-            "pos": "adjective",
-            "meaning_zh": "持續存在的；久久不退的",
-            "example": "Long Covid can involve persistent fatigue and pain."
-          },
-          {
-            "word": "repurpose",
+            "word": "eliminate",
             "pos": "verb",
-            "meaning_zh": "將現有藥物轉用於新的治療用途",
-            "example": "Researchers hope to repurpose an existing drug for long Covid."
+            "meaning_zh": "消除；根除（指治療使疼痛發作不再發生）",
+            "example": "The treatment eliminated severe pain episodes in patients."
           },
           {
-            "word": "placebo",
+            "word": "unpredictable",
+            "pos": "adjective",
+            "meaning_zh": "無法預測的；難以預料的（修飾疼痛發作何時發生）",
+            "example": "Unpredictable pain episodes made daily life difficult."
+          },
+          {
+            "word": "hemoglobin",
             "pos": "noun",
-            "meaning_zh": "安慰劑（外觀相同但不含有效成分，用於對照試驗）",
-            "example": "In a clinical trial, some patients receive a placebo so results can be compared fairly."
+            "meaning_zh": "血紅蛋白（血紅素）；紅血球中負責攜帶氧氣的蛋白質",
+            "example": "Fetal hemoglobin helps cells carry oxygen safely."
           },
           {
-            "word": "side effects",
-            "pos": "noun phrase",
-            "meaning_zh": "副作用",
-            "example": "The study will monitor side effects such as nausea."
+            "word": "infuse",
+            "pos": "verb",
+            "meaning_zh": "輸注；注入（將處理過的細胞送回患者體內）",
+            "example": "Doctors infused the corrected cells back into the patient."
+          },
+          {
+            "word": "durable",
+            "pos": "adjective",
+            "meaning_zh": "持久的；能長期維持的（指療效能持續的時間）",
+            "example": "Researchers must confirm whether the benefit is durable."
           }
         ],
         "grammar": [
           {
-            "pattern": "Although + clause (contrast)",
-            "explanation_zh": "Although 引導的讓步子句放在句首時，子句後要用逗號與主要子句分隔，表示「雖然……但是……」，常用於呈現對比資訊。"
+            "pattern": "be + past participle",
+            "explanation_zh": "被動語態使用 be 動詞加過去分詞，強調動作的承受者或科學過程本身，而不強調執行者。本文用 is caused by ... 解釋疾病成因，並用 are then infused ... 說明治療程序，符合科技新聞客觀、中立的寫法。"
           },
           {
-            "pattern": "Relative clauses with who, which, and that",
-            "explanation_zh": "關係子句用 who 指人、which 指事物、that 可指人或事物，用來補充說明先行詞；例如 drug that is already widely used 表示「已經被廣泛使用的藥物」。"
+            "pattern": "relative clauses with who, where, that",
+            "explanation_zh": "關係子句放在先行詞之後補充資訊：who 指人，where 指地點或情境，that 指事物。本文有 patients who received it、a laboratory, where scientists use ... 以及 disease that affects millions ...，使長句更緊密、資訊更完整。"
           }
         ]
       },
       "C1": {
         "title": "C1",
         "paragraphs_en": [
-          "The National Institutes of Health (NIH) is preparing to investigate whether semaglutide, marketed by Novo Nordisk as Ozempic, can be repurposed as a treatment for long Covid. While the medication is principally recognized for glycemic control in type 2 diabetes and, under a different brand name, for chronic weight management, investigators hypothesize that its broader immunometabolic effects may ameliorate symptoms that persist long after acute SARS-CoV-2 infection has resolved.",
-          "Semaglutide is a glucagon-like peptide-1 (GLP-1) receptor agonist originally developed to enhance insulin secretion in response to meals and suppress appetite. Beyond these established metabolic actions, however, a growing body of evidence suggests that GLP-1 signaling may modulate inflammatory pathways, endothelial function, and features of immune dysregulation. Such mechanisms are particularly relevant because long Covid is increasingly conceptualized not merely as lingering post-viral fatigue, but as a heterogeneous syndrome encompassing autonomic dysfunction, cognitive impairment, and sustained immune activation.",
-          "Affected individuals may present with profound fatigue, post-exertional malaise, brain fog, dyspnea, and orthostatic intolerance, yet no disease-modifying therapy has been conclusively established. Repurposing an existing agent offers pragmatic advantages: its pharmacokinetics, dosing, manufacturing, and common adverse effects are already extensively characterized, potentially expediting trial design and regulatory evaluation. Nevertheless, enthusiasm must be tempered by methodological challenges, including heterogeneous case definitions, fluctuating symptom trajectories, and the absence of validated biomarkers to stratify participants or measure response objectively.",
-          "The forthcoming trial is expected to assess inflammatory biomarkers, patient-reported outcomes, and functional endpoints against a control condition, while closely monitoring gastrointestinal tolerability and nutritional status. A positive signal would not, by itself, establish semaglutide as a standard therapy, but it could provide mechanistic insight and justify larger, adequately powered studies. Until such evidence emerges, clinicians caution that Ozempic remains indicated for its approved uses and should not be presumed to benefit all patients with post-acute sequelae of SARS-CoV-2 infection. The study nevertheless underscores a broader shift toward translating metabolic therapies into immunologically mediated conditions."
+          "Beam Therapeutics has posted compelling results from a pivotal study of BEAM-101, its one-time, ex vivo CRISPR-based therapy for sickle cell disease. The company reported that treated patients were free from severe vaso-occlusive crises, the acute pain episodes that characterize the disease, during the follow-up period examined so far. The data, presented as an early but important proof of concept, suggest that a single intervention may fundamentally alter the course of a lifelong, progressive disorder.",
+          "Sickle cell disease stems from a point mutation in the beta-globin gene, which distorts hemoglobin and causes red blood cells to assume a rigid, crescent shape. These abnormal cells hemolyze prematurely and aggregate in the microvasculature, precipitating vaso-occlusion, tissue ischemia, and recurrent episodes of debilitating pain. Over time, cumulative organ damage can lead to stroke, pulmonary complications, and premature mortality, despite advances in supportive and disease-modifying care.",
+          "BEAM-101 employs CRISPR base editing, a precise technology designed to make targeted changes to DNA without creating double-strand breaks. Patient-derived hematopoietic stem cells are collected, edited ex vivo to reactivate fetal hemoglobin production, and subsequently reinfused following conditioning. The reconstituted stem cells give rise to red blood cells containing high levels of fetal hemoglobin, which compensates for the defective adult protein and inhibits sickling. Notably, investigators observed no severe vaso-occlusive crises after infusion and reported no treatment-related serious adverse events in the initial cohort.",
+          "Nevertheless, enthusiasm must be tempered by the study's limitations. The cohort remains small, follow-up is limited, and longer-term durability and safety have yet to be established. Questions also persist regarding manufacturing complexity, treatment cost, access in low-resource settings, and comparative benefit relative to other emerging gene therapies. Beam Therapeutics intends to expand enrollment, extend observation, and engage regulators on a potential registration pathway. Clinical researchers and patient advocates worldwide are watching developments with cautious optimism. If these results are sustained, BEAM-101 could represent a transformative, potentially curative option for patients who currently face limited therapeutic alternatives."
         ],
         "paragraphs_zh": [
-          "美國國家衛生研究院（NIH）正準備調查 semaglutide 是否可被重新用於治療長新冠；semaglutide 由 Novo Nordisk 以 Ozempic 的品牌銷售。雖然此藥主要因控制第二型糖尿病的血糖、以及以另一品牌名用於長期體重管理而聞名，研究人員假設其更廣泛的免疫代謝效應，可能改善急性 SARS-CoV-2 感染消退後仍持續存在的症狀。",
-          "Semaglutide 是一種 glucagon-like peptide-1（GLP-1）受體促效劑，最初開發目的是在進食時促進胰島素分泌並抑制食慾。然而，除了這些既定的代謝作用外，越來越多證據顯示 GLP-1 訊號可能調節發炎路徑、內皮功能，以及免疫失調的特徵。這些機制特別相關，因為長新冠如今不再僅被認為是病毒感染後持續的疲倦，而是一種異質性症候群，包含自律神經功能異常、認知障礙與持續免疫活化。",
-          "受影響的個體可能表現出深度疲倦、運動後不適、腦霧、呼吸困難與姿勢性不耐症，然而目前尚未確立可改變病程的治療方法。重新使用現有藥物具有實務優勢：其藥物動力學、劑量、製造方式與常見不良反應都已被廣泛研究，可能加速試驗設計與監管評估。然而，熱情必須有所節制，因為仍面臨方法學挑戰，包括病例定義不一致、症狀軌跡波動，以及缺乏經驗證的生物標記來分層受試者或客觀測量反應。",
-          "預期這項即將進行的試驗將針對發炎生物標記、患者自述結果與功能性終點，和對照組進行比較，同時密切監測腸胃耐受性與營養狀況。即使出現正面訊號，本身也不足以確立 semaglutide 為標準療法，但可能提供機制上的洞見，並支持更大規模、統計檢定力充足的研究。在此類證據出現之前，臨床醫師提醒，Ozempic 仍只適用於核准的用途，不應假定它對所有 SARS-CoV-2 感染後急性期後遺症患者都有益。該研究亦凸顯了將代謝療法轉譯至免疫媒介疾病的更廣泛趨勢。"
+          "Beam Therapeutics 發表了其一次性體外 CRISPR 療法 BEAM-101 治療鐮狀細胞疾病的關鍵性研究中令人信服的成果。該公司報告指出，接受治療的患者在迄今為止檢視的追蹤期間內，未出現嚴重的血管阻塞性危象，亦即此疾病特有的急性疼痛發作。這些數據被呈現為一項早期但重要的概念驗證，顯示單次干預可能從根本上改變這種終身漸進性疾病的病程。",
+          "鐮狀細胞疾病源於 β-珠蛋白基因中的一個點突變，這個突變扭曲了血紅蛋白，並使紅血球呈現僵硬的鐮刀形。這些異常細胞會過早溶血，並在微血管系統中聚集，促成血管阻塞、組織缺血，以及反覆發作的衰弱性疼痛。隨著時間推移，累積的器官損傷可能導致中風、肺部併發症和過早死亡，儘管支持性與疾病調節治療已有所進展。",
+          "BEAM-101 採用 CRISPR 鹼基編輯，這是一種精確的技術，旨在不形成雙股斷裂的情況下對 DNA 進行精準的改變。源自患者的造血幹細胞會被收集，在體外編輯以重新啟動胎兒血紅蛋白的生成，並在預處理後輸回體內。重建的幹細胞產生含有高濃度胎兒血紅蛋白的紅血球，這種血紅蛋白能夠代償有缺陷的成人蛋白質，並抑制細胞鐮刀化。值得注意的是，研究人員在輸注後並未觀察到嚴重的血管阻塞性危象，並報告初步受試族群中未發生與治療相關的嚴重不良事件。",
+          "然而，這種熱情必須因這項研究的局限性而有所節制。該受試族群規模仍然很小，追蹤時間有限，長期的持久性與安全性也尚未確立。關於製造複雜性、治療成本、低資源環境中的可及性，以及相對於其他新興基因療法的比較效益等問題也依然存在。Beam Therapeutics 打算擴大招募、延長觀察時間，並就潛在的註冊途徑與監管機構接洽。全球的臨床研究人員和患者倡導者正以謹慎樂觀的心態關注這些進展。如果這些結果能夠持續，BEAM-101 可能成為一種具轉變性、並可能治癒疾病的選項，為目前治療選擇有限的患者提供新的可能。"
         ],
         "vocab": [
           {
-            "word": "glycemic control",
+            "word": "pivotal",
+            "pos": "adjective",
+            "meaning_zh": "關鍵性的；具決定意義的（修飾關鍵性研究 pivotal study）",
+            "example": "The pivotal study could determine whether the therapy is approved."
+          },
+          {
+            "word": "vaso-occlusive crisis",
             "pos": "noun phrase",
-            "meaning_zh": "血糖控制",
-            "example": "Semaglutide was first developed for glycemic control in type 2 diabetes."
+            "meaning_zh": "血管阻塞性危象（鐮狀細胞疾病引發的急性嚴重疼痛發作）",
+            "example": "A vaso-occlusive crisis often requires urgent hospital care."
           },
           {
-            "word": "ameliorate",
-            "pos": "verb",
-            "meaning_zh": "改善；緩解（減輕症狀或狀況的嚴重程度）",
-            "example": "The treatment aims to ameliorate fatigue and cognitive impairment."
-          },
-          {
-            "word": "heterogeneous syndrome",
-            "pos": "noun phrase",
-            "meaning_zh": "異質性症候群（症狀與成因多樣、非單一表現的症候群）",
-            "example": "Long Covid is described as a heterogeneous syndrome rather than a single condition."
-          },
-          {
-            "word": "post-exertional malaise",
+            "word": "cohort",
             "pos": "noun",
-            "meaning_zh": "運動後不適（活動後症狀明顯惡化）",
-            "example": "Post-exertional malaise can make everyday activity exhausting for some patients."
+            "meaning_zh": "受試族群；研究群體（指初始研究中的初步參與者）",
+            "example": "The initial cohort remains small, so longer follow-up is needed."
           },
           {
-            "word": "disease-modifying therapy",
-            "pos": "noun phrase",
-            "meaning_zh": "可改變病程的治療（不只緩解症狀，而能影響疾病進程）",
-            "example": "No disease-modifying therapy for long Covid has been conclusively established."
+            "word": "hemolyze",
+            "pos": "verb",
+            "meaning_zh": "溶血；破裂（指紅血球過早破裂）",
+            "example": "Sickle-shaped cells hemolyze prematurely and cause anemia."
+          },
+          {
+            "word": "tempered",
+            "pos": "verb",
+            "meaning_zh": "使節制；使減弱（與 by 連用，表示樂觀程度因限制而降低）",
+            "example": "Enthusiasm must be tempered by the study's limitations."
           }
         ],
         "grammar": [
           {
-            "pattern": "Reduced relative clauses and participial modifiers",
-            "explanation_zh": "學術寫作常省略關係代名詞與 be 動詞，將 which is marketed、which was originally developed 縮簡為 marketed by...、originally developed... 等分詞片語，以更簡潔地補充資訊，同時維持正式語氣。"
+            "pattern": "reduced relative clauses: noun + containing / past participle",
+            "explanation_zh": "學術寫作常省略關係代名詞，用現在分詞或過去分詞片語修飾名詞，此稱為簡化關係子句，能使句子更濃縮精確。本文的 red blood cells containing high levels of fetal hemoglobin 用 containing 修飾 cells；designed to make targeted changes 則用過去分詞說明技術的設計方式與目的。"
           },
           {
-            "pattern": "Academic hedging with passive voice and conditional structures",
-            "explanation_zh": "C1 學術文常用被動語態（has been established、is conceptualized）與假設語氣（would not establish）來表達謹慎、客觀且可驗證的論述，避免過度斷言；not merely... but... 也能精確區分概念範圍。"
+            "pattern": "have yet to be + past participle",
+            "explanation_zh": "have yet to do 表示到目前為止尚未完成某事，帶有仍待證實、尚未確立的語氣；加上 be 與過去分詞時，have yet to be established 表示「尚未被確立」。本文用此結構審慎指出長期持久性與安全性仍未知，是學術文本常用的保留語氣。"
           }
         ]
       },
       "quiz": [
         {
-          "question": "B1 Q1: Why will the NIH study Ozempic?",
+          "question": "What was the main result of the study?",
           "options": [
-            "To make a new medicine for diabetes",
-            "To test whether it can help people with long Covid",
-            "To stop people from using it for weight loss",
-            "To sell it in more countries"
+            "Patients needed treatment every day.",
+            "The therapy stopped episodes of severe pain in patients.",
+            "The therapy caused serious side effects in all patients.",
+            "Doctors stopped the study early."
           ],
           "answer_index": 1
         },
         {
-          "question": "B1 Q2: What is semaglutide?",
+          "question": "How does BEAM-101 work?",
           "options": [
-            "A vitamin for long Covid",
-            "A disease caused by Covid",
-            "The active ingredient in Ozempic",
-            "A company in Denmark"
-          ],
-          "answer_index": 2
-        },
-        {
-          "question": "B1 Q3: What do doctors say is still needed?",
-          "options": [
-            "More research before it can be used for long Covid",
-            "Less medicine for all patients",
-            "A new name for Ozempic",
-            "No more studies"
+            "It edits DNA in blood stem cells taken from the patient.",
+            "It gives patients more fetal hemoglobin through daily medicine.",
+            "It changes the shape of red blood cells in the lungs.",
+            "It removes stem cells from the patient's body permanently."
           ],
           "answer_index": 0
         },
         {
-          "question": "B2 Q1: What is the main purpose of the trial?",
+          "question": "Why do scientists need to follow patients for a longer time?",
           "options": [
-            "To prove Ozempic cures diabetes better than other GLP-1 drugs",
-            "To study why GLP-1 drugs increase appetite",
-            "To examine whether semaglutide reduces inflammation and improves long Covid symptoms",
-            "To replace placebo-controlled trials in diabetes research"
-          ],
-          "answer_index": 2
-        },
-        {
-          "question": "B2 Q2: Why is repurposing Ozempic attractive to researchers?",
-          "options": [
-            "Its safety profile is already relatively well understood",
-            "It has never been tested in humans before",
-            "It works instantly for all symptoms",
-            "It does not cause side effects"
-          ],
-          "answer_index": 0
-        },
-        {
-          "question": "B2 Q3: What do experts caution?",
-          "options": [
-            "Ozempic is already a proven long Covid therapy",
-            "Patients should stop all other care",
-            "Larger studies will not be necessary",
-            "Ozempic should not yet be considered a long Covid treatment"
-          ],
-          "answer_index": 3
-        },
-        {
-          "question": "C1 Q1: What is the investigators' hypothesis?",
-          "options": [
-            "Semaglutide cures acute SARS-CoV-2 infection",
-            "Its immunometabolic effects may ameliorate persistent post-acute symptoms",
-            "GLP-1 signaling has no effect on inflammation",
-            "Long Covid is simply lingering fatigue"
-          ],
-          "answer_index": 1
-        },
-        {
-          "question": "C1 Q2: Why does repurposing offer pragmatic advantages, according to the text?",
-          "options": [
-            "Its pharmacokinetics and adverse effects remain completely unknown",
-            "It eliminates the need for controlled trials",
-            "It guarantees positive results",
-            "Key pharmacologic features are already extensively characterized"
-          ],
-          "answer_index": 3
-        },
-        {
-          "question": "C1 Q3: What would a positive signal mean?",
-          "options": [
-            "It would establish semaglutide as a standard therapy for all patients",
-            "It would prove biomarkers are unnecessary",
-            "It could provide mechanistic insight and justify larger studies",
-            "It would immediately replace approved indications"
+            "Because the treatment must be given many times.",
+            "Because patients want to leave the hospital soon.",
+            "Because the study was small and long-term effects are not yet known.",
+            "Because the therapy affects hemoglobin in a negative way."
           ],
           "answer_index": 2
         }
@@ -1540,476 +631,476 @@
     {
       "id": "2026-12-12-9",
       "category": "Biomed & Health",
-      "published": "Recent",
-      "source_url": "https://www.sciencedaily.com/releases/2026/12/261209235648.htm",
+      "published": "2026-05-11",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261212012815.htm",
       "B1": {
         "title": "B1",
         "paragraphs_en": [
-          "Many people use cannabis to help them sleep better. They think it is natural and safe. They may smoke marijuana at night because they believe it will help them fall asleep faster and sleep more deeply. However, a long-term study now suggests cannabis may actually do more harm than good for sleep.",
-          "Researchers followed adults for many years and recorded their sleep with wearable devices, such as smartwatches. The devices tracked how long people slept, how often they woke up during the night, and how efficiently they slept. Compared with people who did not use cannabis, regular users had more fragmented sleep and woke up more often.",
-          "More surprisingly, most cannabis users did not notice this decline. They said they were sleeping well, even though the monitors showed poorer sleep quality. In other words, what people feel may not match what actually happens during the night, which suggests users may adapt to disrupted sleep without realizing how bad it has become.",
-          "The researchers do not claim cannabis is the only cause of poor sleep, because stress, pain, and other habits also matter. Still, the link remained strong even after other factors were considered. Their advice is simple: if you use cannabis to sleep but still wake up tired, talk to a doctor and look for healthier ways to rest."
+          "NASA's Roman Space Telescope has taken a stunning new picture of two galaxies crashing into each other. The picture shows the messy remains of a huge collision that is still happening right now. It is the clearest view scientists have ever seen of galaxies merging.",
+          "In the center, bright streams of stars are flying out like long tails. These stars were pulled away from their homes by strong gravity. On one side, a small dwarf galaxy is being torn apart. Its stars are spreading into space and will soon become part of the larger galaxy.",
+          "At the heart of the collision is a giant black hole that is still very active. It is pulling in gas and shining brightly. The telescope took this amazing image in only nine hours. Before, scientists needed weeks to get a picture that was not nearly as clear.",
+          "Astronomers are excited because the picture is like a history book written in starlight. By studying the long streams and broken pieces, they can rebuild billions of years of history. They can learn how the galaxies met, how stars moved, and how new stars may form in the future. This discovery will help us understand our own galaxy better."
         ],
         "paragraphs_zh": [
-          "許多人使用大麻來幫助自己睡得更好。他們認為它是天然且安全的。他們可能會在晚上抽大麻，因為他們相信這樣能幫助他們更快入睡、睡得更深。然而，一項長期研究現在顯示，大麻實際上可能對睡眠弊大於利。",
-          "研究人員追蹤成年人許多年，並用智慧手錶等穿戴式裝置記錄他們的睡眠。這些裝置追蹤人們睡了多久、夜裡醒來多少次，以及睡眠效率如何。與不使用大麻的人相比，經常使用者睡眠更破碎，醒來的次數也更多。",
-          "更令人驚訝的是，大多數大麻使用者沒有注意到這種下滑。他們說自己睡得很好，即使監測器顯示睡眠品質更差。換句話說，人們的感受可能與夜裡實際發生的情況不一致，這顯示使用者可能已適應受干擾的睡眠，卻沒有意識到它變得有多糟。",
-          "研究人員並不主張大麻是睡眠品質差的唯一原因，因為壓力、疼痛和其他習慣也扮演重要角色。儘管如此，在納入其他因素考量後，這種關聯仍然很強。他們的建議很簡單：如果你靠大麻助眠，卻仍然醒來時感到疲倦，就去諮詢醫生，並尋尋找更健康的休息方式。"
+          "NASA 的羅曼太空望遠鏡拍攝到兩個星系互相碰撞的驚人新畫面。這張照片呈現了一場仍在進行中的巨大碰撞留下的混亂殘骸。這是科學家迄今看到星系合併最清晰的畫面。",
+          "畫面中央，明亮的星流像長尾巴一樣向外飛散。這些恆星被強大的重力從原本的家園拉離。在一旁，一個小型矮星系正被撕裂。它的恆星逐漸散播到太空中，並且很快就會成為較大星系的一部分。",
+          "在碰撞的核心，是一個仍然非常活躍的巨大黑洞。它正吸入氣體並明亮地發光。望遠鏡只花了九小時就拍攝到這張令人驚奇的影像。在此之前，科學家需要數週時間才能得到一張遠遠沒有這麼清晰的照片。",
+          "天文學家感到非常興奮，因為這張照片就像一本用星光寫成的歷史書。透過研究長長的星流和破碎的碎片，他們可以重建數十億年的歷史。他們可以了解星系如何相遇、恆星如何移動，以及新恆星未來如何形成。這項發現將幫助我們更了解我們自己的星系。"
         ],
         "vocab": [
           {
-            "word": "cannabis",
+            "word": "galaxy",
             "pos": "noun",
-            "meaning_zh": "大麻；大麻製品",
-            "example": "Many people think cannabis is a safe way to relax at night."
+            "meaning_zh": "星系",
+            "example": "Our galaxy is called the Milky Way."
           },
           {
-            "word": "wearable device",
+            "word": "collision",
+            "pos": "noun",
+            "meaning_zh": "碰撞；猛烈相撞",
+            "example": "The two galaxies will crash into each other in a cosmic collision."
+          },
+          {
+            "word": "dwarf galaxy",
             "pos": "noun phrase",
-            "meaning_zh": "穿戴式裝置",
-            "example": "The wearable device recorded my sleep last night."
+            "meaning_zh": "矮星系",
+            "example": "Gravity is tearing the dwarf galaxy apart."
           },
           {
-            "word": "inefficient",
-            "pos": "adjective",
-            "meaning_zh": "沒有效率的；低效的；在此指睡眠無法充分恢復身體",
-            "example": "She slept eight hours, but her sleep was still inefficient."
+            "word": "gravity",
+            "pos": "noun",
+            "meaning_zh": "重力；引力",
+            "example": "The Moon stays near Earth because of gravity."
           },
           {
-            "word": "rely on",
-            "pos": "verb phrase",
-            "meaning_zh": "依賴；依靠",
-            "example": "He relies on coffee to stay awake in the morning."
-          },
-          {
-            "word": "fragmented",
-            "pos": "adjective",
-            "meaning_zh": "破碎的；不連續的（多指睡眠中斷）",
-            "example": "Fragmented sleep is common in people with chronic stress."
+            "word": "merge",
+            "pos": "verb",
+            "meaning_zh": "合併；融合",
+            "example": "The two galaxies are merging into one larger galaxy."
           }
         ],
         "grammar": [
           {
-            "pattern": "Modals for possibility: may + base verb. Example: Cannabis may harm sleep.",
-            "explanation_zh": "「may」是情態動詞，後面接動詞原形，表示「可能」的推測語氣，語氣比 will 更不確定。文中 cannabis may actually harm sleep 並非斷言必然結果，而是研究顯示的一種可能性。"
+            "pattern": "Present perfect tense: have/has + past participle",
+            "explanation_zh": "現在完成式由 have 或 has 加過去分詞構成，表示已發生且與現在有關的動作或經驗，例如 has taken 和 have ever seen。這種時態能強調新發現對目前科學認識的意義。"
           },
           {
-            "pattern": "Comparatives: more/less + adjective + than. Example: more broken sleep than others.",
-            "explanation_zh": "比較級用來比較兩者的程度，結構為 more/less＋形容詞＋than＋比較對象。文中 more broken and less efficient sleep than people who did not use it 表示使用者的睡眠比不用大麻的人更破碎、更沒有效率。"
+            "pattern": "Passive voice: be + past participle",
+            "explanation_zh": "被動語態由 be 動詞加過去分詞構成，強調動作的承受者而非執行者，例如 were pulled away 和 is being torn apart。這能突出恆星所經歷的變化過程。"
           }
         ]
       },
       "B2": {
         "title": "B2",
         "paragraphs_en": [
-          "Many people believe cannabis helps them fall asleep faster and wake up less often during the night. Because it comes from a plant, marijuana is often seen as a natural and safer alternative to sleeping pills. A decades-long study, however, suggests the opposite may be true: regular cannabis use appears to be linked to more fragmented, less efficient sleep.",
-          "Researchers followed thousands of adults over time and collected data from wearable monitors that tracked sleep duration, awakenings, and sleep efficiency. Compared with non-users, regular cannabis users spent less time in deep, restorative sleep and woke up more frequently. These differences remained even after the researchers accounted for age, stress, pain, and other health conditions.",
-          "What makes the findings particularly concerning is the gap between perception and reality. Most users reported that cannabis had improved their sleep and said they felt they were sleeping well, yet the monitors told a different story. This mismatch between subjective experience and objective data suggests people may adapt to disrupted sleep without recognizing the decline in its quality.",
-          "The authors caution that the study shows an association, not definitive proof of cause and effect. Nevertheless, they advise people who rely on cannabis for sleep — especially those who still wake up tired — to discuss alternatives with a doctor and to monitor their sleep more objectively, rather than trusting feelings alone."
+          "NASA's Roman Space Telescope has captured an extraordinary image of two galaxies in the process of colliding. Rather than showing a single moment of destruction, the photograph reveals the complex aftermath of a merger that began hundreds of millions of years ago and is still unfolding today.",
+          "The most striking features are the long streams of stars that have been pulled far from their original galaxies. Tidal forces, created by the immense gravity of the larger galaxy, have stretched these stars into delicate rivers of light. Nearby, a dwarf galaxy is visibly being torn apart, its outer stars scattering into space as they are gradually absorbed.",
+          "At the center of the wreckage lies an active supermassive black hole, which is rapidly drawing in surrounding gas. This material heats up and glows intensely before it falls in, providing astronomers with valuable clues about how black holes grow. Remarkably, the Roman telescope obtained this detailed image in just nine hours, a task that would previously have required much larger instruments and far more time.",
+          "For astronomers, the image is more than a spectacular photograph; it is a forensic record of cosmic history. By analyzing the positions, colors, and movements of individual stars within the streams, researchers can reconstruct the sequence of events over billions of years. They can determine when the galaxies first encountered each other, how the dwarf galaxy was disrupted, and what conditions might eventually lead to the formation of new stars. Such discoveries also improve our understanding of how galaxies like the Milky Way evolved over time."
         ],
         "paragraphs_zh": [
-          "許多人相信大麻能幫助他們更快入睡，夜裡也較少醒來。由於大麻來自植物，人們常將它看作比安眠藥更天然、更安全的替代品。然而，一項長達數十年的研究顯示，情況可能正好相反：經常使用大麻似乎與更破碎、更沒有效率的睡眠有關聯。",
-          "研究人員長期追蹤數千名成年人，並收集穿戴式監測器的資料，這些裝置追蹤睡眠時間長度、醒來次數與睡眠效率。與非使用者相比，經常使用大麻者在深層、恢復性的睡眠中所花的時間較少，醒來的次數也更頻繁。即使在考量年齡、壓力、疼痛和其他健康狀況之後，這些差異仍然存在。",
-          "讓這些發現特別令人擔憂的，是主觀感受與現實之間的落差。大多數使用者表示大麻改善了他們的睡眠，並說他們覺得自己睡得很好，但監測器卻呈現了不同結果。這種主觀體驗與客觀資料之間的不一致，顯示人們可能已適應受干擾的睡眠，卻沒有察覺其品質的下滑。",
-          "作者提醒，這項研究顯示的是關聯，而非確切的因果證據。儘管如此，他們建議那些依賴大麻助眠——尤其是醒來仍感疲倦的人——應與醫生討論替代方案，並更客觀地監測自己的睡眠，而不是僅僅相信感受。"
+          "NASA 的羅曼太空望遠鏡捕捉到兩個星系正在_collision 的非凡影像。這張照片並非呈現單一瞬間的破壞畫面，而是揭示了一場合併事件的複雜後果——這場合併開始於數億年前，至今仍在進行中。",
+          "最引人注目的特徵是長長的恆星流，這些恆星已經被拉離它們原本所屬的星系。由較大星系巨大的重力造成的潮汐力，已經將這些恆星拉伸成精緻的光之河流。附近，一個矮星系明顯正被撕裂，其外層恆星散逸到太空中，並逐漸被吸收。",
+          "在殘骸的中心是一顆活躍的超大質量黑洞，它正快速吸入周圍的氣體。這些物質在落入黑洞之前會加熱並強烈發光，為天文學家提供關於黑洞如何成長的寶貴線索。值得注意的是，羅曼望遠鏡僅用九小時就獲得了這張詳細的影像，這項任務過去本來需要大得多且耗時多得多的儀器才能完成。",
+          "對天文學家來說，這張影像不只是一張壯觀的照片，它是一份宇宙歷史的法醫紀錄。透過分析星流中個別恆星的位置、顏色和運動，研究人員可以重建數十億年來事件的先後順序。他們可以判斷星系最初是何時相遇的、矮星系如何被擾亂，以及何種條件最終可能導致新恆星的形成。這樣的發現也增進了我們對銀河系等星系如何隨時間演化的理解。"
         ],
         "vocab": [
           {
-            "word": "fragmented",
-            "pos": "adjective",
-            "meaning_zh": "破碎的；不連續的（多指睡眠中斷）",
-            "example": "Fragmented sleep can affect memory the next day."
+            "word": "aftermath",
+            "pos": "noun",
+            "meaning_zh": "後果；事件結束後的狀況或殘骸狀態",
+            "example": "Scientists studied the aftermath of the galactic collision."
           },
           {
-            "word": "sleep efficiency",
+            "word": "merger",
+            "pos": "noun",
+            "meaning_zh": "合併（尤指星系）",
+            "example": "The merger of the two galaxies began hundreds of millions of years ago."
+          },
+          {
+            "word": "tidal forces",
             "pos": "noun phrase",
-            "meaning_zh": "睡眠效率；躺在床上的時間中真正睡著的比例",
-            "example": "Sleep efficiency was lower in regular cannabis users."
+            "meaning_zh": "潮汐力",
+            "example": "The dwarf galaxy is being disrupted by tidal forces."
           },
           {
-            "word": "restorative",
-            "pos": "adjective",
-            "meaning_zh": "恢復性的；有助恢復身心的",
-            "example": "Deep sleep is the most restorative stage of the night."
+            "word": "supermassive black hole",
+            "pos": "noun phrase",
+            "meaning_zh": "超大質量黑洞",
+            "example": "An active supermassive black hole lies at the center of the wreckage."
           },
           {
-            "word": "perception",
-            "pos": "noun",
-            "meaning_zh": "主觀感受；知覺",
-            "example": "Her perception of her sleep differed from the monitor data."
-          },
-          {
-            "word": "association",
-            "pos": "noun",
-            "meaning_zh": "關聯；相關性",
-            "example": "There is a clear association between poor sleep and anxiety."
+            "word": "reconstruct",
+            "pos": "verb",
+            "meaning_zh": "重建；重新推斷（過去發生的過程）",
+            "example": "Astronomers can reconstruct billions of years of cosmic history from these streams."
           }
         ],
         "grammar": [
           {
-            "pattern": "Passive voice: be linked to / be taken into account. Example: Poor sleep is linked to stress.",
-            "explanation_zh": "be linked to 是被動語態，表示「與……有關聯」，主詞是被研究的對象；were taken into account 表示「被納入考量」，可避免直接指出是誰做的動作，符合學術寫作客觀的語氣。"
+            "pattern": "Relative clauses with that and which",
+            "explanation_zh": "關係子句用 that 或 which 來補充說明前面的名詞，例如 that began hundreds of millions of years ago 和 which is rapidly drawing in surrounding gas。that 通常用來限制和定義名詞，which 則提供額外資訊。"
           },
           {
-            "pattern": "What-cleft for emphasis: What makes X concerning is Y. Example: What matters most is sleep quality.",
-            "explanation_zh": "What makes ... is ... 是一種強調句，先用 What... 提出重點，再用 is 指出關鍵。文中這句強調「落差」本身才是令人擔憂的核心，而非單純的睡眠問題。"
+            "pattern": "Conditional perfect: would have + past participle",
+            "explanation_zh": "would have 加過去分詞表示對過去情況的假設，例如 would previously have required 表示過去本來會需要更多時間，但現在由於新望遠鏡而不需要了。"
           }
         ]
       },
       "C1": {
         "title": "C1",
         "paragraphs_en": [
-          "Marijuana is widely perceived as a benign, natural remedy for poor sleep, yet longitudinal evidence increasingly challenges that assumption. A decades-long cohort study combining repeated self-reports with wearable-monitor data found that regular cannabis use was associated with more fragmented sleep architecture and markedly lower sleep efficiency. The association persisted after statistical adjustment for age, body mass, alcohol use, and comorbidities, suggesting the effect is not easily explained away by confounding variables.",
-          "The metrics were unambiguous: compared with matched non-users, users exhibited longer sleep latency, more frequent nocturnal awakenings, and substantially less consolidated deep sleep. Intriguingly, this objective deterioration coincided with a subjective sense of improvement. Participants who relied on cannabis typically reported that they slept better than ever, a perception starkly at odds with the physiological recordings. Such a disconnect between experience and measurement may explain why users persist in a practice that, paradoxically, undermines the restorative processes it purports to promote.",
-          "The findings do not, by themselves, establish causality, and the authors acknowledge that stress, pain, and pre-existing sleep disorders complicate any simple interpretation. Nevertheless, the dose-related pattern — heavier, more frequent use correlated with greater disruption — lends additional plausibility to a direct effect. Chronic fragmentation, moreover, is implicated in impaired cognition, metabolic dysregulation, and heightened emotional reactivity, so even modest nightly losses may accumulate into meaningful health costs over time.",
-          "For clinicians and consumers alike, the implication is sobering: feeling sedated is not synonymous with sleeping well. If cannabis masks fatigue without consolidating sleep, its perceived benefits may conceal a gradual erosion of sleep quality. Objective monitoring, therefore, should complement self-report, and randomized trials are needed to determine whether abstinence from cannabis restores sleep architecture. Until such evidence emerges, caution is warranted in recommending marijuana as a hypnotic."
+          "NASA's Roman Space Telescope has produced an unprecedented portrait of a galactic collision in progress, exposing a vast field of stellar debris that bears witness to a merger unfolding over hundreds of millions of years. Far from merely documenting destruction, the nine-hour observation functions as a kind of cosmic archaeology, enabling researchers to disentangle the gravitational interplay that has reshaped both galaxies beyond recognition.",
+          "The image is dominated by luminous tidal streams, elongated ribbons of stars flung outward as gravitational forces overwhelm the original structures. A dwarf galaxy, caught in the larger system's powerful tidal field, is undergoing catastrophic disruption; its stars are being stripped away and incorporated into an emerging stellar halo. These features, often faint and diffuse in earlier observations, are rendered with astonishing clarity thanks to Roman's expansive field of view and infrared sensitivity.",
+          "At the epicenter lies a supermassive black hole that remains vigorously active, accreting gas at a rate that illuminates the surrounding debris. As material spirals inward, it is compressed and heated to incandescence, emitting radiation that traces otherwise invisible processes of growth. That such detail could be secured in a mere nine hours underscores a fundamental shift in observational capability, since comparable data would once have demanded extensive campaigns with multiple facilities.",
+          "By mapping the chemistry, ages, and kinematics of stars dispersed across the wreckage, astronomers can effectively reverse-engineer the encounter. They can infer the galaxies' initial trajectories, gauge the violence of each passage, and model how stripped material eventually contributes to the halo and potentially fuels future star formation. In doing so, the apparently chaotic aftermath becomes a legible archive, demonstrating that even the most violent collisions preserve a record of their past that a sufficiently sensitive telescope can read. Ultimately, observations of this kind refine theories of galaxy evolution and illuminate the processes that have shaped systems such as our own Milky Way over cosmic time."
         ],
         "paragraphs_zh": [
-          "大麻被廣泛視為改善睡眠的無害天然療法，然而縱貫性證據正逐漸挑戰這項假設。一項長達數十年的世代研究結合了重複的自我報告與穿戴式監測器資料，發現經常使用大麻與更破碎的睡眠結構以及明顯更低的睡眠效率有關。即使在統計上控制了年齡、體重、飲酒量和共病之後，這種關聯仍然存在，顯示其效果並不容易用干擾變項簡單解釋。",
-          "各項指標都十分明確：與配對的非使用者相比，大麻使用者入睡時間更長、夜間醒來更頻繁，連續穩定的深層睡眠也明顯較少。引人注目的 是，這種客觀的惡化同時伴隨著主觀上感覺改善的現象。依賴大麻的參與者通常表示他們睡得比以往任何時候都好，這種感受與生理記錄形成鮮明對比。這種體驗與測量結果的脫節，或許能解釋使用者為何持續一種做法——它矛盾地破壞了它聲稱能促進的恢復過程。",
-          "這些發現本身並未能建立因果關係，作者亦承認壓力、疼痛與原有的睡眠障礙，使簡單的推論變得複雜。儘管如此，與劑量有關的模式——使用愈重、愈頻繁，睡眠干擾就愈大——更加支持直接影響的可能性。此外，長期睡眠破碎與認知功能受損、代謝失調及情緒反應增強有關，因此即使每晚僅有輕微的損失，長久累積下來也可能形成可觀的健康代價。",
-          "對臨床人員與消費者而言，其啟示發人深省：感到昏沉並不等同於睡得好。如果大麻只是掩蓋疲勞，而未能鞏固睡眠，其所謂好處可能掩蓋了睡眠品質的逐步侵蝕。因此，客觀監測應作為自我報告的補充，且需要隨機試驗來確定戒用大麻是否能恢復睡眠結構。在此類證據出現之前，將大麻推薦為助眠藥物時應保持謹慎。"
+          "NASA 的羅曼太空望遠鏡拍攝到一幅史無前例的星系碰撞進行中的畫面，揭示了大片的恆星碎片場域，見證了持續數億年的一場合併。這項僅耗時九小時的觀測，遠不只是記錄破壞，更像是一種宇宙考古學，讓研究人員得以解開重塑了這兩個星系的重力相互作用。",
+          "畫面主要由明亮的潮汐流主宰，這些拉長的恆星緞帶隨著重力壓倒原有結構而被甩向外側。一個矮星系被困在較大系統強大的潮汐場中，正經歷災難性的瓦解；它的恆星被剝離並被併入一個新興的恆星暈中。這些特徵過去在觀測中往往微弱而模糊，如今拜羅曼望遠鏡寬廣的視野與紅外線靈敏度之賜，得以驚人地清晰呈現。",
+          "在震央是一顆超大質量的黑洞，它仍然旺盛地活躍著，以照亮周圍碎片的速度吸積氣體。當物質向內螺旋時，會被壓縮並加熱到熾熱狀態，放射出輻射，追蹤那些原本看不見的增長過程。能夠在短短九小時內獲得如此詳細的資料，顯示了觀測能力的一次根本性轉變，因為過去要獲得可相比擬的數據，需要多個設施進行大規模的觀測活動。",
+          "透過繪製散佈在殘骸中恆星的化學成分、年齡和運動學，天文學家可以有效地逆向推導這次相遇。他們可以推斷星系最初的軌跡、評估每次掠過的猛烈程度，並建立模型說明被剝離的物質最終如何促成星系暈，並可能成為未來恆星形成的燃料。如此一來，看似混亂的後果便成為一份可讀的檔案，證明即使是最劇烈的碰撞，也保存了過去的記錄，而足夠靈敏的望遠鏡能夠讀解這份記錄。最終，這類觀測修正了星系演化理論，並照亮了塑造我們銀河系等系統跨越宇宙時間的過程。"
         ],
         "vocab": [
           {
-            "word": "longitudinal",
+            "word": "unprecedented",
             "pos": "adjective",
-            "meaning_zh": "縱貫性的；長期的（用於追蹤變化）",
-            "example": "Longitudinal evidence on sleep requires years of follow-up data."
+            "meaning_zh": "前所未有的；空前的",
+            "example": "The telescope captured an unprecedented view of the collision."
           },
           {
-            "word": "sleep architecture",
+            "word": "stellar debris",
             "pos": "noun phrase",
-            "meaning_zh": "睡眠結構；睡眠各階段的組織方式",
-            "example": "Poor sleep architecture can impair daytime concentration."
+            "meaning_zh": "恆星碎片",
+            "example": "The stellar debris bears witness to a merger over hundreds of millions of years."
           },
           {
-            "word": "comorbidity",
-            "pos": "noun",
-            "meaning_zh": "共病；同時存在但可能干擾結果的其他疾病",
-            "example": "The analysis controlled for comorbidities such as depression."
+            "word": "tidal streams",
+            "pos": "noun phrase",
+            "meaning_zh": "潮汐流（由重力拉伸形成的恆星流）",
+            "example": "The tidal streams, elongated ribbons of stars, dominate the image."
           },
           {
-            "word": "purport",
+            "word": "accrete",
             "pos": "verb",
-            "meaning_zh": "聲稱；宣稱（通常未經證實）",
-            "example": "He purported to sleep better, but the data disagreed."
+            "meaning_zh": "吸積（因引力逐漸吸入物質）",
+            "example": "The black hole is accreting gas that illuminates the surrounding debris."
           },
           {
-            "word": "causality",
-            "pos": "noun",
-            "meaning_zh": "因果關係（而非僅是相關性）",
-            "example": "This technique can establish causality rather than mere correlation."
+            "word": "reverse-engineer",
+            "pos": "verb",
+            "meaning_zh": "逆向推導；由結果反推過程",
+            "example": "By mapping the stars, astronomers can reverse-engineer the encounter."
           }
         ],
         "grammar": [
           {
-            "pattern": "Participle clauses: indicating / allowing that... Example: The data, indicating a decline, raised concern.",
-            "explanation_zh": "ing 分詞片語可放在句首或句尾，補充背景、原因或效果。文中 indicating 用來說明證據所顯示的結論，allowing 則說明該研究方法所帶來的效果，使句子更緊湊且具學術語氣。"
+            "pattern": "Present participle clauses (verb-ing phrases)",
+            "explanation_zh": "現在分詞子句以 -ing 片語（例如 exposing、enabling、demonstrating）附加在主句之後，說明伴隨的結果或目的。這種結構能有效率地整合多個想法，使學術寫作更流暢、資訊密度更高。"
           },
           {
-            "pattern": "not merely... but... for emphasis. Example: It is not merely a habit but a health risk.",
-            "explanation_zh": "not merely A but B 是強調對比的句型，意思是「不只是 A，而是 B」，其中 B 是說話者真正要突出的重點。文中以此強調大麻不只是娛樂物質，更被當作助眠產品。"
+            "pattern": "That-clause as subject",
+            "explanation_zh": "that 子句可作主詞，置於句首，後接主要動詞。例如 That such detail could be secured... underscores a fundamental shift... 這種結構常用於正式論述，強調某個事實的重要性。"
           }
         ]
       },
       "quiz": [
         {
-          "question": "What surprising finding did the study report about cannabis users' own perceptions of their sleep?",
+          "question": "What does the B1 picture show?",
           "options": [
-            "They felt they slept deeper and better, but their objective sleep quality had actually worsened.",
-            "They quickly noticed that cannabis was fragmenting their sleep.",
-            "They switched to other sleeping aids immediately.",
-            "They reported waking up more often during the night."
+            "It shows two galaxies crashing into each other.",
+            "It shows a planet orbiting a star.",
+            "It shows astronauts repairing a satellite.",
+            "It shows a comet passing the Moon."
           ],
           "answer_index": 1
         },
         {
-          "question": "How was the relationship between cannabis use and sleep quality established in this study?",
+          "question": "What is happening to the dwarf galaxy in the B1 text?",
           "options": [
-            "One night of laboratory testing with self-reports only.",
-            "A survey of cannabis dispensary customers.",
-            "Decades of follow-up combining self-reports with wearable-monitor data on sleep efficiency and fragmentation.",
-            "A randomized trial in which participants were given cannabis as a sleeping pill."
+            "It is becoming a black hole.",
+            "It is moving away quickly.",
+            "It is being torn apart and its stars are spreading into space.",
+            "It is forming new planets."
           ],
           "answer_index": 2
         },
         {
-          "question": "What conclusion do the authors draw, and what do they recommend?",
+          "question": "How long did the telescope take to capture the image in the B1 text?",
           "options": [
-            "It establishes a link but not definitive causation, and recommends caution and objective monitoring over trusting subjective feelings alone.",
-            "It proves cannabis causes poor sleep, so all use should be banned.",
-            "It concludes cannabis is an effective hypnotic because users feel sedated.",
-            "It dismisses wearable data in favor of self-report."
+            "Only nine hours.",
+            "Nine days.",
+            "Several weeks.",
+            "Several years."
           ],
           "answer_index": 0
+        },
+        {
+          "question": "According to the B2 passage, what do the long streams of stars represent?",
+          "options": [
+            "Stars created by the black hole's radiation.",
+            "Stars pulled from their original galaxies by gravity.",
+            "Stars moving toward a dwarf galaxy.",
+            "Stars released by the Roman telescope."
+          ],
+          "answer_index": 1
+        },
+        {
+          "question": "How did Roman obtain the image so quickly in the B2 passage?",
+          "options": [
+            "In just nine hours.",
+            "In nine days.",
+            "Over several years.",
+            "With help from multiple telescopes over months."
+          ],
+          "answer_index": 0
+        },
+        {
+          "question": "According to astronomers in the B2 passage, what can the streams help them do?",
+          "options": [
+            "Predict the weather on Earth.",
+            "Prove black holes do not grow.",
+            "Reconstruct billions of years of cosmic history.",
+            "Find new planets around the Sun."
+          ],
+          "answer_index": 2
+        },
+        {
+          "question": "What does the phrase \"cosmic archaeology\" mainly suggest about the observation in the C1 passage?",
+          "options": [
+            "Astronomers are searching for ancient artifacts on other planets.",
+            "The telescope is being used to study the history of Earth.",
+            "The debris allows past gravitational interactions to be reconstructed.",
+            "The collision occurred in an archaeological site in space."
+          ],
+          "answer_index": 2
+        },
+        {
+          "question": "According to the C1 passage, what enables the unusually clear view of faint streams?",
+          "options": [
+            "Roman's expansive field of view and infrared sensitivity.",
+            "A long exposure over several years.",
+            "Light emitted by the black hole alone.",
+            "Multiple facilities working together for months."
+          ],
+          "answer_index": 0
+        },
+        {
+          "question": "What can astronomers infer by mapping the chemistry, ages, and kinematics of stars in the C1 passage?",
+          "options": [
+            "The exact date the black hole formed.",
+            "The galaxies' initial trajectories and the violence of each passage.",
+            "Whether the Milky Way will collide tomorrow.",
+            "The composition of dark matter only."
+          ],
+          "answer_index": 1
         }
       ]
     },
     {
-      "id": "2026-12-12-14",
-      "category": "Earth & Ecology",
-      "published": "2026-05-17",
-      "source_url": "https://www.sciencedaily.com/releases/2026/12/261209235651.htm",
+      "id": "2026-12-13-13",
+      "category": "Environment & Climate",
+      "published": "2026-01-15",
+      "source_url": "https://grist.org/energy/permitting-reform-trump-baaja-wind-solar-transmission-climate/",
       "B1": {
-        "title": "Modern Cars Are Cleaner, But Exhaust Still Has Toxic Chemicals",
+        "title": "B1",
         "paragraphs_en": [
-          "Modern cars are much cleaner than cars from 30 years ago. They produce less pollution, which is good for city air. But scientists in the United States have found a surprising problem. New cars are cleaner overall, but their exhaust still contains dangerous chemicals. Now, these chemicals make up a larger share of total car pollution.",
-          "Researchers tested several new cars, including an electric car, a hybrid car, and a normal gasoline car. They measured tiny particles and gases from the exhaust pipe. People can easily breathe in these small particles. Doctors warn that breathing them may hurt the lungs and heart, especially over a long time.",
-          "The results were unexpected. The electric car produced almost no direct pollution. However, in some tests, the hybrid car produced much more of a toxic chemical than the gasoline car. This happened mainly during fast driving or frequent stops in heavy traffic, when the car uses both its engine and battery.",
-          "This does not mean hybrids are always worse. Scientists say cleaner technology does not remove every health risk. Car companies should fix this problem, and governments should test cars in more realistic driving situations so future cars are truly clean and safe."
+          "When people talk about climate change, they often ask what big organizations will do. BAAJA is one of those organizations. Its work affects air, water, farms, and cities. So its choices about energy and business will have a real impact on the planet. Experts say four big questions will determine how strong that impact will be.",
+          "The first question is about goals. Will BAAJA promise to cut its carbon emissions by a clear date? A strong plan needs numbers that everyone can check. The second question is about money. Clean energy, new machines, and better buildings cost a lot. Will BAAJA spend enough money, and will the government help it?",
+          "The third question is about honesty. Will BAAJA tell the public how much pollution it makes each year? Good reports help people trust the organization. The fourth question is about teamwork. Climate problems are too big for one group. Will BAAJA work with farmers, cities, schools, and other companies?",
+          "If BAAJA gives clear answers, it can become a leader. If it waits too long, its impact on the climate will grow worse. For now, people are watching and waiting for a real plan. They hope the plan will be fair to workers and helpful to local communities."
         ],
         "paragraphs_zh": [
-          "現代汽車比30年前的汽車乾淨許多。它們產生的污染較少，這對城市空氣有好處。但美國科學家發現了一個令人驚訝的問題。新車整體上更乾淨，但其排氣中仍含有危險化學物質。如今，這些化學物質在汽車總污染中所佔的比例更大了。",
-          "研究人員測試了幾款新車，包括一輛電動車、一輛混合動力車和一輛普通汽油車。他們測量了排氣管排出的微小顆粒和氣體。人們很容易吸入這些微小顆粒。醫生警告，吸入這些顆粒可能會傷害肺部和心臟，尤其是在長時間暴露的情況下。",
-          "結果出乎意料。電動車幾乎沒有產生直接污染。然而，在某些測試中，混合動力車產生的有毒化學物質比汽油車多得多。這主要發生在快速駕駛或在繁忙交通中頻繁停車時，此時汽車會同時使用引擎和電池。",
-          "這並不意味著混合動力車總是更差。科學家表示，較乾淨的技術並不能消除所有健康風險。汽車公司應解決這個問題，政府也應在更符合實際的駕駛情境下測試汽車，讓未來的汽車真正既乾淨又安全。"
+          "當人們談到氣候變遷時，他們通常會問大型組織會怎麼做。BAAJA 就是這樣的組織之一。它的工作影響空氣、水、農地和城市。因此，它在能源與事業上的抉擇，將對地球造成真實影響。專家表示，四個關鍵問題將決定該影響的強度。",
+          "第一個問題關於目標。BAAJA 是否會承諾在明確的期限前削減碳排放？一個強而有力的計畫需要人人都能核查的數字。第二個問題關於經費。清潔能源、新設備與更佳的建築都需要大量資金。BAAJA 是否會投入足夠資金？政府是否會協助它？",
+          "第三個問題關於誠信。BAAJA 是否會告訴公眾它每年製造多少污染？良好的報告有助於人們信任該組織。第四個問題關於團隊合作。氣候問題對單一團體而言過於龐大。BAAJA 是否會與農民、城市、學校及其他公司合作？",
+          "如果 BAAJA 給出明確答案，它就能成為領導者。如果它等待太久，它對氣候的影響只會惡化。目前，人們正密切關注，等待一份真正的計畫。他們希望這項計畫對勞工公平，並對在地社區有所幫助。"
         ],
         "vocab": [
           {
-            "word": "exhaust",
+            "word": "impact",
             "pos": "noun",
-            "meaning_zh": "排氣；廢氣（指汽車排出的廢氣）",
-            "example": "Cars produce exhaust that can make the air in cities dirty."
+            "meaning_zh": "影響",
+            "example": "Climate change is causing hotter summers in many countries."
           },
           {
-            "word": "overall",
-            "pos": "adverb",
-            "meaning_zh": "整體而言；總體上",
-            "example": "Overall, the new car is cleaner than the old car."
-          },
-          {
-            "word": "toxic",
-            "pos": "adjective",
-            "meaning_zh": "有毒的",
-            "example": "Some chemicals in car exhaust are toxic to human health."
-          },
-          {
-            "word": "particle",
+            "word": "carbon emissions",
             "pos": "noun",
-            "meaning_zh": "微粒；小顆粒",
-            "example": "Tiny particles in the air can be hard to see but harmful to breathe."
+            "meaning_zh": "碳排放；排放（尤指廢氣）",
+            "example": "Cars and factories produce carbon emissions that warm the planet."
           },
           {
-            "word": "hybrid",
-            "pos": "adjective",
-            "meaning_zh": "混合動力的；油電混合的（指同時使用引擎與電池的車輛）",
-            "example": "A hybrid car uses both a gasoline engine and a battery."
+            "word": "determine",
+            "pos": "verb",
+            "meaning_zh": "決定",
+            "example": "Your daily habits determine how much energy you use."
+          },
+          {
+            "word": "organization",
+            "pos": "noun",
+            "meaning_zh": "組織；機構",
+            "example": "Many international organizations are working on green energy."
+          },
+          {
+            "word": "trust",
+            "pos": "verb / noun",
+            "meaning_zh": "信任；信賴",
+            "example": "Public trust depends on honesty and transparency."
           }
         ],
         "grammar": [
           {
-            "pattern": "have found + past participle",
-            "explanation_zh": "have found 使用現在完成式，have 後接過去分詞 found，表示過去發現的事實對現在仍有影響。文中 scientists have found a surprising problem 強調研究結果現在成立；若只說 found，則較像單純陳述過去事件。"
+            "pattern": "will + base verb",
+            "explanation_zh": "「will」加動詞原形表示未來的預測或尚未發生的結果；疑問句將 will 放在主詞前，例如 Will BAAJA promise to cut...? 表示「BAAJA 會承諾減少……嗎？」"
           },
           {
-            "pattern": "Comparatives with than: cleaner / much more ... than",
-            "explanation_zh": "比較級用來比較兩個人、事物或程度：cleaner than、a larger share、much more ... than ...。much 放在比較級前表示「…得多」；than 後面接被比較的對象，不可省略比較對象而造成混淆。"
+            "pattern": "First conditional: if + present simple, will/can",
+            "explanation_zh": "表真實可能條件時用 if + 現在簡單式，主句用 will 或 can 表示結果；if 子句中不用 will。例：If BAAJA gives clear answers, it can become a leader（如果 BAAJA 給出明確答案，它就能成為領導者）。"
           }
         ]
       },
       "B2": {
-        "title": "Cleaner Cars, But a Larger Share of Harmful Exhaust Remains",
+        "title": "B2",
         "paragraphs_en": [
-          "Modern passenger cars emit far less pollution than vehicles produced a few decades ago, helping to improve air quality in many cities. However, new research in the United States suggests this progress comes with a hidden trade-off. Although overall emissions have fallen, a growing proportion of what remains consists of potentially harmful chemicals that can pose serious health risks when inhaled.",
-          "To investigate this issue, researchers compared a range of new vehicles, including an electric model, a hybrid model, and a conventional gasoline-powered car. Using advanced equipment, they measured not only the total amount of exhaust, but also specific gases and ultra-fine particles. These particles are so small that they can penetrate deep into the lungs and even enter the bloodstream, increasing the risk of respiratory and cardiovascular diseases.",
-          "The findings challenged common assumptions about clean technology. As expected, the electric vehicle produced almost no direct exhaust emissions while driving. Surprisingly, however, one hybrid produced substantially higher levels of certain toxic pollutants than the comparable gasoline car under specific conditions. Its emissions rose sharply during rapid acceleration and repeated stop-and-start driving in heavy traffic, situations in which both the engine and electric motor may operate together.",
-          "The researchers emphasize that the results do not mean hybrids are always more polluting. Rather, they highlight a growing challenge for regulators: as total emissions decline, the remaining pollutants may become more significant for public health. Manufacturers therefore need to address these toxic by-products, and testing standards should reflect real-world driving patterns to ensure that future vehicles are genuinely cleaner and safer."
+          "Climate change is no longer a distant problem, and large organizations are under growing pressure to act. BAAJA, whose operations affect energy use, transport, and land use across the region, is facing close public scrutiny. Analysts argue that its long-term climate impact will not be decided by a single announcement, but by how it answers four fundamental questions about targets, investment, transparency, and cooperation.",
+          "The first question concerns emissions targets. Will BAAJA commit to deep, measurable reductions by a specific date, in line with scientific advice? Vague promises are unlikely to satisfy regulators or investors. The second question is about finance. Transitioning to low-carbon technology requires substantial upfront spending on renewable energy, efficient equipment, and worker retraining. Experts ask whether BAAJA has secured sufficient funding and whether public support will help share the cost.",
+          "Third, there is the issue of transparency. Will BAAJA publish regular, independently verified reports on its emissions and progress? Without reliable data, claims of improvement cannot be trusted. Finally, cooperation will be decisive. BAAJA cannot solve supply-chain emissions or regional energy problems alone, so partnerships with governments, local communities, and private companies will be essential if its plan is to succeed.",
+          "How BAAJA responds to these questions will signal whether it intends to lead or merely react. A credible strategy would combine ambitious targets with realistic investment and open reporting. Delay, by contrast, risks higher costs, a damaged reputation, and greater environmental harm. Stakeholders, from employees to local residents, are now waiting for concrete commitments rather than general statements of intent."
         ],
         "paragraphs_zh": [
-          "現代乘用車排放的污染遠少於幾十年前生產的車輛，有助於改善許多城市的空氣品質。然而，美國的一項新研究表明，這種進步伴隨著一個隱藏的取捨。儘管總體排放量已經下降，但剩餘排放中有害化學物質所佔的比例正在增加，吸入後可能造成嚴重的健康風險。",
-          "為了調查這個問題，研究人員比較了一系列新車，包括一款電動車型、一款混合動力車型和一輛傳統汽油車。他們使用先進設備，不僅測量排氣總量，也測量特定氣體和超細微粒。這些顆粒非常微小，能深入肺部，甚至進入血液循環，增加呼吸系統和心血管疾病的風險。",
-          "研究結果挑戰了人們對潔淨技術的常見假設。正如預期，電動車在行駛時幾乎沒有直接的排氣排放。然而，令人驚訝的是，在特定條件下，一款混合動力車產生的某些有毒污染物明顯高於可比的汽油車。在快速加速和交通繁忙時反覆停走的情況下，其排放量急劇上升，在這些情況下，引擎和電動馬達可能同時運作。",
-          "研究人員強調，這並不意味著混合動力車總是污染更嚴重。相反，他們指出監管機構面臨日益嚴峻的挑戰：隨著總排放量減少，殘留污染物對公共健康的影響可能變得更顯著。因此，製造商需要解決這些有毒副產品，測試標準也應反映真實世界的駕駛模式，以確保未來的車輛真正更潔淨、更安全。"
+          "氣候變遷不再是遙遠的問題，大型組織也正面臨越來越大的行動壓力。BAAJA 的營運影響整個地區的能源使用、運輸與土地利用，正受到公眾的密切檢視。分析師認為，它的長期氣候影響不會由單一聲明決定，而是取決於它如何回答有關目標、投資、透明度與合作的四個基本問題。",
+          "第一個問題有關排放目標。BAAJA 是否會承諾在特定日期前，依循科學建議作出大幅且可衡量的減排？含糊的承諾不太可能讓監管機關或投資人滿意。第二個問題關於財務。轉向低碳技術需要在再生能源、高效率設備與勞工再培訓上投入可觀的前期支出。專家詢問 BAAJA 是否已取得足夠資金，以及公共支持是否將協助分擔成本。",
+          "第三，透明度議題不容忽視。BAAJA 是否會定期公布經獨立驗證的排放與進展報告？若無可靠數據，改善的主張將無從信賴。最後，合作將具決定性。BAAJA 無法獨力解決供應鏈排放或區域能源問題，因此若其計畫要成功，與政府、地方社區及民間企業建立夥伴關係至關重要。",
+          "BAAJA 如何回應這些問題，將顯示它是決心領導或只是被動反應。一套可信的策略應結合雄心勃勃的目標、務實的投資與公開透明的報告。相反地，拖延將導致成本升高、聲譽受損與更大的環境危害。從員工到在地居民，各方利害關係人如今期待的是具體承諾，而非一般的意向聲明。"
         ],
         "vocab": [
           {
-            "word": "emit",
-            "pos": "verb",
-            "meaning_zh": "排放（氣體、污染物等）",
-            "example": "Factories must not emit harmful gases into the air."
-          },
-          {
-            "word": "trade-off",
+            "word": "scrutiny",
             "pos": "noun",
-            "meaning_zh": "取捨；權衡（因得到一項優點而付出的代價）",
-            "example": "There is a trade-off between lower emissions and some remaining health risks."
+            "meaning_zh": "密切檢視；嚴格審視",
+            "example": "The company's finances came under public scrutiny after the report was released."
           },
           {
-            "word": "proportion",
+            "word": "commit to",
+            "pos": "verb phrase",
+            "meaning_zh": "承諾；致力於（做某事）",
+            "example": "BAAJA must commit to a specific emissions target if it wants investors to trust it."
+          },
+          {
+            "word": "substantial",
+            "pos": "adjective",
+            "meaning_zh": "大量的；可觀的",
+            "example": "The transition to green energy requires substantial upfront investment."
+          },
+          {
+            "word": "transparency",
             "pos": "noun",
-            "meaning_zh": "比例；部分",
-            "example": "A growing proportion of traffic pollution comes from older vehicles."
+            "meaning_zh": "透明度（資訊公開、可查證）",
+            "example": "Transparency helps stakeholders check whether a company is keeping its promises."
           },
           {
-            "word": "substantially",
-            "pos": "adverb",
-            "meaning_zh": "大幅地；顯著地",
-            "example": "Emissions have fallen substantially since cleaner technology was introduced."
-          },
-          {
-            "word": "pollutant",
+            "word": "stakeholder",
             "pos": "noun",
-            "meaning_zh": "污染物",
-            "example": "This pollutant can damage the lungs when people breathe it in."
+            "meaning_zh": "利害關係人",
+            "example": "All stakeholders, including employees and local residents, should be consulted."
           }
         ],
         "grammar": [
           {
-            "pattern": "Although + clause, ...",
-            "explanation_zh": "Although 引導讓步從句，意思是「儘管…」，句首使用時，後面的主句前要用逗號分隔。文中 Although overall emissions have fallen, a growing proportion ... consists of harmful chemicals，重點在後半句：總排放下降，但有害成分比例上升。Although 不能和 but 在同一主句中重複表示轉折。"
+            "pattern": "Relative clause with whose",
+            "explanation_zh": "whose 後面接名詞片語，引導定語子句說明先行詞所擁有的人事物。句中 BAAJA, whose operations affect... 意為「BAAJA，其營運影響……」。注意 whose 不能省略，因為它在子句中作所有格。"
           },
           {
-            "pattern": "not only ... but also ...",
-            "explanation_zh": "not only ... but also ... 表示「不僅…而且…」，用來平行連接兩個成分並強調後者。文中 measured not only the total amount of exhaust, but also specific gases and ultra-fine particles，兩個受詞保持平行。此句型也可用於連接形容詞、動詞片語或整個分句。"
+            "pattern": "Noun clause with whether",
+            "explanation_zh": "whether 可引導名詞子句，置於 ask、signal、determine 等動詞後，意為「是否」。子句採用陳述語序，不用疑問句倒裝；例：Experts ask whether BAAJA has secured sufficient funding（專家問 BAAJA 是否已取得足夠資金）。"
           }
         ]
       },
       "C1": {
-        "title": "Emission Reductions and the Toxic Residue in Modern Exhaust",
+        "title": "C1",
         "paragraphs_en": [
-          "Advances in emissions control have made contemporary automobiles considerably cleaner than their counterparts of several decades ago, contributing to measurable improvements in urban air quality. Yet recent research in the United States has exposed an unintended consequence of this progress. While particulate and gaseous emissions from modern vehicles have declined markedly, potentially hazardous compounds now constitute an increasing fraction of the residual exhaust, raising concerns that total emission reductions may overstate the corresponding decline in health risk.",
-          "Investigating this paradox, researchers conducted emissions testing on a fleet of contemporary vehicles encompassing battery-electric, hybrid-electric, and conventional internal-combustion models. Beyond quantifying aggregate exhaust volume, they employed sophisticated instrumentation to characterize ultrafine particulate matter and specific toxic species. Such particles, owing to their minute dimensions, are readily inhaled and can translocate into pulmonary tissue and the bloodstream, where they are associated with respiratory impairment and cardiovascular pathology. The intent was to assess not merely how much pollution vehicles produced, but how harmful that pollution might be in practice.",
-          "The results overturned simplistic assumptions equating electrification with uniformly lower environmental impact. As anticipated, the battery-electric vehicle generated negligible direct tailpipe emissions during operation. The hybrid-electric model, by contrast, emitted substantially elevated concentrations of certain toxic pollutants compared with its gasoline counterpart under particular operating conditions. Emissions spiked during aggressive acceleration and oscillatory stop-and-go traffic, circumstances under which the internal-combustion engine and electric motor frequently operate in tandem, potentially compromising after-treatment efficiency.",
-          "The authors caution that these findings should not be interpreted as evidence that hybrid vehicles are invariably more polluting than conventional alternatives. Rather, they underscore a structural dilemma for policymakers: as aggregate emissions continue to fall, a progressively larger share may comprise disproportionately toxic constituents. Consequently, manufacturers must mitigate these hazardous by-products, and regulatory protocols require greater fidelity to real-world driving cycles if assessments of vehicle cleanliness are to remain credible. Otherwise, apparent technological gains may conceal persistent risks to public health and urban environments."
+          "As climate risks intensify, the credibility of major institutions increasingly rests not on rhetorical commitments but on demonstrable action. BAAJA, whose activities span energy-intensive operations and extensive supply networks, exemplifies this tension. Observers contend that its ultimate climate footprint will be shaped less by isolated initiatives than by how convincingly it addresses four interdependent questions concerning mitigation targets, financial architecture, accountability mechanisms, and collaborative governance.",
+          "The foremost question relates to the ambition and enforceability of its emissions targets. Will BAAJA adopt science-based reduction pathways aligned with a 1.5°C trajectory, subject to interim milestones and independent oversight? Equally consequential is the financial question. Decarbonization at scale necessitates substantial capital reallocation toward renewable energy, process innovation, and workforce reskilling. Analysts scrutinize whether the organization has mobilized long-term financing, hedged transition risks, and integrated climate costs into core investment decisions, rather than treating sustainability as a peripheral expense.",
+          "Thirdly, accountability may determine whether stated intentions translate into outcomes. Will BAAJA disclose emissions data with the granularity and regularity that stakeholders demand, and submit that data to rigorous third-party verification? In an era of heightened scrutiny over greenwashing, opacity can undermine legitimacy even when incremental progress occurs. Finally, systemic challenges such as Scope 3 emissions cannot be addressed unilaterally. Durable solutions therefore hinge on whether BAAJA fosters genuine partnerships with policymakers, affected communities, and commercial counterparts, moving beyond performative consultation toward shared governance.",
+          "Taken together, these four questions constitute a diagnostic framework for evaluating BAAJA's seriousness of purpose. Ambitious targets without financing are aspirational; financing without transparency is unverifiable; and transparency without collaboration is insufficient at the scale the crisis demands. If BAAJA articulates an integrated response, it could recalibrate sectoral expectations and accelerate broader decarbonization. If it defers difficult choices, however, it risks regulatory intervention, reputational erosion, and a legacy defined by missed opportunities. The coming months, observers suggest, will reveal which trajectory prevails."
         ],
         "paragraphs_zh": [
-          "排放控制技術的進步已使當代汽車比幾十年前的同類車輛潔淨許多，並對城市空氣品質的顯著改善有所貢獻。然而，美國最近的一項研究揭露了這項進步的一個意外後果。雖然現代車輛排放的顆粒物和氣體排放已明顯減少，但潛在有害化合物如今在殘餘排氣中所佔的比例不斷上升，令人擔憂總排放量的減少可能高估了健康風險的相應下降。",
-          "研究人員為探究這一矛盾，對一系列當代車輛進行了排放測試，包括電池電動車、混合電動車和傳統內燃機車型。除了量化排氣總量外，他們還採用先進儀器來表徵超細微粒物質和特定的有毒物質。由於尺寸微小，這類顆粒很容易被吸入，並能轉移至肺組織和血液循環中，進而與呼吸功能受損和心血管病理有關。目的在於評估車輛不僅產生的污染有多少，更重要的是這些污染在實際中可能有多有害。",
-          "研究結果顛覆了將電氣化等同於一律較低環境衝擊的簡單假設。正如預期，電池電動車在操作期間幾乎沒有直接的尾管排放。相比之下，混合電動車型在特定操作條件下，某些有毒污染物的排放濃度明顯高於其汽油同類車型。在強烈加速和反覆停走的交通情況下，排放量急劇上升，此時內燃機與電動馬達經常同時運作，可能降低後處理系統的效率。",
-          "作者提醒，不應將這些發現解讀為混合動力車輛一概比傳統替代車型污染更嚴重的證據。相反，他們強調這是政策制定者面臨的一個結構性困境：隨著總排放持續下降，越來越大的一部分可能由比例異常高的有毒成分組成。因此，製造商必須減少這些有害副產品，監管規範也需要更忠實地反映真實世界的駕駛循環，否則對車輛潔淨程度的評估將難以令人信服，表面上的技術進步也可能掩蓋對公共健康和城市環境的持續風險。"
+          "隨著氣候風險加劇，主要機構的可信度日益取決於可證明的行動，而非修辭性的承諾。BAAJA 的活動涵蓋高耗能營運與綿密的供應網絡，正體現了這項張力。觀察者主張，其最終的氣候足跡與其說由孤立的倡議形塑，不如說取決於它如何令人信服地回應有關減緩目標、財務架構、問責機制與協作治理的四個相互依存的問題。",
+          "首要問題關乎其排放目標的雄心與可執行性。BAAJA 是否會採用與攝氏 1.5 度軌跡一致、以科學為基礎的減排路徑，並接受中期里程碑與獨立監督？財務問題同樣關鍵。大規模去碳化需要將大量資本重新配置至再生能源、流程創新與勞動力再技能培訓。分析師正檢視該組織是否已動員長期融資、對沖轉型風險，並將氣候成本納入核心投資決策，而非把永續發展視為邊緣支出。",
+          "第三，問責機制可能決定既定意圖能否轉化為成果。BAAJA 是否會以利害關係人所要求的細緻程度與頻率揭露排放數據，並將數據送交嚴格的第三方驗證？在一個對漂綠嚴格審視的時代，即便有逐步的進展，不透明仍可能腐蝕正當性。最後，像範圍三排放這樣的系統性挑戰無法單方面解決。因此，持久的solution取決於 BAAJA 是否與政策制定者、受影響社區及商業夥伴建立真正的夥伴關係，從表面化的諮詢走向共同治理。",
+          "總體而言，這四個問題構成一個診斷框架，用以評估 BAAJA 的認真程度。沒有融資的雄心目標只是 aspirational（僅具抱負）；沒有透明度的融資無法驗證；而沒有合作的透明度，則不足以應對危機所需的規模。若 BAAJA 提出整合性的回應，它可能重新校準產業預期並加速更廣泛的去碳化。然而，若它推遲艱難抉擇，則可能面臨監管介入、聲譽侵蝕，並留下錯失良機的歷史定位。觀察者指出，接下來的幾個月將揭示哪條軌跡會勝出。"
         ],
         "vocab": [
           {
-            "word": "counterpart",
+            "word": "credibility",
             "pos": "noun",
-            "meaning_zh": "同類對應事物（此處指相對照的汽油車型）",
-            "example": "The hybrid emitted more toxic pollutants than its gasoline counterpart in this test."
+            "meaning_zh": "可信度；聲譽",
+            "example": "Credibility depends on verified results, not on press releases."
           },
           {
-            "word": "constitute",
-            "pos": "verb",
-            "meaning_zh": "構成；組成；佔（比例）",
-            "example": "Hazardous compounds now constitute a larger share of the remaining exhaust."
+            "word": "mitigation",
+            "pos": "noun",
+            "meaning_zh": "減緩（減輕氣候變遷影響的行動）",
+            "example": "Mitigation targets should be tightened as the science evolves."
           },
           {
-            "word": "ultrafine particulate matter",
-            "pos": "noun phrase",
-            "meaning_zh": "超細微粒物質",
-            "example": "Ultrafine particulate matter can enter the lungs more easily than larger particles."
+            "word": "decarbonization",
+            "pos": "noun",
+            "meaning_zh": "去碳化（降低碳排放的轉型）",
+            "example": "Decarbonization at scale requires substantial capital reallocation."
           },
           {
-            "word": "translocate",
-            "pos": "verb",
-            "meaning_zh": "轉移至其他部位（此處指微粒由肺部進入血液等組織）",
-            "example": "In studies, inhaled particles translocated from the lungs into the bloodstream."
+            "word": "accountability",
+            "pos": "noun",
+            "meaning_zh": "問責；課責機制",
+            "example": "Accountability mechanisms must include independent verification."
           },
           {
-            "word": "mitigate",
-            "pos": "verb",
-            "meaning_zh": "減輕；緩解（問題或風險）",
-            "example": "New technology may mitigate the health risks caused by toxic exhaust."
+            "word": "greenwashing",
+            "pos": "noun",
+            "meaning_zh": "漂綠（以不實或誤導的環保宣傳美化形象）",
+            "example": "The firm was accused of greenwashing after exaggerating its progress."
           }
         ],
         "grammar": [
           {
-            "pattern": "Participial adjunct clauses: -ing clauses",
-            "explanation_zh": "句首或句尾的 -ing 分詞片語可省略主詞，表達原因、伴隨狀況或結果，但其隱含主詞必須與主句主詞一致。文中 Investigating this paradox, researchers conducted ... 表示研究人員進行調查；raising concerns that ... 與 potentially compromising after-treatment efficiency 則表達隨之而來的結果或伴隨影響，是學術文體常見的簡潔句法。"
+            "pattern": "Adjective-fronted inversion for emphasis",
+            "explanation_zh": "形容詞前置倒裝是一種強調手段，將形容詞片語置於句首並與主詞倒裝，常見於正式與學術文體。Equally consequential is the financial question 等同於 The financial question is equally consequential，但更突出「同等關鍵」之意。"
           },
           {
-            "pattern": "Formal relative clauses with fronted prepositions: under which",
-            "explanation_zh": "正式文體常把介系詞移到關係代名詞 which 之前，如 under which、in which、from which，來修飾前面的名詞。文中 circumstances under which the engine and electric motor ... operate 相當於「在此情況下引擎與馬達運作」，比口語的 which ... under 更正式，常見於學術與分析性新聞寫作。"
+            "pattern": "rather than + gerund",
+            "explanation_zh": "rather than 後接動名詞表示「而非……」，用於對比兩種做法；句中的 rather than treating... as a peripheral expense 意為「而非把永續視為邊緣支出」，突顯財務問題的核心地位。"
           }
         ]
       },
       "quiz": [
         {
-          "question": "According to the passage, why are modern cars described as cleaner overall but still concerning?",
+          "question": "According to the article, what will determine BAAJA's climate impact?",
           "options": [
-            "They produce no exhaust at all.",
-            "Their exhaust still contains dangerous chemicals.",
-            "They use more gasoline than older cars.",
-            "They are louder than older cars."
+            "Higher fuel costs for drivers",
+            "How BAAJA sets emissions targets, funds the transition, reports transparently, and cooperates with others",
+            "A single press release",
+            "The weather in one region"
           ],
           "answer_index": 1
         },
         {
-          "question": "In the tests, which car produced almost no direct pollution, and which sometimes produced more toxic chemicals than a gasoline car?",
+          "question": "Which statement best summarizes the first two questions?",
           "options": [
-            "The electric car produced almost no direct pollution; the hybrid sometimes produced more toxic chemicals.",
-            "The hybrid produced almost no direct pollution; the electric car produced the most toxic chemicals.",
-            "Both cars produced the same amount of pollution in all tests.",
-            "The gasoline car produced no pollution at all."
-          ],
-          "answer_index": 0
-        },
-        {
-          "question": "When did the hybrid car produce more pollution?",
-          "options": [
-            "Only when it was parked overnight.",
-            "Only on highways in good weather.",
-            "During fast driving or frequent stops in heavy traffic.",
-            "When it used only its battery."
-          ],
-          "answer_index": 2
-        },
-        {
-          "question": "What is the main 'hidden trade-off' described in the research?",
-          "options": [
-            "Electric cars use more energy than gasoline cars.",
-            "As total emissions fall, harmful chemicals make up a larger proportion of what remains.",
-            "Hybrid cars are always cheaper to maintain than conventional cars.",
-            "Regulations have made urban air quality worse."
+            "A single announcement guarantees success",
+            "Clear, measurable targets and substantial upfront investment are required",
+            "Transparency is optional if targets are met",
+            "BAAJA can solve supply-chain emissions alone"
           ],
           "answer_index": 1
         },
         {
-          "question": "Why are ultra-fine particles particularly concerning for health?",
+          "question": "What does the article say a credible BAAJA strategy would require?",
           "options": [
-            "They are visible and easy to avoid.",
-            "They make car engines less efficient.",
-            "They can penetrate deep into the lungs and enter the bloodstream.",
-            "They increase the taste of gasoline."
-          ],
-          "answer_index": 2
-        },
-        {
-          "question": "According to the researchers, what should manufacturers and regulators do?",
-          "options": [
-            "Stop testing electric vehicles.",
-            "Address toxic by-products and use tests that reflect real-world driving.",
-            "Ban all hybrid cars immediately.",
-            "Focus only on the total amount of exhaust and ignore specific chemicals."
-          ],
-          "answer_index": 1
-        },
-        {
-          "question": "What unintended consequence of cleaner vehicle technology do the researchers identify?",
-          "options": [
-            "Total emissions have risen despite better controls.",
-            "Potentially hazardous compounds now constitute an increasing fraction of residual exhaust.",
-            "Battery-electric vehicles now emit more than gasoline vehicles.",
-            "Urban air quality has declined because of modern cars."
-          ],
-          "answer_index": 1
-        },
-        {
-          "question": "Under what circumstances did the hybrid model exhibit elevated toxic emissions?",
-          "options": [
-            "During aggressive acceleration and oscillatory stop-and-go traffic.",
-            "Only when operated at constant low speeds.",
-            "When the vehicle was charged overnight.",
-            "Exclusively during emissions testing in laboratories."
-          ],
-          "answer_index": 0
-        },
-        {
-          "question": "How do the authors interpret their findings regarding hybrid vehicles?",
-          "options": [
-            "As proof that hybrids are invariably worse than conventional cars.",
-            "As a simplistic ranking of all vehicle types.",
-            "As evidence of a structural dilemma requiring mitigation and more realistic regulatory protocols.",
-            "As a reason to abandon emissions reductions altogether."
+            "Delay improves reputation and lowers long-term costs",
+            "General statements of intent are enough to satisfy stakeholders",
+            "A credible strategy combines ambitious targets, realistic investment, and open reporting",
+            "Vague promises satisfy regulators and investors"
           ],
           "answer_index": 2
         }
