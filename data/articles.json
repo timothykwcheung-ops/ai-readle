@@ -1,1108 +1,1795 @@
 {
-  "updated_at": "2026-12-13 08:00 HKT",
+  "updated_at": "2026-12-14 08:01 HKT",
   "articles": [
     {
-      "id": "2026-12-12-1",
+      "id": "2026-12-13-0",
       "category": "Tech & AI",
-      "published": "2026-06-13",
-      "source_url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+      "published": "2026-11-05",
+      "source_url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
       "B1": {
-        "title": "B1",
+        "title": "In 2027, Apple could launch smart glasses and so many iPhones",
         "paragraphs_en": [
-          "Google may have paused its work with Mercor, a startup that pays experts to label data and test AI models. The company recently stopped sending new projects to Mercor, according to people familiar with the matter. Google has not confirmed the reports, and it is unclear how long the pause will last.",
-          "Mercor was founded in 2023 by three young entrepreneurs. It became popular quickly because major AI companies needed skilled workers to check data, write questions, and find mistakes in AI answers. Mercor connects companies with experts in areas such as science, coding, law, and medicine. Investors now value the company at billions of dollars.",
-          "The pause comes at a difficult time for Mercor. Recently, it has faced questions about its work with China. Critics say it may have used workers there, although AI technology is sensitive and governments worry about security. Mercor denies doing anything wrong and says it follows all the rules.",
-          "People familiar with Google's decision say the two issues are not connected. In other words, the pause is apparently not about China. However, the timing has made people in the tech industry ask more questions. For now, both companies are staying quiet, and it is too early to say what will happen next."
+          "Apple is planning a very big year in 2027. That year will be the 20th anniversary of the first iPhone, which came out in 2007. To celebrate, the company may launch many new products. The news comes from reports about Apple's future plans.",
+          "The most exciting product may be Apple's first smart glasses. These glasses will look like normal glasses, but they will have a small camera and speakers. A chip inside will help the glasses show information and answer questions. Apple hopes these glasses can become popular, like the iPhone and the Apple Watch.",
+          "Apple will also launch many new iPhone models. One model may be a foldable iPhone with a screen that bends. Another model may be thinner and lighter than today's iPhones. The company also plans cheaper models for more people and expensive models with better cameras. Some reports say the new phones will also have a stronger chip, so apps and games will run faster and longer without charging.",
+          "If these plans are true, 2027 will be a landmark year for Apple. The glasses and new phones show that Apple wants to change how people use technology every day. Many fans are already excited to see what happens."
         ],
         "paragraphs_zh": [
-          "Google 可能已暫停與 Mercor 的合作，Mercor 是一家聘請專家標記資料並測試 AI 模型的新創公司。根據知情人士的消息，該公司最近已停止向 Mercor 派發新專案。Google 尚未證實相關報導，目前也不清楚這次暫停將持續多久。",
-          "Mercor 於 2023 年由三位年輕創業家創立。由於主要 AI 公司需要熟練的員工檢查資料、撰寫問題，並找出 AI 回答中的錯誤，它迅速受到歡迎。Mercor 將公司與科學、程式設計、法律和醫學等領域的專家連結起來。投資人現在對這家公司的估值已達數十億美元。",
-          "這次暫停正值 Mercor 面臨困難時期。最近，它因與中國的業務合作而受到質疑。批評者表示，它可能在當地使用工作人員，儘管 AI 技術敏感，各國政府也擔心安全問題。Mercor 否認有任何不當行為，並表示遵守所有規定。",
-          "知情人士表示，這兩件事並無關聯。換句話說，這次暫停表面上與中國無關。然而，這個時間點已引起科技界人士的更多疑問。目前，兩家公司都保持沉默，現在要說接下來會發生什麼還為時過早。"
+          "Apple 正在為 2027 年策劃非常盛大的一年。那一年是第一支 iPhone 的 20 週年，第一支 iPhone 於 2007 年推出。為了慶祝，該公司可能會推出許多新產品。這個消息來自關於 Apple 未來計畫的報導。",
+          "最令人期待的產品可能是 Apple 的第一款智慧眼鏡。這些眼鏡看起來像普通眼鏡，但它們配有小型相機和揚聲器。眼鏡裡面的晶片將幫助眼鏡顯示資訊並回答問題。Apple 希望這些眼鏡能像 iPhone 和 Apple Watch 一樣受歡迎。",
+          "Apple 也將推出許多新的 iPhone 機型。一款機型可能是配備可彎曲螢幕的折疊 iPhone。另一款機型可能比現今的 iPhone 更薄、更輕。該公司也計畫推出更平價的機型，讓更多人買得起，以及配備更好相機的高價機型。有些報導說，新手機還會配備更強的晶片，因此應用程式和遊戲可以運行得更快，並且無需充電就能運行更久。",
+          "如果這些計畫屬實，2027 年將成為 Apple 的一個里程碑年份。眼鏡和新手機顯示，Apple 想改變人們每天使用科技的方式。許多粉絲已經迫不及待想看看會發生什麼。"
         ],
         "vocab": [
           {
-            "word": "data labeling",
-            "pos": "noun phrase",
-            "meaning_zh": "資料標記：為資料加上標籤，讓 AI 能夠學習",
-            "example": "Data labeling is important for training AI models."
-          },
-          {
-            "word": "startup",
+            "word": "anniversary",
             "pos": "noun",
-            "meaning_zh": "新創公司",
-            "example": "The startup is growing very fast."
+            "meaning_zh": "週年紀念；週年",
+            "example": "Our school will celebrate its 50th anniversary next year."
           },
           {
-            "word": "confirm",
+            "word": "launch",
             "pos": "verb",
-            "meaning_zh": "證實、確認",
-            "example": "The company has not confirmed the report."
+            "meaning_zh": "推出；發行新產品",
+            "example": "The company plans to launch a new phone in September."
           },
           {
-            "word": "critics",
-            "pos": "noun",
-            "meaning_zh": "批評者、質疑者",
-            "example": "Critics say the company must follow the rules."
+            "word": "smart glasses",
+            "pos": "noun phrase",
+            "meaning_zh": "智慧眼鏡",
+            "example": "Smart glasses can take photos and play music."
           },
           {
-            "word": "apparently",
-            "pos": "adverb",
-            "meaning_zh": "表面上、看起來",
-            "example": "Apparently, the pause is not about China."
+            "word": "foldable",
+            "pos": "adjective",
+            "meaning_zh": "可折疊的",
+            "example": "A foldable phone is easy to carry in a small pocket."
+          },
+          {
+            "word": "landmark",
+            "pos": "adjective",
+            "meaning_zh": "里程碑的；重要的",
+            "example": "The opening of the bridge was a landmark moment for the city."
           }
         ],
         "grammar": [
           {
-            "pattern": "may have + past participle：對過去可能事件的推測",
-            "explanation_zh": "may have 後面加上過去分詞，用來表示說話者對過去事件的推測，語氣不確定。例如 may have paused 表示「可能已經暫停了」，而不是已證實的事實。"
+            "pattern": "will + V / may + V for future prediction and possibility",
+            "explanation_zh": "will 後面接動詞原形，表示對未來事實的預測或計畫，例如 will launch、will look；may 加動詞原形則表示可能性較不確定，例如 may launch、may be。閱讀新聞傳聞時，may 通常表示消息尚未證實。"
           },
           {
-            "pattern": "have/has + past participle：現在完成式",
-            "explanation_zh": "have/has 加過去分詞表示過去發生但影響仍持續到現在，或最近完成的事。若主詞是單數第三人稱，用 has；I、you 或複數主詞則用 have。本課如 has faced、has raised。"
+            "pattern": "Comparative adjectives + than",
+            "explanation_zh": "形容詞比較級用於比較兩者：短形容詞通常加 -er，再加上 than，例如 thinner than、lighter than、cheaper than；較長的形容詞則在前面加 more。比較時，前面和後面的人、事或物必須是同類，才能表達清楚。"
+          }
+        ]
+      },
+      "B2": {
+        "title": "In 2027, Apple could launch smart glasses and so many iPhones",
+        "paragraphs_en": [
+          "Apple is reportedly preparing one of the biggest product launches in its history for 2027, to mark the 20th anniversary of the original iPhone. According to sources familiar with the company's plans, the anniversary year will not be limited to a single new phone. Instead, Apple intends to release a wide range of devices, from redesigned iPhones to its first pair of smart glasses.",
+          "The smart glasses are expected to be the centerpiece of the launch. Unlike earlier experimental products, they are designed to look like ordinary eyeglasses rather than bulky headsets. Powered by a dedicated chip, the glasses could take photos, play audio, provide directions, and answer questions through voice commands. Analysts believe that if the design is comfortable and the price is reasonable, the glasses could become Apple's next major category.",
+          "Meanwhile, the iPhone lineup itself is expected to undergo significant changes. Apple is said to be developing a foldable model with a flexible display, as well as an ultra-thin version that emphasizes portability. More affordable models are also planned to attract buyers in emerging markets, while higher-end versions will feature improved cameras and more powerful processors. The broader strategy appears to be giving customers more choices at different price points.",
+          "Nothing has been officially confirmed yet, and plans could still change before 2027. However, if the reports are accurate, the anniversary could represent a turning point for Apple, as the company tries to move beyond the smartphone and define the next era of personal technology. Fans and investors alike will be watching closely for any official announcements from Cupertino in the coming months."
+        ],
+        "paragraphs_zh": [
+          "據報導，Apple 正在為 2027 年準備其史上最大規模的產品發表之一，以慶祝原始 iPhone 推出 20 週年。根據熟悉該公司計畫的消息來源，週年這一年並不局限於推出單一支新手機。相反地，Apple 計畫推出種類廣泛的裝置，從重新設計的 iPhone 到其第一副智慧眼鏡。",
+          "智慧眼鏡預計將成為此次發表的核心。與先前實驗性產品不同，它們被設計成看起來像普通眼鏡，而不是笨重的頭戴式裝置。由專用晶片驅動，這副眼鏡可以拍照、播放音訊、提供方向指引，並透過語音指令回答問題。分析師認為，如果設計舒適且價格合理，這副眼鏡可能成為 Apple 的下一個主要產品類別。",
+          "同時，iPhone 產品線本身也預計將經歷重大變化。據說 Apple 正在開發一款配備柔性顯示器的折疊機型，以及一款強調便攜性的超薄版本。Apple 也計畫推出更實惠的機型，以吸引新興市場的買家，而高端版本將配備改良的相機和更強大的處理器。整體策略似乎是在不同價位給顧客更多選擇。",
+          "目前尚未正式確認任何消息，計畫在 2027 年之前仍可能改變。然而，如果報導屬實，這個週年可能代表 Apple 的一個轉捩點，因為該公司試圖超越智慧型手機，並定義個人科技的下一個時代。無論是粉絲還是投資人，都將密切關注未來幾個月來自 Cupertino 的任何官方公告。"
+        ],
+        "vocab": [
+          {
+            "word": "reportedly",
+            "pos": "adverb",
+            "meaning_zh": "據報導；據稱",
+            "example": "The company is reportedly developing a new battery."
+          },
+          {
+            "word": "centerpiece",
+            "pos": "noun",
+            "meaning_zh": "核心；焦點（事物）",
+            "example": "The new exhibition's centerpiece is a robot."
+          },
+          {
+            "word": "undergo",
+            "pos": "verb",
+            "meaning_zh": "經歷（變化、改革等）",
+            "example": "The phone underwent a complete redesign last year."
+          },
+          {
+            "word": "affordable",
+            "pos": "adjective",
+            "meaning_zh": "價格實惠的；買得起的",
+            "example": "This affordable model costs less than $300."
+          },
+          {
+            "word": "turning point",
+            "pos": "noun phrase",
+            "meaning_zh": "轉捩點",
+            "example": "The invention of the smartphone was a turning point in communication."
+          }
+        ],
+        "grammar": [
+          {
+            "pattern": "Reporting passives: be said / expected to do something",
+            "explanation_zh": "新聞報導常用被動語態來引用消息來源，避免直接保證消息為真。be expected to、be said to、be reportedly doing 等結構表示「據說、預計」，主詞是被報導的對象，真正說話者往往不明，因此語氣較客觀謹慎。"
+          },
+          {
+            "pattern": "Present perfect passive: has been + past participle + yet",
+            "explanation_zh": "has been 加上過去分詞構成現在完成時被動語態，表示某事到目前為止已經發生，或尚未發生。yet 常與否定或疑問的完成時一起使用，意思是「還尚未」，例如 Nothing has been officially confirmed yet。"
+          }
+        ]
+      },
+      "C1": {
+        "title": "In 2027, Apple could launch smart glasses and so many iPhones",
+        "paragraphs_en": [
+          "To commemorate two decades since the debut of the original iPhone in 2007, Apple is reportedly orchestrating an unusually expansive product strategy for 2027. Rather than relying on a single flagship device to anchor its anniversary celebrations, the company is expected to unveil a diversified portfolio that spans multiple form factors. Industry sources suggest that this barrage of launches reflects both a symbolic milestone and a strategic imperative: to reassert Apple's dominance as the smartphone market matures and competition intensifies.",
+          "Arguably the most consequential addition to this lineup would be Apple's long-rumored smart glasses. Conceived not as a niche experiment but as a mainstream successor to the smartphone, the device is designed to resemble conventional eyewear while integrating cameras, microphones, and speakers discreetly into the frame. Its onboard processing capabilities would enable real-time translation, contextual information overlays, and AI-driven assistance, potentially transforming how users interact with their immediate environment without requiring them to look down at a screen.",
+          "Equally ambitious is the anticipated restructuring of the iPhone family itself. Leaked supply-chain reports point to a foldable iPhone employing a crease-resistant flexible display, alongside an ultra-slim model engineered around radical miniaturization. In parallel, Apple is expected to maintain more accessible tiers to preserve momentum in price-sensitive markets, while premium variants incorporate advanced computational photography and next-generation silicon. The underlying logic is segmentation: by differentiating on design, durability, and performance, Apple aims to extend upgrade cycles and capture value across heterogeneous consumer segments.",
+          "Naturally, none of these initiatives has been officially substantiated, and the trajectory toward 2027 remains provisional. Nevertheless, the scale of the rumored rollout suggests that Apple views the 20th anniversary not merely as a nostalgic occasion, but as a pivotal inflection point. If executed successfully, the combination of wearable innovation and a reinvigorated iPhone portfolio could redefine the company's growth narrative for the next decade. For an industry accustomed to incremental change, such an ambitious agenda represents a conspicuous departure from recent conservatism."
+        ],
+        "paragraphs_zh": [
+          "為了紀念 2007 年原始 iPhone 首度問世二十週年，Apple 據報導正在為 2027 年精心策劃一套異常大規模的產品策略。該公司不會仰賴單一旗艦裝置來作為週年慶祝的核心，而是預計推出涵蓋多種產品型態的多元化產品組合。業界消息來源指出，這一連串密集的發表既是一個象徵性的里程碑，也是一項策略上的必然需求：重新確立 Apple 在智慧型手機市場趨於成熟、競爭日趨激烈之下的霸主地位。",
+          "這個產品陣容中最具重大意義的新加入，或許就是 Apple 傳聞已久的智慧眼鏡。這款裝置不是被定位為小眾實驗，而是被設想為智慧型手機的主流繼任者，其設計旨在讓外觀與傳統眼鏡相似，同時將相機、麥克風和揚聲器巧妙地整合進鏡框。其內建運算能力將實現即時翻譯、情境資訊疊加顯示，以及 AI 驅動的協助，進而可能徹底改變使用者與周遭環境互動的方式，免去他們低頭看螢幕的必要。",
+          "同樣令人矚目的是 iPhone 家族本身預計進行的重組。外洩的供應鏈報告顯示，一款採用抗折痕柔性顯示器的折疊 iPhone 正在開發中，同時還有一款圍繞極端小型化工程打造的超薄機型。與此並行，Apple 預計維持較平價的產品層級，以在價格敏感的市場保持動能，而高階版本則整合先進的運算攝影技術與下一代矽晶片。背後的邏輯是市場區隔：透過在設計、耐用度和性能上做出差異化，Apple 旨在延長換機週期，並在多元異質的消費者群體中擷取價值。",
+          "自然地，這些計畫都尚未獲得官方證實，邁向 2027 年的發展方向仍屬暫定。然而，傳聞中發表規模之大顯示，Apple 將 20 週年視為一個關鍵的轉折點，而不僅僅是一個懷舊的場合。如果執行成功，穿戴式創新與重新活化的 iPhone 產品組合相結合，可能重新定義該公司未來十年的成長敘事。對於一個習慣於漸進式變革的產業而言，如此雄心勃勃的議程，代表著與近來保守作風的明顯決裂。"
+        ],
+        "vocab": [
+          {
+            "word": "commemorate",
+            "pos": "verb",
+            "meaning_zh": "紀念；慶祝（重要事件）",
+            "example": "The museum will commemorate the anniversary with a special exhibition."
+          },
+          {
+            "word": "barrage",
+            "pos": "noun",
+            "meaning_zh": "（活動、發表等）一連串密集的湧現",
+            "example": "The company announced a barrage of new products this week."
+          },
+          {
+            "word": "eyewear",
+            "pos": "noun",
+            "meaning_zh": "眼鏡（泛稱眼鏡類產品）",
+            "example": "Modern eyewear often includes cameras and sensors."
+          },
+          {
+            "word": "miniaturization",
+            "pos": "noun",
+            "meaning_zh": "小型化；微型化",
+            "example": "Miniaturization has made computers much smaller and faster."
+          },
+          {
+            "word": "inflection point",
+            "pos": "noun phrase",
+            "meaning_zh": "（趨勢、歷史中的）關鍵轉折點",
+            "example": "The launch marked an inflection point for wearable technology."
+          }
+        ],
+        "grammar": [
+          {
+            "pattern": "Inversion for emphasis: phrase + be + subject",
+            "explanation_zh": "為了強調語氣，C1 寫作會把形容詞片語或副詞片語移到句首，並將助動詞移到主詞之前，造成倒裝。例如 Equally ambitious is the anticipated restructuring，正常語序是 The anticipated restructuring is equally ambitious，倒裝後更能突出其重要性。"
+          },
+          {
+            "pattern": "Reduced conditional passive: If + past participle, ...",
+            "explanation_zh": "If executed successfully 是條件句的省略形式，完整形式是 If it is executed successfully，主詞 it 指前面提到的計畫。過去分詞 executed 表達被動，省略主詞和 be 動詞後句子更簡潔，也常見於正式新聞與學術寫作。主句常用 could 來表達假設或可能的結果。"
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "question": "According to the article, what kind of iPhone models is Apple planning?",
+          "options": [
+            "Only one expensive model",
+            "Only models for children",
+            "Foldable, thinner, cheaper, and expensive models",
+            "No new iPhone models at all"
+          ],
+          "answer_index": 2
+        },
+        {
+          "question": "Why may Apple launch many new products in 2027?",
+          "options": [
+            "Because it will be the 20th anniversary of the first iPhone",
+            "Because the first iPhone will be stopped",
+            "Because smart glasses are cheaper than phones",
+            "Because Apple Watch is ending"
+          ],
+          "answer_index": 0
+        },
+        {
+          "question": "What will Apple's smart glasses be able to do?",
+          "options": [
+            "Cook food and drive cars",
+            "Show information and answer questions",
+            "Only make phone calls",
+            "Replace every computer tomorrow"
+          ],
+          "answer_index": 1
+        }
+      ]
+    },
+    {
+      "id": "2026-12-13-1",
+      "category": "Tech & AI",
+      "published": "2026-01-01",
+      "source_url": "https://techcrunch.com/2026/12/13/as-people-look-for-ways-to-make-new-friends-here-are-the-apps-promising-to-help/",
+      "B1": {
+        "title": "B1",
+        "paragraphs_en": [
+          "Making friends as an adult can be hard. Many people work from home, move to a new city, or spend free time with family. It is not easy to meet new people every day. That is why friendship apps are becoming popular. They help you find people with similar interests and start conversations.",
+          "One popular app is BFF. It works like a dating app, but for friends. You make a profile with photos and write about your hobbies. Then you swipe right if you like someone. If you both like each other, you can chat. BFF is good for meeting one person or a small group.",
+          "Another app, Timeleft, is different. It focuses on group events, not one-on-one chats. You answer questions about your personality and interests. The app puts you in a group of five or six people and invites you to dinner together. It is a good way to meet people face to face.",
+          "Other apps help you find running partners, book clubs, or new-parent groups. The best app depends on what you want. If you like chatting online first, try BFF. If you prefer meeting a group in person, Timeleft may be better. With the right app, making friends can be fun and easy."
+        ],
+        "paragraphs_zh": [
+          "身為成年人，要結交新朋友可能很困難。許多人在家工作、為了工作搬到新城市，或把空閒時間花在家人身上。每天要認識新的人並不容易。正因為如此，友誼應用程式正變得流行起來。它們幫助你找到有相似興趣的人，並展開對話。",
+          "熱門的應用程式之一是 BFF。它的運作方式像約會應用程式，但目的是交朋友。你用照片建立個人檔案，並寫下你的愛好。然後，如果你喜歡某個人，你就向右滑動。如果兩個人彼此都喜歡，你們就可以聊天。BFF 很適合結識一個人或一小群人。",
+          "另一款應用程式 Timeleft 則不同。它專注於團體活動，而不是一對一的聊天。你回答一些關於你的個性和興趣的問題。應用程式會把你放進一個五到六人的小組，並邀請你們一起共進晚餐。這是面對面認識人的好方法。",
+          "其他應用程式可以幫助你找到跑步夥伴、讀書會或新手父母團體。最適合你的應用程式取決於你想要什麼。如果你喜歡先在線上聊天，可以試試 BFF。如果你喜歡親自見一群人，Timeleft 可能更好。有了合適的應用程式，結交朋友可以變得有趣又容易。"
+        ],
+        "vocab": [
+          {
+            "word": "friendship",
+            "pos": "noun",
+            "meaning_zh": "友誼；朋友關係",
+            "example": "She stays in touch with the friends she made at school through social media."
+          },
+          {
+            "word": "profile",
+            "pos": "noun",
+            "meaning_zh": "個人檔案；個人簡介",
+            "example": "Users create a profile with photos and a short introduction."
+          },
+          {
+            "word": "swipe right",
+            "pos": "verb phrase",
+            "meaning_zh": "向右滑動以表示喜歡",
+            "example": "If you swipe right, people you like will know you are interested."
+          },
+          {
+            "word": "hobby",
+            "pos": "noun",
+            "meaning_zh": "愛好；嗜好",
+            "example": "His hobbies include running, reading, and playing the guitar."
+          },
+          {
+            "word": "face to face",
+            "pos": "adverbial phrase",
+            "meaning_zh": "面對面地（當面）",
+            "example": "It is often easier to make friends when you meet face to face."
+          }
+        ],
+        "grammar": [
+          {
+            "pattern": "If + present simple, can + verb",
+            "explanation_zh": "例句中用來表達真實可能的條件：if 子句使用簡單現在式表示條件，主句使用 can 加動詞原型表示可能性，含義為「如果…就可以…」；此結構比過去時間或假設語氣更常用於日常建議。"
+          },
+          {
+            "pattern": "Verb + -ing (gerund)",
+            "explanation_zh": "動名詞 -ing 形式可用作主語或動詞後的受詞。此處 chatting、meeting、making 分別作為 like、prefer 的受詞或句子的主語，表示「喜歡做某事」或「做某事（本身）」的一般概念。"
           }
         ]
       },
       "B2": {
         "title": "B2",
         "paragraphs_en": [
-          "Google may have temporarily paused its work with Mercor, a fast-growing data-labeling startup that helps AI companies train their models. According to people familiar with the matter, Google has stopped giving new projects to Mercor in recent weeks. Neither company has publicly confirmed the arrangement, and it remains unclear whether the pause is brief or part of a longer change in their relationship.",
-          "Mercor, founded in 2023, rose quickly as demand grew for expert data work. It connects leading AI labs with specialists in coding, science, law, and medicine. These experts label data, evaluate model answers, and create difficult questions to find weaknesses in AI systems. As demand for high-quality training data has surged, Mercor has expanded rapidly and reached a valuation in the billions of dollars.",
-          "The reported pause comes amid growing scrutiny of Mercor's operations in China. Critics have accused the startup of relying on China-based contractors, raising concerns about national security, data protection, and compliance with restrictions on sensitive AI technology. Mercor has rejected those accusations, stating that it operates in accordance with applicable laws and maintains strict safeguards for its workers.",
-          "Sources familiar with Google's thinking insist that the two matters are unrelated. On the surface, at least, the pause appears to have nothing to do with the controversy over China. Nevertheless, the timing has fueled speculation in the technology industry, especially as AI companies face increasing pressure to check their supply chains and be more transparent about where their data comes from."
+          "Making new friends as an adult is often harder than people expect. Work schedules, remote jobs, and moves to unfamiliar cities leave fewer chances to meet people naturally. Friendship apps have emerged as a practical response to this problem. Instead of relying on chance encounters, these platforms match users according to shared interests, location, and social goals.",
+          "One of the best-known examples is BFF, which borrows its interface from dating apps. Users create a profile with photos and short descriptions of their hobbies and lifestyles. They can then swipe right on people they would like to meet. When two users match, messaging is unlocked, and a conversation can develop gradually before any in-person meeting takes place.",
+          "Timeleft represents a different approach because it prioritizes offline interaction. Rather than encouraging endless one-on-one chatting, the app asks users personality questions and organizes small dinners for five or six strangers. Participants are matched in advance and encouraged to show up at a local restaurant. This structure reduces pressure and makes conversation feel more natural.",
+          "Other specialized apps serve more specific communities, such as runners, readers, new parents, or recent arrivals in a city. Choosing the right platform therefore depends on personal preference. BFF suits users who prefer to chat first and control whom they meet. Timeleft may appeal more to those who want a ready-made social event. In either case, technology is making it easier to turn brief digital connections into lasting friendships. For many busy adults, that convenience can make the difference between staying isolated and building a real social life."
         ],
         "paragraphs_zh": [
-          "Google 可能已暫時暫停與 Mercor 的合作，Mercor 是一家快速成長的資料標記新創公司，協助 AI 公司訓練模型。根據知情人士的消息，Google 近幾週已停止將新專案交給 Mercor。兩家公司都尚未公開證實這項安排，目前也不清楚這次暫停是短暫的，還是雙方關係將出現更長期的變化。",
-          "Mercor 於 2023 年創立，隨著對專業資料工作的需求成長而迅速崛起。它將領先的 AI 實驗室與程式設計、科學、法律和醫學領域的專家連結起來。這些專家標記資料、評估模型回答，並提出困難的問題來找出 AI 系統的弱點。隨著對高品質訓練資料的需求激增，Mercor 迅速擴張，估值已達數十億美元。",
-          "據報導的暫停正值 Mercor 在中國的營運受到日益嚴格審查之際。批評者指控這家新創公司依賴中國承包商，引發對國家安全、資料保護，以及遵守敏感 AI 技術限制規定的擔憂。Mercor 已否認這些指控，聲明其營運符合適用法律，並對其員工提供嚴格保障。",
-          "熟悉 Google 想法的人士堅持，這兩件事並無關聯。至少表面上，暫停看似與中國爭議無關。然而，這個時機已在科技產業引發揣測，尤其 AI 公司正承受越來越大的壓力，必須檢查其供應鏈，並更透明地說明資料的來源。"
+          "成年後結交新朋友往往比人們預期的更困難。工作行程、遠端工作，以及搬到陌生的城市，讓人們自然而然遇見新朋友的機會變得更少。友誼應用程式因此應運而生，成為解決這個問題的實用方法。這些平台不是依靠偶然的相遇，而是根據共同的興趣、地點和社交目標來媒合使用者。",
+          "最著名的例子之一是 BFF，它借用了約會應用程式的介面。使用者建立包含照片的個人檔案，並簡短介紹自己的愛好與生活方式。然後，他們可以對想認識的人向右滑動。當兩位使用者配對成功時，訊息功能就會解鎖，並且在進行任何面對面的會面之前，對話可以逐漸展開。",
+          "Timeleft 代表了不同的方法，因為它優先考慮線下互動。它不是鼓勵無止境的一對一聊天，而是向使用者詢問個性問題，並為五到六位陌生人安排小型晚餐。參與者會事先被配對，並被鼓勵前往當地餐廳。這樣的安排減輕了壓力，也讓對話感覺更自然。",
+          "其他專業化應用程式服務更特定的社群，例如跑者、讀者、新手父母，或剛遷到某座城市的人。因此，選擇哪個平台取決於個人偏好。BFF 適合喜歡先聊天並控制見面對象的使用者。Timeleft 則可能更吸引那些想要現成社交活動的人。無論哪種情況，科技都讓把短暫的數位連結變成長久友誼變得更容易。對許多忙碌的成年人來說，這種便利可能正是避免孤立並建立真實社交生活的關鍵。"
         ],
         "vocab": [
           {
-            "word": "scrutiny",
+            "word": "emerge",
+            "pos": "verb",
+            "meaning_zh": "興起；出現",
+            "example": "New friendship apps have emerged as remote work becomes more common."
+          },
+          {
+            "word": "platform",
             "pos": "noun",
-            "meaning_zh": "嚴密審查、密切注意",
-            "example": "The company's work in China is under scrutiny."
+            "meaning_zh": "平台（數位服務平台）",
+            "example": "These platforms match users according to shared interests and location."
           },
           {
-            "word": "valuation",
+            "word": "interface",
             "pos": "noun",
-            "meaning_zh": "估值，公司被評價的價值",
-            "example": "Investors discussed the startup's valuation after its rapid growth."
+            "meaning_zh": "介面；使用者介面",
+            "example": "BFF borrows its interface from dating apps, so it feels familiar to users."
           },
           {
-            "word": "compliance",
-            "pos": "noun",
-            "meaning_zh": "遵守法規、合規",
-            "example": "Companies must ensure compliance with data rules."
+            "word": "prioritize",
+            "pos": "verb",
+            "meaning_zh": "優先考慮；將…置於優先地位",
+            "example": "Timeleft prioritizes offline interaction over endless online chatting."
           },
           {
-            "word": "supply chain",
-            "pos": "noun phrase",
-            "meaning_zh": "供應鏈",
-            "example": "AI firms want a secure supply chain for chips and data."
-          },
-          {
-            "word": "unrelated",
+            "word": "specialized",
             "pos": "adjective",
-            "meaning_zh": "無關的、沒有關聯的",
-            "example": "The two matters are unrelated, according to sources."
+            "meaning_zh": "專門的；針對特定群體的",
+            "example": "Specialized apps help runners, readers, and new parents find their communities."
           }
         ],
         "grammar": [
           {
-            "pattern": "accuse somebody of + -ing",
-            "explanation_zh": "accuse sb of doing sth 表示「指控某人做某事」。of 後面用動名詞形式，例如 relying。注意不要說 accuse sb to do。"
+            "pattern": "have + past participle (present perfect)",
+            "explanation_zh": "現在完成式使用 have 加過去分詞，表達過去已完成但與現在相關的狀態。文中 have emerged 表示交友應用程式的興起是一個持續至今的新現象，至今仍在影響人們的社交方式。"
           },
           {
-            "pattern": "whether...or...：whether 引導的名詞子句",
-            "explanation_zh": "whether 表示「是否、是不是」，常接在 unclear、whether...or 的結構中，用來表達不确定的情況。例如 whether the pause is brief or not 表示「這次暫停是否短暫」。"
+            "pattern": "be + past participle (passive voice)",
+            "explanation_zh": "被動語態使用 be 動詞加過去分詞，強調承受動作的人或事物。文中 messaging is unlocked 與 Participants are matched 顯示動作的焦點在使用者的狀態與被媒合的結果，而非動作的執行者。"
           }
         ]
       },
       "C1": {
         "title": "C1",
         "paragraphs_en": [
-          "Google may have suspended its collaboration with Mercor, a prominent data-labeling startup that supplies expert assistance for training artificial intelligence models. According to people familiar with the matter, Google has ceased assigning new work to Mercor in recent weeks. Neither company has issued a public statement confirming the change, and it remains unclear whether the suspension is temporary or a more fundamental reassessment of the relationship.",
-          "Founded in 2023, Mercor rose rapidly as demand for specialized human expertise in training advanced AI models surged. The company recruits experts in software engineering, scientific research, law, and medicine to annotate data, identify errors in model outputs, and design challenging prompts intended to expose weaknesses. By positioning itself as a premium alternative in a crowded labeling market, Mercor secured contracts with major developers and attained a multibillion-dollar valuation.",
-          "The reported halt comes amid mounting scrutiny of Mercor's footprint in China. Critics have alleged that the startup engaged China-based contractors to perform data work, thereby raising acute concerns about national security, intellectual property, data sovereignty, and compliance with evolving export controls on sensitive AI capabilities. Mercor has categorically denied any unlawful conduct, maintaining that its operations conform to applicable legal requirements and that robust safeguards govern where its workforce operates.",
-          "Individuals familiar with Google's deliberations contend, however, that the suspension is ostensibly unrelated to those allegations. In other words, the decision appears, at least superficially, to stem from considerations distinct from the China controversy. Nevertheless, the conspicuous timing has raised eyebrows, particularly as frontier AI developers face intense pressure to audit their supply chains, mitigate geopolitical risk, and demonstrate transparency regarding the provenance of the data underpinning their most powerful systems."
+          "Forming friendships in adulthood is rarely a matter of simple proximity, yet that is precisely the condition under which most social bonds were historically created — through schools, workplaces, neighborhoods, and other recurring contexts that brought strangers into repeated, low-stakes contact. As remote work, urban transience, and increasingly fragmented routines erode those environments, friendship apps have proliferated as a technological substitute for serendipity.",
+          "Among the most prominent platforms, BFF exemplifies the market's borrowing from dating technology. Its swipe-based interface, profile-driven self-presentation, and mutual-match mechanism are deliberately familiar to anyone who has used a romantic matching app. The crucial distinction, however, lies in intent: BFF removes romantic ambiguity and allows users to signal interest in companionship, shared activities, or simply broader social networks without the evaluative pressures that often accompany dating.",
+          "Timeleft, by contrast, is predicated on an almost opposite philosophy: minimize digital mediation and accelerate offline interaction. Users complete a personality questionnaire, after which the algorithm assembles small groups of five or six participants for a scheduled dinner at a local venue. Because attendance is the default expectation rather than an optional outcome of prolonged messaging, the service creates a commitment device of sorts. For socially anxious individuals, this structure can paradoxically be less intimidating than initiating unstructured conversation.",
+          "Beyond these two models, a growing ecosystem of niche applications targets runners, book-club enthusiasts, new parents, expatriates, and others whose social needs are insufficiently addressed by generic platforms. None of these tools guarantees friendship, of course; successful connection still depends on compatibility, reciprocity, and the willingness to move beyond the app itself. Nevertheless, by lowering the transaction costs of meeting strangers and by providing a socially legitimate script for doing so, friendship apps are normalizing a behavior once considered unconventional. In a culture where adult loneliness is increasingly recognized as a public-health concern, that normalization may prove to be their most significant contribution. They do not replace community, but they can help rebuild it."
         ],
         "paragraphs_zh": [
-          "Google 可能已暫停與 Mercor 的合作，Mercor 是一家知名的資料標記新創公司，為訓練人工智慧模型提供專家協助。根據知情人士的消息，Google 近幾週已停止將新工作指派給 Mercor。兩家公司都尚未發表公開聲明證實這項改變，目前也不清楚此次暫停是暫時性的，還是對雙方關係更根本的重新評估。",
-          "Mercor 於 2023 年創立，隨著市場對用於訓練先進 AI 模型的專業人力需求激增，迅速崛起。該公司招募軟體工程、科學研究、法律和醫學領域的專家，來標註資料、找出模型輸出中的錯誤，並設計具挑戰性的提示，以暴露系統弱點。透過將自身定位為擁擠標記市場中的高端選擇，Mercor 贏得主要開發商的合約，估值達數十億美元。",
-          "據報導的暫停，正值外界對 Mercor 在中國的布局進行日益嚴格審查之際。批評者指控該新創公司聘用中國承包商從事資料工作，從而引發對國家安全、智慧財產權、資料主權，以及遵守敏感 AI 技術最新出口管制規定的嚴重疑慮。Mercor 已斷然否認任何非法行為，聲稱其營運符合相關法律要求，且員工工作地點受到嚴格保障措施規範。",
-          "然而，熟悉 Google 決策過程的人士認為，此次暫停表面上與那些指控無關。換句話說，這項決定至少表面上似乎源於與中國爭議無關的考量。儘管如此，這個顯眼的時機仍引發質疑，尤其當尖端 AI 開發商正承受巨大壓力，必須審查供應鏈、降低地緣政治風險，並就其最強大系統背後資料的來源展現透明度時。"
+          "成年後結交友誼很少只是單純出於地緣接近，但這正是過去大多數社會關係得以形成的條件 — 透過學校、職場、社區，以及其他讓陌生人反覆進行低風險接觸的日常場景。隨著遠距工作、都市遷徙頻繁，以及生活節奏日益碎片化，這些環境逐漸被侵蝕，友誼應用程式便作為偶然相遇的科技替代品大量湧現。",
+          "在最具代表性的平台之中，BFF 體現了市場向約會科技借鏡的趨勢。其以滑動為基礎的介面、以個人檔案呈現自我，以及相互配對機制，都刻意設計得讓使用過浪漫配對應用程式的人感到熟悉。然而關鍵區別在於意圖：BFF 消除了浪漫關係的曖昧性，讓使用者能夠表達對陪伴、共同活動，或更廣泛社交網絡的興趣，而不必承受約會常伴隨的評價壓力。",
+          "相較之下，Timeleft 基於幾乎相反的理念：將數位媒介降至最低，並加速線下互動。使用者填寫人格問卷後，演算法會組建五至六人的小團體，並安排他們在當地餐廳共進預定的晚餐。由於出席是預設的期待，而非長時間訊息往來後的可選結果，這項服務某種程度上形成了一種承諾機制。對社交焦慮的個人而言，這種結構反而可能比發起一場無架構的對話更不令人畏懼。",
+          "除了這兩種模式之外，利基應用程式的生態系正不斷成長，目標對象包括跑者、讀書會愛好者、新手父母、外籍人士，以及其他社交需求未被一般平台充分滿足的人。當然，這些工具都無法保證友誼的建立；成功的連結仍取決於相容性、互惠性，以及願意走出應用程式本身的意願。儘管如此，透過降低與陌生人見面的交易成本，並為此提供一套社會上可接受的互動劇本，友誼應用程式正使這種曾被視為不尋常的行為常態化。在成人孤獨感日益被視為公共衛生問題的文化中，這種常態化或許是它們最重大的貢獻。它們無法取代社群，但可以幫助重建社群。"
         ],
         "vocab": [
           {
-            "word": "ostensibly",
-            "pos": "adverb",
-            "meaning_zh": "表面上、名義上（實際未必如此）",
-            "example": "The decision was ostensibly unrelated to the allegations."
-          },
-          {
-            "word": "suspension",
+            "word": "proximity",
             "pos": "noun",
-            "meaning_zh": "暫停、中斷",
-            "example": "The suspension of the partnership surprised many observers."
+            "meaning_zh": "接近；地緣上的親近",
+            "example": "In the past, simple proximity often determined who became friends."
           },
           {
-            "word": "allege",
+            "word": "erode",
             "pos": "verb",
-            "meaning_zh": "指控、聲稱（尚未證實）",
-            "example": "Critics alleged that the startup used overseas contractors."
+            "meaning_zh": "侵蝕；逐漸削弱",
+            "example": "Remote work and fragmented routines erode the contexts where friendships once formed."
           },
           {
-            "word": "provenance",
+            "word": "serendipity",
             "pos": "noun",
-            "meaning_zh": "來源、出處",
-            "example": "Regulators asked about the provenance of the training data."
+            "meaning_zh": "偶然發現美好事物的機運；意外之緣",
+            "example": "Friendship apps are designed to recreate serendipity in a digital age."
           },
           {
-            "word": "geopolitical risk",
-            "pos": "noun phrase",
-            "meaning_zh": "地緣政治風險",
-            "example": "Companies must manage geopolitical risk in global supply chains."
+            "word": "mediation",
+            "pos": "noun",
+            "meaning_zh": "媒介作用；透過中介的互動方式",
+            "example": "By minimizing digital mediation, Timeleft encourages people to meet in person sooner."
+          },
+          {
+            "word": "reciprocity",
+            "pos": "noun",
+            "meaning_zh": "互惠性；相互回應",
+            "example": "Lasting friendships depend on reciprocity, not just on one person's effort."
           }
         ],
         "grammar": [
           {
-            "pattern": "whether...or...：主語從句",
-            "explanation_zh": "whether...or... 引導名詞子句或主語從句，表示「無論是……還是……」。例如 whether the suspension represents a temporary adjustment or a reassessment，強調尚不確定是哪一種情況。"
+            "pattern": "the condition under which + clause (preposition fronting in relative clauses)",
+            "explanation_zh": "前置介係詞的關係子句在正式學術與新聞寫作中常見，介係詞被移到關係代詞 which 之前，如 under which、in which，以強調邏輯關係，比把介係詞留在句尾更正式、更精確。"
           },
           {
-            "pattern": "-ing 分詞片語表結果或附加說明",
-            "explanation_zh": "ing 分詞片語可簡潔表達原因、結果或伴隨情況，如 raising concerns 表「因而引發擔憂」。它能讓句子更緊湊，是新聞寫作常見形式。"
+            "pattern": "by + -ing for means (parallel by-phrases)",
+            "explanation_zh": "by + 動名詞 -ing 表示方法或手段，中文常譯為「藉由…」「透過…」。文中連續使用 by lowering… and by providing…，平行結構清楚呈現應用程式如何降低成本並提供社交劇本，使論證更有條理。"
           }
         ]
       },
       "quiz": [
         {
-          "question": "According to the reports, what may Google have done?",
+          "question": "According to paragraph 1, why are friendship apps becoming popular?",
           "options": [
-            "Mercor was valued at billions of dollars.",
-            "Google may have paused its work with Mercor.",
-            "Mercor admitted using workers in China.",
-            "Google confirmed the pause publicly."
+            "Because many people work from home, move to a new city, or spend free time with family.",
+            "Because dating apps no longer work well.",
+            "Because people prefer chatting online to making friends in person.",
+            "Because making friends as an adult feels less important than before."
           ],
           "answer_index": 1
         },
         {
-          "question": "Why did Mercor grow quickly?",
+          "question": "How does BFF work, according to paragraph 2?",
           "options": [
-            "It founded Mercor in 2023.",
-            "AI labs needed skilled workers for data work.",
-            "It hired experts in law and medicine.",
-            "It raised questions about China."
+            "It puts users in a group of five or six people for dinner.",
+            "Users create a profile, swipe right, and chat if they like each other.",
+            "It only helps users find running partners and book clubs.",
+            "It asks personality questions before matching users."
           ],
           "answer_index": 1
         },
         {
-          "question": "What do people familiar with Google's decision say?",
+          "question": "What is different about Timeleft, according to paragraph 3?",
           "options": [
-            "The timing has nothing to do with China.",
-            "Mercor denied doing anything wrong.",
-            "The pause is apparently not about China.",
-            "Google paused work because of China."
+            "BFF is better because it focuses on one-on-one chats.",
+            "Other apps are only for new parents.",
+            "Timeleft is different because it focuses on group events.",
+            "Timeleft does not help people meet face to face."
           ],
           "answer_index": 2
         }
       ]
     },
     {
-      "id": "2026-12-12-2",
-      "category": "Tech & AI",
-      "published": "2026-12-01",
-      "source_url": "https://techcrunch.com/2026/12/12/done-obsessing-over-spotify-wrapped-meet-the-copycats/",
+      "id": "2026-12-13-3",
+      "category": "Science & Tech",
+      "published": "2026",
+      "source_url": "https://arstechnica.com/science/2026/12/el-ninos-can-trigger-disease-outbreaks-can-surveillance-get-ahead-of-it/",
       "B1": {
-        "title": "Done obsessing over Spotify Wrapped? Meet the copycats",
+        "title": "El Niños can trigger disease outbreaks. Can surveillance get ahead of it?",
         "paragraphs_en": [
-          "Every December, millions of music fans check Spotify Wrapped. It is a colorful report that shows your favorite songs, artists, and playlists from the past year. People love to share their results on social media. It feels fun, personal, and a little strange to see your whole year in music in just a few minutes.",
-          "In 2026, Spotify added a new feature called your Audio Twin. It is a mysterious digital copy of your music taste. The app tries to imagine what songs you might like in the future. Many users were surprised, and they talked about it online for days.",
-          "Now, other apps offer similar year-end reports. YouTube Music has Recap, and Apple Music has Replay. These tools also show your top songs and how long you listened. Amazon Music provides a report called Delivered. If you use many services, you can compare all the results.",
-          "There are also copycats outside music. Movie fans can check Letterboxd, and book fans can check Goodreads. Runners use Strava to see their Year in Sport. These reports help us remember our habits. They also show how companies want us to share more data online."
+          "El Niño is a weather pattern in the Pacific Ocean. It happens when the surface water becomes warmer than usual. A strong type, called a 'Super El Niño,' is now breaking temperature records around the world. Its effects are not only hot and dry weather. It can also change rainfall in many countries.",
+          "These weather changes can help diseases spread. Heavy rain and floods can make drinking water dirty. This can cause cholera and other diseases passed through water. Hot weather and standing water also help mosquitoes grow. Mosquitoes can carry malaria and dengue fever to people.",
+          "In the past, health workers often learned about an outbreak only after many people got sick. Now, scientists are trying to predict problems earlier. They use weather forecasts, satellite pictures, and health reports from hospitals. With this information, they can build an early-warning model.",
+          "The model checks climate signs weeks or months before diseases rise. If the risk looks high, local teams can act quickly. They can clean water, control mosquitoes, and prepare medicine. Experts say early action can save lives. The big question is whether this system can stay ahead of the next outbreak and protect communities around the world in time."
         ],
         "paragraphs_zh": [
-          "每年十二月，數百萬音樂愛好者都會查看 Spotify Wrapped。這是一份色彩繽紛的報告，顯示你過去一年最喜歡的歌曲、歌手和播放清單。人們喜歡在社群媒體上分享自己的結果。能用短短幾分鐘看到自己一整年的音樂生活，感覺有趣、個人化，又有點奇妙。",
-          "2026 年，Spotify 新增了一項名為「你的 Audio Twin（聲音分身）」的新功能。它是你音樂品味的神祕數位複製品。這個應用程式試著預測你未來可能會喜歡哪些歌曲。許多用戶感到驚訝，並在線上討論了好幾天。",
-          "現在，其他應用程式也提供類似的年終報告。YouTube Music 有 Recap，Apple Music 有 Replay。這些工具也會顯示你最喜歡的歌曲，以及你聽了多久。Amazon Music 提供一份名為 Delivered 的報告。如果你使用很多服務，你可以比較所有結果。",
-          "音樂之外也有模仿者。電影迷可以查看 Letterboxd，書迷可以查看 Goodreads。跑者使用 Strava 查看他們的「運動年回顧」。這些報告幫助我們記住自己的習慣，也顯示公司希望我們在線上分享更多資料。"
+          "聖嬰現象（El Niño）是太平洋的一種天氣型態。當海面水溫比平常更加溫暖時，它就會發生。一種強烈的型態稱為「超級聖嬰現象」，目前正在打破世界各地的溫度紀錄。它的影響不只是炎熱和乾燥的天氣，它還會改變許多國家的降雨量。",
+          "這些天氣變化可能幫助疾病傳播。豪雨和洪水會讓飲用水變髒，這可能導致霍亂和其他經由水傳播的疾病。炎熱的天氣和積水也幫助蚊子生長，而蚊子會把瘧疾和登革熱傳給人類。",
+          "過去，衛生工作人員通常要在許多人生病之後，才會知道爆發了疫情。現在，科學家試圖更早預測問題。他們利用天氣預報、衛星圖片和醫院的健康報告。有了這些資訊，他們就可以建立一個早期預警模型。",
+          "這個模型會在疾病增加之前的幾週或幾個月，檢查氣候跡象。如果風險看起來很高，當地團隊就能迅速行動。他們可以淨化水源、控制蚊子，並準備藥品。專家說，及早行動可以拯救生命。關鍵問題是，這個系統能否在下一次疫情爆發之前趕在前面，並及時保護世界各地的社區。"
         ],
         "vocab": [
           {
-            "word": "copycat",
+            "word": "outbreak",
             "pos": "noun",
-            "meaning_zh": "模仿者；仿效他人產品的人或事物（此處指模仿 Spotify Wrapped 的其他應用程式）",
-            "example": "YouTube Music Recap is a copycat of Spotify Wrapped."
+            "meaning_zh": "疫情爆發；疾病突然蔓延",
+            "example": "Doctors worried about a cholera outbreak after the floods."
           },
           {
-            "word": "mysterious",
-            "pos": "adjective",
-            "meaning_zh": "神祕的；令人好奇、不解的（此處形容 Audio Twin 令人難以理解）",
-            "example": "Many users wanted to learn more about the mysterious Audio Twin."
-          },
-          {
-            "word": "playlist",
+            "word": "rainfall",
             "pos": "noun",
-            "meaning_zh": "播放清單",
-            "example": "Spotify Wrapped shows your most-played songs in a playlist."
+            "meaning_zh": "降雨量；雨水量",
+            "example": "Heavy rainfall filled the streets and damaged homes."
           },
           {
-            "word": "compare",
+            "word": "predict",
             "pos": "verb",
-            "meaning_zh": "比較",
-            "example": "You can compare your results from different music apps."
+            "meaning_zh": "預測；事先推估",
+            "example": "Scientists can predict disease risks weeks in advance."
           },
           {
-            "word": "habit",
+            "word": "mosquito",
             "pos": "noun",
-            "meaning_zh": "習慣（此處指聆聽習慣）",
-            "example": "The report helps me remember my music habits."
+            "meaning_zh": "蚊子（傳播瘧疾、登革熱等疾病的媒介）",
+            "example": "Mosquitoes breed in standing water."
+          },
+          {
+            "word": "early-warning model",
+            "pos": "noun phrase",
+            "meaning_zh": "早期預警模型；提前發出疾病風險警告的系統",
+            "example": "The early-warning model uses weather forecasts and hospital reports."
           }
         ],
         "grammar": [
           {
-            "pattern": "Relative clause with that",
-            "explanation_zh": "在英文中，that 可引導關係子句，修飾前面的名詞，例如 report that shows... 表示「會顯示……的報告」。子句補充說明該名詞的內容，讓句子比簡單句更完整。翻譯時可譯為「……的報告」。"
+            "pattern": "can + base verb",
+            "explanation_zh": "「can + 動詞原形」表示能力或可能性，後面直接接動詞原形，不加 to。例如：'Heavy rain can make drinking water dirty.'（大雨可能讓飲用水變髒）；'local teams can act quickly'（當地團隊可以迅速行動）。can 後面若接其他動詞，也都使用原形。"
           },
           {
-            "pattern": "First conditional with if + present simple",
-            "explanation_zh": "if 引導條件子句，主句常用 can 表示可能發生的結果，結構為 If + 現在式, 主句 can...，意為「如果……，就可以……」。此處說明使用多個服務時可以比較結果的條件與可能性。"
+            "pattern": "If + present simple, can + base verb",
+            "explanation_zh": "第一條件句「If + 現在式, can + 動詞原形」用來談論未來可能發生的情況及其結果。例如：'If the risk looks high, local teams can act quickly.'（如果風險看起來很高，當地團隊就能迅速行動）。If 子句用現在式表示條件，主句用 can 表示可能的結果。"
           }
         ]
       },
       "B2": {
-        "title": "Done obsessing over Spotify Wrapped? Meet the copycats",
+        "title": "El Niños can trigger disease outbreaks. Can surveillance get ahead of it?",
         "paragraphs_en": [
-          "If you spend too much time obsessing over Spotify Wrapped, you are not alone. Every December, the streaming giant releases a personalized summary of your listening habits, complete with your top artists, songs, genres, and the total number of minutes you spent listening. For many fans, sharing these results online has become a modern holiday ritual.",
-          "This year, Spotify attracted even more attention with a mysterious new feature known as Audio Twin. The tool creates a virtual version of the listener, analyzes years of data, and predicts which unfamiliar songs and artists might appeal to you next. Although some users found the idea impressive, others considered it unsettling to see an algorithm describe their identity so accurately. Social media was quickly filled with screenshots, jokes, and debates about whether the prediction truly understood each person's taste.",
-          "Meanwhile, rival platforms have developed their own versions. YouTube Music offers Recap, Apple Music provides Replay, and Amazon Music delivers Delivered, each highlighting listening trends in a slightly different way. Independent services such as Last.fm and Stats.fm go further by allowing users to track their habits throughout the year, not just in December.",
-          "The trend now extends beyond music. Readers can review their Year in Books on Goodreads, film fans can examine their viewing patterns on Letterboxd, and athletes can summarize their training with Strava's Year in Sport. For some people, comparing services is simply fun, yet for others it reveals how deeply technology shapes daily choices. Together, these copycats raise an enjoyable but important question: when companies know our tastes so well, how much of our identity are we willing to share?"
+          "El Niño is a natural climate pattern that begins with unusually warm water in the central and eastern Pacific Ocean. A particularly powerful event, often described as a Super El Niño, can affect weather far beyond the Pacific. This year, one such event is breaking temperature records and bringing extreme rainfall, drought, and heat to different regions at the same time.",
+          "Those extremes create perfect conditions for disease outbreaks. Floods can contaminate drinking water with bacteria and sewage, increasing the risk of cholera and other waterborne illnesses. Meanwhile, warmer temperatures and pools of standing water allow mosquitoes to breed more quickly, raising the threat of malaria and dengue. Drought can also force people to store unsafe water at home, creating further health risks.",
+          "Traditionally, surveillance systems have reacted after cases began to rise, which often leaves health authorities with little time to respond. A new early-warning model aims to change that by combining climate forecasts, satellite data, and local health records. By identifying environmental conditions linked to past outbreaks, the model can estimate where and when diseases are most likely to appear weeks or even months in advance.",
+          "If the model predicts a high risk, local teams can take preventive action before hospitals become overwhelmed. They might distribute clean water supplies, remove mosquito breeding sites, and prepare vaccines or medicines in areas that are expected to be affected. Researchers stress that technology alone is not enough, and communities must trust the warnings and act on them. Still, the approach offers a promising chance to get ahead of outbreaks rather than simply reacting to them."
         ],
         "paragraphs_zh": [
-          "如果你花太多時間沉迷於 Spotify Wrapped，你並不孤單。每年十二月，這家串流巨頭都會發布一份個人化的聆聽習慣摘要，其中包括你最喜歡的歌手、歌曲、音樂類型，以及你總共花了多少分鐘聆聽。對許多粉絲來說，在線上分享這些結果已成為一種現代的節日儀式。",
-          "今年，Spotify 因為一項名為 Audio Twin 的神祕新功能而吸引了更多關注。這個工具會建立一個虛擬的聆聽者分身，分析多年的資料，並預測你接下來可能喜歡哪些不熟悉的歌曲和歌手。儘管有些用戶覺得這個想法令人印象深刻，其他人則認為看到演算法如此準確地描述自己的身分令人不安。社群媒體很快被截圖、笑話，以及關於這項預測是否真的了解每個人的品味的辯論填滿。",
-          "同時，競爭對手平台也開發了自己的版本。YouTube Music 提供 Recap，Apple Music 提供 Replay，Amazon Music 提供 Delivered，每一個都以略有不同的方式呈現聆聽趨勢。Last.fm 和 Stats.fm 等獨立服務更進一步，允許用戶全年追蹤自己的習慣，而不僅僅是在十二月。",
-          "這個趨勢現在已經超越音樂。讀者可以在 Goodreads 上回顧他們的「年度書籍」，電影迷可以在 Letterboxd 上檢視他們的觀影模式，運動員則可以用 Strava 的「運動年回顧」總結他們的訓練。對某些人來說，比較不同服務純粹是為了好玩，但對其他人來說，它揭示了科技如何深刻地塑造日常選擇。這些模仿者共同提出一個有趣但重要的問題：當公司如此了解我們的品味時，我們願意分享多少自己的身分認同？"
+          "聖嬰現象是一種自然的氣候型態，起源於太平洋中部和東部異常溫暖的海水。一種特別強大的事件，常被稱為「超級聖嬰現象」，其影響可以遠超過太平洋。今年，一個這樣的事件正在打破溫度紀錄，並同時為不同地區帶來極端降雨、乾旱和高溫。",
+          "這些極端情況為疾病爆發創造了有利條件。洪水會用細菌和污水污染飲用水，增加霍亂和其他水媒疾病的風險。同時，較高的氣溫和一池池積水讓蚊子繁殖得更快，提高了瘧疾和登革熱的威脅。乾旱還會迫使人們在家中儲存不安全的用水，造成進一步的健康風險。",
+          "傳統上，監測系統都是在病例開始增加後才做出反應，這往往讓衛生主管機關沒有足夠時間應對。一個新的早期預警模型旨在透過結合氣候預報、衛星資料和當地衛生紀錄來改變這種情況。藉由找出與過去疫情有關的環境條件，該模型可以估算疾病最有可能在何時、何地出現，甚至能提前數週或數月預測。",
+          "如果模型預測風險很高，當地團隊可以在醫院不堪負荷之前採取預防行動。他們可能會分發乾淨的用水、清除蚊子的繁殖地點，並為預計受影響的地區準備疫苗或藥品。研究人員強調，科技本身並不足夠，社區必須信任這些警告並採取行動。不過，這個方法提供了一個很有希望的機會，讓我們能夠趕在疫情爆發之前採取行動，而不是只是事後被動反應。"
         ],
         "vocab": [
           {
-            "word": "obsess over",
-            "pos": "verb phrase",
-            "meaning_zh": "過度沉迷於；對……著迷（此處指不斷想著、查看 Spotify Wrapped）",
-            "example": "Do not obsess over your listening minutes all year."
-          },
-          {
-            "word": "personalized",
-            "pos": "adjective",
-            "meaning_zh": "個人化的；根據個人資料量身打造的",
-            "example": "Wrapped is a personalized summary made just for you."
-          },
-          {
-            "word": "algorithm",
-            "pos": "noun",
-            "meaning_zh": "演算法（用來分析資料並預測偏好的電腦程式邏輯）",
-            "example": "Spotify's algorithm tries to predict your future taste."
-          },
-          {
-            "word": "unsettling",
-            "pos": "adjective",
-            "meaning_zh": "令人不安的；讓人不自在的",
-            "example": "It was unsettling to see how well the app knew me."
-          },
-          {
-            "word": "track",
+            "word": "contaminate",
             "pos": "verb",
-            "meaning_zh": "追蹤；持續記錄（此處指全年記錄聆聽習慣）",
-            "example": "Last.fm can track your music habits throughout the year."
+            "meaning_zh": "污染；使受污染",
+            "example": "Floodwater can contaminate drinking water with sewage."
+          },
+          {
+            "word": "waterborne",
+            "pos": "adjective",
+            "meaning_zh": "經由水傳播的",
+            "example": "Cholera is a waterborne illness that spreads through unsafe water."
+          },
+          {
+            "word": "surveillance",
+            "pos": "noun",
+            "meaning_zh": "監測；系統性觀察與追蹤（此處指疾病監測）",
+            "example": "Disease surveillance helps authorities detect outbreaks early."
+          },
+          {
+            "word": "preventive",
+            "pos": "adjective",
+            "meaning_zh": "預防性的；事先防範的",
+            "example": "Preventive action can stop hospitals from becoming overwhelmed."
+          },
+          {
+            "word": "overwhelmed",
+            "pos": "adjective",
+            "meaning_zh": "不堪負荷的；應付不過來的",
+            "example": "Local hospitals became overwhelmed after cases rose rapidly."
           }
         ],
         "grammar": [
           {
-            "pattern": "Present perfect for recent change or development",
-            "explanation_zh": "現在完成式 have/has + 過去分詞表示過去發生並影響現在的狀態或變化，例如 has become 表示「已經成為」、have developed 表示「已經開發出」。它強調結果對現在的重要性，不只說明過去的一次動作。"
+            "pattern": "By + -ing clause",
+            "explanation_zh": "「By + 動詞 -ing」表示做某事的方法或手段，意為「藉由……」。例如：'By identifying environmental conditions..., the model can estimate...'（藉由找出環境條件，模型可以估算……）。句首的 By -ing 片語說明主句「如何」達成，常與 can、aims to 等動詞搭配。"
           },
           {
-            "pattern": "Concessive clause with although",
-            "explanation_zh": "although 意為「儘管」，用於引導讓步子句，先提出一種情況，再以主句表達相反或不同的看法，例如儘管有些人覺得印象深刻，另一些人卻感到不安。翻譯時可譯為「儘管……，但是……」。"
+            "pattern": "be likely / expected to + base verb",
+            "explanation_zh": "「be likely to + 原形」和「be expected to + 原形」表示某事很可能或預期將要發生，常用於預測與推估。例如：'diseases are most likely to appear'（疾病最有可能出現）；'areas that are expected to be affected'（預計會受影響的地區）。這比直接斷定更客觀，適合學術與新聞報導。"
           }
         ]
       },
       "C1": {
-        "title": "Done obsessing over Spotify Wrapped? Meet the copycats",
+        "title": "El Niños can trigger disease outbreaks. Can surveillance get ahead of it?",
         "paragraphs_en": [
-          "By early December, the annual ritual is already under way: millions of Spotify users open their Wrapped summaries, scrutinize their listening statistics with a mixture of pride and disbelief, and promptly broadcast the results across social media. Ostensibly a marketing triumph, Wrapped has evolved into something far more culturally significant—a personalized archive that transforms opaque behavioral data into a vivid narrative about identity, taste, and the passage of time in an age of algorithmic self-knowledge.",
-          "The 2026 edition, however, pushed the concept into uncannier territory with the introduction of Audio Twin, a mysterious digital counterpart constructed from years of streaming history. Rather than merely reporting what users have heard, the feature purports to model who they are and, more provocatively, who they might become. It recommends unfamiliar artists aligned with latent preferences, prompting some listeners to marvel at its precision while others recoil at the sensation of being known, perhaps too well, by a machine.",
-          "Spotify is by no means alone in capitalizing on this impulse. YouTube Music's Recap, Apple Music Replay, and Amazon Music Delivered each distill listening behavior into shareable highlights, albeit with differing emphases and aesthetics. Third-party ecosystems such as Last.fm and Stats.fm extend the logic further, offering continuous analytics for devotees who regard music consumption as data to be interrogated year-round, rather than a seasonal celebration.",
-          "Moreover, the copycat phenomenon now transcends music altogether. Goodreads synthesizes a Year in Books, Letterboxd charts cinematic habits, and Strava compiles a Year in Sport, each transforming everyday activity into a quantified self-portrait. Collectively, these services compel us to confront an ambivalent reality: while the summaries are entertaining and often remarkably accurate, they also normalize the continuous extraction of intimate behavioral data, monetized through engagement, prediction, and, ultimately, influence over future choices. If Wrapped fatigue has set in, alternatives abound; if curiosity prevails, the invitation is to compare, reflect, and ask what our data reveals—and what it quietly conceals."
+          "El Niño, the recurrent warming of surface waters in the equatorial Pacific, is far more than a regional meteorological anomaly. When a 'Super El Niño' intensifies, as the current record-breaking event has, its atmospheric teleconnections redistribute rainfall, temperature, and storm activity across continents. The consequences can be paradoxical in proximity yet devastating in aggregate: torrential flooding in some regions, prolonged drought in others, and heat extremes that strain ecosystems and public health systems alike.",
+          "Such climatic perturbations create fertile conditions for infectious disease transmission. Floodwater contaminated by bacteria and sewage facilitates waterborne outbreaks such as cholera, while stagnant pools and elevated temperatures accelerate mosquito breeding cycles, amplifying exposure to malaria and dengue. Drought-driven water scarcity, meanwhile, compels households to store water in unsafe containers, inadvertently creating domestic breeding habitats and compounding vulnerability among populations already marginalized by poverty and limited infrastructure.",
+          "Historically, disease surveillance has been largely reactive, detecting spikes in clinical cases only after transmission was well established. An emerging early-warning framework seeks to invert that paradigm by integrating seasonal climate forecasts, remote-sensing data, and epidemiological records into predictive models. By correlating environmental anomalies with the spatiotemporal patterns of previous outbreaks, researchers can generate probabilistic forecasts weeks or months ahead, identifying both geographic hotspots and windows of heightened risk with unprecedented specificity.",
+          "When such forecasts signal elevated risk, public health authorities can mobilize preemptively—distributing safe water supplies, implementing vector control, and prepositioning vaccines and therapeutics—before health systems become overwhelmed. Analysts caution, however, that predictive capacity alone does not guarantee effective response; sustained community engagement, institutional coordination, and equitable resource allocation remain indispensable. Nevertheless, if these systems prove reliable, they may represent a fundamental shift from retrospective crisis management toward anticipatory governance, enabling societies to intervene ahead of rather than in the aftermath of catastrophe. Such integration of climate science and epidemiology could redefine pandemic preparedness in an era increasingly shaped by anthropogenic climate change and interconnected global vulnerabilities."
         ],
         "paragraphs_zh": [
-          "到十二月初，一年一度的儀式已經展開：數百萬 Spotify 用戶打開他們的 Wrapped 摘要，以一種混合著自豪與難以置信的心情仔細檢視自己的聆聽統計，並立即在社群媒體上發布結果。表面上看，Wrapped 是一場行銷勝利，但它已演變成更具文化意義的事物——一份個人化的檔案，將不透明的行為資料轉化為關於身分、品味與時間流逝的生動敘事，在這個演算法自我認知的時代尤為如此。",
-          "然而，2026 年的版本隨著 Audio Twin 的推出，將這個概念推向更令人不安的領域。Audio Twin 是由多年串流歷史所建構出的神祕數位分身。它不僅僅報告用戶聽過什麼，更聲稱要建立模型來描繪他們是誰，甚至更具挑釁性地，描繪他們可能成為誰。它推薦符合潛在偏好的不熟悉歌手，讓一些聆聽者驚嘆其準確性，同時讓其他人對被機器如此了解——或許是了解得太過透徹——的感覺感到退縮。",
-          "Spotify 絕不是唯一利用這種衝動的服務。YouTube Music 的 Recap、Apple Music Replay 和 Amazon Music Delivered 都將聆聽行為提煉成可分享的亮點，儘管強調和美學各不相同。Last.fm 和 Stats.fm 等第三方生態系統則更進一步，為那些將音樂消費視為全年都值得探究的資料，而非季節性慶祝的愛好者，提供持續的分析。",
-          "此外，這種模仿現象現在已完全超越音樂。Goodreads 製作「年度書籍」摘要，Letterboxd 圖表呈現電影習慣，Strava 則彙編「運動年回顧」，每一個都將日常活動轉化為量化的自我肖像。這些服務共同迫使我們面對一個矛盾的現實：雖然這些摘要既有趣又往往驚人地準確，但它們也使持續提取親密的行為資料正常化，而這些資料最終透過參與與預測而變現，並深遠影響未來的選擇。如果 Wrapped 疲勞已經出現，替代方案比比皆是；如果好奇心占上風，邀請就在於比較、反思，並追問我們的資料揭示了什麼——以及它悄悄隱藏了什麼。"
+          "聖嬰現象是赤道太平洋海面水溫反覆升溫的現象，它遠不只是一種區域性的氣象異常。當「超級聖嬰現象」增強時——正如目前這場打破紀錄的事件——其大氣遙相關會跨越各大洲重新分配降雨、溫度與風暴活動。其後果在近距離看似矛盾，但在整體層面卻極具破壞性：有些地區遭遇滂沱洪水，有些地區長期乾旱，還有極端高溫衝擊生態系統與公共衛生體系。",
+          "這樣的氣候擾動為傳染病傳播創造了有利條件。受細菌和污水污染的洪水促進了霍亂等水媒疫情爆發，而靜止的積水和高升的氣溫則加速蚊子繁殖週期，放大了瘧疾和登革熱的暴露風險。與此 indebtedness同時，乾旱造成的水資源短缺迫使家庭以不安全的容器儲水，無意間創造了家戶內的繁殖棲地，並加劇了那些因貧困與基礎設施有限而已被邊緣化人口的脆弱性。",
+          "從歷史上看，疾病監測在很大程度上是被動反應的，只有在傳播已經確立之後，才能偵測到臨床病例的激增。一種新興的早期預警框架旨在透過將季節性氣候預報、遙測資料與流行病學紀錄整合進預測模型，來顛覆這種典範。藉由將環境異常與先前疫情的時空模式相互關聯，研究人員可以提前數週或數月產生機率預測，以前所未有的精確度，找出地理熱點與風險升高的時間窗口。",
+          "當這類預測顯示風險升高時，公共衛生主管機關可以在衛生體系不堪負荷之前預先動員——分發安全用水、實施病媒控制，並預先調配疫苗與治療藥物。然而，分析人士警告，單憑預測能力並不保證有效的應對；持續的社區參與、機構協調與公平的資源分配仍不可或缺。儘管如此，如果這些系統證明可靠，它們可能代表了一種根本轉變：從回溯性的危機管理走向前瞻性的治理，使社會得以在災難發生之前、而非之後介入。這種將氣候科學與流行病學加以整合的做法，可能重新定義在一個日益受人為氣候變遷與相互連結的全球脆弱性所形塑的時代中的大流行病防備。"
         ],
         "vocab": [
           {
-            "word": "scrutinize",
-            "pos": "verb",
-            "meaning_zh": "仔細檢視；仔細審視（此處指仔細看自己的聆聽統計）",
-            "example": "Fans scrutinize every statistic in their Wrapped summary."
-          },
-          {
-            "word": "counterpart",
+            "word": "teleconnections",
             "pos": "noun",
-            "meaning_zh": "對應事物；分身（此處指 Audio Twin 這個數位分身）",
-            "example": "Audio Twin is a digital counterpart built from your listening history."
+            "meaning_zh": "遙相關（此處指太平洋氣候變化影響遠方地區天氣的機制）",
+            "example": "Pacific teleconnections can produce floods in one region and drought in another."
           },
           {
-            "word": "latent",
+            "word": "perturbations",
+            "pos": "noun",
+            "meaning_zh": "擾動；干擾（此處指氣候系統的異常變化）",
+            "example": "Climatic perturbations can accelerate infectious disease transmission."
+          },
+          {
+            "word": "spatiotemporal",
             "pos": "adjective",
-            "meaning_zh": "潛在的；尚未明顯表現的",
-            "example": "The feature recommends artists aligned with your latent preferences."
+            "meaning_zh": "時空的；與時間和空間分布有關的",
+            "example": "The model maps the spatiotemporal patterns of previous outbreaks."
           },
           {
-            "word": "transcend",
-            "pos": "verb",
-            "meaning_zh": "超越；超出……範圍",
-            "example": "The copycat phenomenon now transcends music altogether."
+            "word": "preemptively",
+            "pos": "adverb",
+            "meaning_zh": "預先地；未雨綢繆地在問題發生前主動行動",
+            "example": "Authorities acted preemptively before cases began to rise."
           },
           {
-            "word": "ambivalent",
+            "word": "anticipatory",
             "pos": "adjective",
-            "meaning_zh": "矛盾的；又喜歡又不安的",
-            "example": "Users feel ambivalent about how much data apps collect."
+            "meaning_zh": "前瞻性的；基於預期而提前因應的",
+            "example": "Anticipatory governance seeks to prevent crises before they escalate."
           }
         ],
         "grammar": [
           {
-            "pattern": "Participial clauses as post-modifiers",
-            "explanation_zh": "分詞短語可置於名詞之後，作為省略關係代詞的修飾語，例如 constructed from years of streaming history 修飾 counterpart，transforming everyday activity 修飾 services 前的 each。閱讀時先找到被修飾的名詞，再理解分詞所補充的動作或狀態，能幫助拆解長句。"
+            "pattern": "-ing participial clauses for elaboration",
+            "explanation_zh": "分詞片語（-ing 片語）可附加說明主句的伴隨行動或進一步細節，形成緊密的學術句式。例如：'mobilize preemptively—distributing safe water supplies, implementing vector control, and prepositioning vaccines...'（以破折號補充說明「預先動員」的具體內容）；'identifying both geographic hotspots and windows of heightened risk'（找出熱點與風險升高的時間窗口）。讀者需先找到主要動詞，才能理解這些附加資訊。"
           },
           {
-            "pattern": "Concessive contrast with while and rather than",
-            "explanation_zh": "while 可引導讓步子句表示「雖然……」，rather than 則表示「而不是……」，兩者都用來建立對比。第一種強調儘管有娛樂性，仍有隱憂；第二種用於指出功能不只是報告過去，而是進一步建模身分。理解這些連接詞能看清作者的評價立場。"
+            "pattern": "If + present simple, may + base verb (hypothetical hedging)",
+            "explanation_zh": "條件句「If + 現在式」配合 may 可以表達較謹慎、假設性的推論，符合學術語氣，避免過度斷言。例如：'if these systems prove reliable, they may represent a fundamental shift...'（如果這些系統證明可靠，它們可能代表一種根本轉變）。prove reliable 意為「經證實可靠」，may 顯示結果尚待驗證。"
           }
         ]
       },
       "quiz": [
         {
-          "question": "What does Spotify Wrapped show users?",
+          "question": "What happens during El Niño?",
           "options": [
-            "Only movie recommendations from the past year",
-            "Favorite songs, artists, and playlists from the past year",
-            "The weather in December",
-            "How to create a new playlist"
+            "Water in the Pacific becomes warmer than usual.",
+            "Weather becomes cooler everywhere.",
+            "Mosquitoes disappear.",
+            "People stop getting sick."
+          ],
+          "answer_index": 0
+        },
+        {
+          "question": "How can heavy rain and floods lead to disease?",
+          "options": [
+            "They help mosquitoes grow only.",
+            "They can make drinking water dirty.",
+            "They make weather colder.",
+            "They clean all water."
           ],
           "answer_index": 1
         },
         {
-          "question": "What is Audio Twin?",
+          "question": "What does the early-warning model do?",
           "options": [
-            "A song by a famous artist",
-            "A phone made by Spotify",
-            "A mysterious digital copy of your music taste",
-            "A concert ticket for December"
+            "It waits until many people are sick.",
+            "It only checks hospital medicine.",
+            "It uses weather and health information to predict risk early.",
+            "It stops all rain."
           ],
           "answer_index": 2
         },
         {
-          "question": "According to the article, which app is for runners?",
+          "question": "What is the main purpose of the early-warning model?",
           "options": [
-            "Goodreads",
-            "Letterboxd",
-            "YouTube Music",
-            "Strava"
+            "To react after hospitals are overwhelmed.",
+            "To identify likely outbreak locations and times in advance.",
+            "To replace local health teams.",
+            "To control rainfall worldwide."
+          ],
+          "answer_index": 1
+        },
+        {
+          "question": "Which conditions increase mosquito-borne disease risk?",
+          "options": [
+            "Cold temperatures and drought alone.",
+            "Clean water supplies and fewer breeding sites.",
+            "Warmer temperatures and standing water.",
+            "Floods that remove all mosquitoes."
+          ],
+          "answer_index": 2
+        },
+        {
+          "question": "What do researchers stress in the final paragraph?",
+          "options": [
+            "Technology alone is not enough without community trust and action.",
+            "Communities should ignore warnings.",
+            "Medicines are unnecessary.",
+            "Models must wait until cases rise."
+          ],
+          "answer_index": 0
+        },
+        {
+          "question": "What are atmospheric teleconnections in the passage?",
+          "options": [
+            "Local storms with no outside influence.",
+            "Mechanisms by which Pacific warming redistributes weather patterns across continents.",
+            "Satellite systems for forecasting.",
+            "Chemical reactions in floodwater."
+          ],
+          "answer_index": 1
+        },
+        {
+          "question": "How does the proposed framework differ from historical surveillance?",
+          "options": [
+            "It relies solely on clinical case reports after transmission peaks.",
+            "It focuses only on drought prediction.",
+            "It combines environmental and epidemiological data to anticipate outbreaks weeks or months ahead.",
+            "It eliminates the need for public health response."
+          ],
+          "answer_index": 2
+        },
+        {
+          "question": "Why is predictive capacity alone insufficient?",
+          "options": [
+            "Because vaccines cannot be prepositioned.",
+            "Because climate data are irrelevant to disease.",
+            "Because authorities should wait for catastrophe.",
+            "Because response also depends on engagement, coordination, and equitable resources."
           ],
           "answer_index": 3
         }
       ]
     },
     {
-      "id": "2026-12-12-7",
+      "id": "2026-12-13-7",
       "category": "Public Health",
-      "published": "2024-12-01",
-      "source_url": "https://www.statnews.com/2026/12/12/beam-therapeutics-crispr-therapy-sickle-cell-disease/?utm_campaign=rss",
+      "published": "ASH annual meeting report (STAT+)",
+      "source_url": "https://www.statnews.com/2026/12/13/blood-cancer-fecal-microbiota-capsules-graft-v-host-ash-meeting/?utm_campaign=rss",
       "B1": {
-        "title": "B1",
+        "title": "Fecal capsules may help blood cancer patients",
         "paragraphs_en": [
-          "Beam Therapeutics has reported strong results from a key study of its new CRISPR therapy for sickle cell disease. The treatment is given only once. In the study, it stopped episodes of severe pain in patients. These painful episodes, called vaso-occlusive crises, are a major problem for people with this disease.",
-          "The therapy, called BEAM-101, works by editing DNA inside blood stem cells taken from the patient. Scientists remove the cells, change them in a laboratory, and then put them back into the body. The edited cells make healthy fetal hemoglobin, a type of protein in red blood cells that helps carry oxygen.",
-          "Doctors said the results were encouraging. Patients in the study did not have severe pain episodes after receiving the treatment. They also did not show serious side effects linked to the therapy. However, the study included only a small number of patients, and scientists need to follow them for a longer time.",
-          "If future results stay positive, the therapy could help many people around the world. Sickle cell disease affects millions of people and can cause pain, organ damage, and early death. Beam Therapeutics plans to continue the study and share more data with regulators. For patients and families, the news brings new hope."
+          "Patients who have blood cancer often need a blood cell transplant. This treatment can save lives, but it can also cause serious problems. One common problem is graft-versus-host disease, or GVHD. In this condition, the new immune cells attack the patient's body. It can cause pain in the gut and other serious illness.",
+          "At a large blood meeting in the United States, doctors shared new data from a small study. Some transplant patients took special capsules for one week. The capsules contained healthy bacteria from donor stool. This treatment is called fecal microbiota transplant, or FMT. Doctors hope the healthy bacteria can protect the gut.",
+          "In the study, patients who took the capsules had fewer cases of severe GVHD. Severe means the disease was very strong and dangerous. The group that did not take the capsules had more serious problems. This result is important because severe GVHD can be fatal.",
+          "Doctors say we need more research with more patients. The capsules seemed safe in this study, but treatment is still new. In the future, this simple method may help many patients after transplant. It may also lower the risk of complications and help people recover faster."
         ],
         "paragraphs_zh": [
-          "Beam Therapeutics 發表了其新型 CRISPR 療法治療鐮狀細胞疾病的關鍵研究的強勁成果。該療法只需接受一次。在研究中，它使患者的嚴重疼痛發作停止。這些疼痛發作被稱為血管阻塞性危象，是這種疾病患者的一個主要問題。",
-          "這個被稱為 BEAM-101 的療法，是透過編輯取自患者的血液幹細胞內部的 DNA 來運作。科學家取出細胞，在實驗室中改變它們，然後將它們放回體內。經過編輯的細胞會製造健康的胎兒血紅蛋白，這是一種位於紅血球內、能幫助輸送氧氣的蛋白質。",
-          "醫生表示，這些結果令人鼓舞。研究中的患者在接受治療後並未出現嚴重的疼痛發作。他們也沒有出現與該療法相關的嚴重副作用。然而，這項研究只包含少數患者，科學家需要追蹤他們更長的時間。",
-          "如果未來的結果保持正面，這種療法可能幫助世界上的許多人。鐮狀細胞疾病影響數百萬人，並可能造成疼痛、器官損傷和早逝。Beam Therapeutics 計劃繼續進行這項研究，並與監管機構分享更多數據。對患者和家屬而言，這則新聞帶來了新希望。"
+          "患有血癌的病人通常需要接受血細胞移植。這種治療可以拯救生命，但也可能引起嚴重問題。一種常見問題是移植物抗宿主疾病，簡稱 GVHD。在這種情況下，新的免疫細胞會攻擊病人的身體。它會引起腸道疼痛和其他嚴重疾病。",
+          "在美國一場大型血液醫學會議上，醫生分享了一項小型研究的新數據。有些移植病人服用了特殊膠囊，為期一週。膠囊內含來自捐贈者糞便的健康細菌。這種治療稱為糞便微生物移植，簡稱 FMT。醫生希望健康細菌能保護腸道。",
+          "在研究中，服用膠囊的病人嚴重 GVHD 的病例較少。嚴重表示疾病非常強烈且危險。沒有服用膠囊的那組出現了更多嚴重的問題。這個結果很重要，因為嚴重的 GVHD 可能致命。",
+          "醫生表示，我們需要針對更多病人進行更多研究。膠囊在這項研究中看起來安全，但這種治療仍然很新。在未來，這種簡單的方法可能幫助許多移植後的病人。它也可能降低併發症的風險，幫助人們更快康復。"
         ],
         "vocab": [
           {
-            "word": "therapy",
-            "pos": "noun",
-            "meaning_zh": "療法；治療（指以編輯基因治療疾病的方法）",
-            "example": "The new therapy is given only once to patients."
+            "word": "transplant",
+            "pos": "noun (n.)",
+            "meaning_zh": "移植（手術）",
+            "example": "She needs a transplant to treat her blood cancer."
           },
           {
-            "word": "episode",
-            "pos": "noun",
-            "meaning_zh": "一次發作；一次事件（指嚴重疼痛的一次發作）",
-            "example": "She had a severe pain episode last night."
+            "word": "capsule",
+            "pos": "noun (n.)",
+            "meaning_zh": "膠囊",
+            "example": "The capsule should be taken with water."
           },
           {
             "word": "severe",
-            "pos": "adjective",
-            "meaning_zh": "嚴重的；劇烈的（修飾疼痛或副作用的強度）",
-            "example": "He experienced severe pain before the treatment."
+            "pos": "adjective (adj.)",
+            "meaning_zh": "嚴重的",
+            "example": "He has severe pain after the surgery."
           },
           {
-            "word": "stem cells",
-            "pos": "noun",
-            "meaning_zh": "幹細胞（體內能製造新血球的細胞）",
-            "example": "Doctors took stem cells from the patient's blood."
+            "word": "complication",
+            "pos": "noun (n.)",
+            "meaning_zh": "併發症",
+            "example": "Diabetes is a common complication of obesity."
           },
           {
-            "word": "side effects",
-            "pos": "noun phrase",
-            "meaning_zh": "副作用（治療可能帶來的不良反應）",
-            "example": "The study found no serious side effects."
+            "word": "recover",
+            "pos": "verb (v.)",
+            "meaning_zh": "康復；恢復健康",
+            "example": "She recovered quickly after the operation."
           }
         ],
         "grammar": [
           {
-            "pattern": "has + past participle",
-            "explanation_zh": "現在完成式使用 has 或 have 加上過去分詞，表示過去已發生但結果仍與現在有關的事件或最新消息。本文用 has reported 報導研究結果，強調這是最新的進展與成果。"
+            "pattern": "relative clause with who/that: patients who took..., the group that did not...",
+            "explanation_zh": "用 who 修飾人、that 修飾事物，放在名詞後面說明是誰或是什麼，幫助讀者了解是哪一群人。"
           },
           {
-            "pattern": "If + present simple, ... could + verb",
-            "explanation_zh": "第一條件句的 If 子句使用現在簡單式，表達未來可能實現的情況；主句使用 could 加動詞原形，表達可能的結果。本文用 If future results stay positive, the therapy could help ... 表示如果未來結果持續正面，療法可能幫助許多人。"
+            "pattern": "modal may/can for possibility: may help, can be fatal",
+            "explanation_zh": "may 表示可能性、can 表示能力或可能性；新聞用 may 來保留推測語氣，避免過度斷言。"
           }
         ]
       },
       "B2": {
-        "title": "B2",
+        "title": "Fecal capsules may reduce GVHD risk",
         "paragraphs_en": [
-          "Beam Therapeutics announced strong results on Tuesday from a key study of BEAM-101, its one-time CRISPR therapy for sickle cell disease. According to the company, the treatment eliminated episodes of severe pain, known as vaso-occlusive crises, in patients who received it. Previously, these unpredictable episodes were a defining feature of the disease and a major cause of hospital visits.",
-          "Sickle cell disease is caused by a single error in the gene for hemoglobin, the protein that carries oxygen in red blood cells. This error changes the shape of the cells, making them stiff and sickle-shaped. As a result, they can block small blood vessels, cut off oxygen supply, and trigger intense pain. BEAM-101 aims to solve this problem at its source by editing the patients' own blood stem cells.",
-          "In the procedure, doctors collect stem cells from a patient and send them to a laboratory, where scientists use CRISPR base editing to switch on fetal hemoglobin production. The corrected cells are then infused back into the patient, where they grow and produce healthy red blood cells. In the study, patients experienced no severe pain episodes during the months after treatment, and investigators reported no serious safety signals linked to the therapy.",
-          "Experts say the findings are promising, although the study is still small and follow-up has been relatively short. Researchers will need to track patients longer to confirm that the benefit lasts and to watch for rare side effects. Beam Therapeutics plans to enroll more patients and discuss the data with regulators. If the therapy proves durable, it could offer a long-term solution for millions worldwide."
+          "Blood cell transplants can cure dangerous blood cancers such as leukemia and lymphoma, but the procedure carries major risks. One of the most feared complications is graft-versus-host disease, or GVHD, which occurs when immune cells from the donor attack the recipient's healthy tissues. Severe GVHD, especially when it affects the gut, can cause intense diarrhea, abdominal pain, malnutrition, and even death despite medication.",
+          "Now, new data presented at the annual meeting of the American Society of Hematology, known as ASH, suggest that a surprisingly simple intervention may reduce that risk. Researchers reported that transplant patients who swallowed fecal microbiota capsules for one week experienced fewer cases of severe GVHD than patients who did not receive the treatment. The finding attracted attention because preventing GVHD is a central goal in transplant medicine.",
+          "Fecal microbiota transplant, or FMT, involves transferring healthy bacteria from a donor's screened stool into a patient's digestive system. The capsules are designed to restore a balanced microbiome, which antibiotics and chemotherapy often disrupt during cancer treatment. Researchers believe that by protecting the gut lining and supporting healthy bacteria, the treatment may calm the immune reaction that drives GVHD.",
+          "Although the study was small and included only a limited number of transplant patients, the difference between the two groups was notable. Patients taking the capsules reported no serious side effects linked to the treatment. The researchers cautioned that larger and longer trials are still needed before FMT capsules can become standard care. If future results confirm these findings, a week of capsules could offer patients a safer recovery and fewer life-threatening complications."
         ],
         "paragraphs_zh": [
-          "Beam Therapeutics 於週二宣布，其一次性 CRISPR 療法 BEAM-101 在鐮狀細胞疾病關鍵研究中取得了強勁的成果。根據該公司的說法，這項治療消除了接受治療患者的嚴重疼痛發作，這類發作被稱為血管阻塞性危象。先前，這些難以預測的發作是該疾病的典型特徵，也是住院就醫的主要原因。",
-          "鐮狀細胞疾病是由血紅蛋白基因中的一個錯誤所引起的，血紅蛋白是紅血球中負責輸送氧氣的蛋白質。這個錯誤改變了細胞的形狀，使它們變硬並呈鐮刀形。結果是，它們可能阻塞小血管、切斷氧氣供應，並引發劇烈疼痛。BEAM-101 旨在透過編輯患者自身的血液幹細胞，從源頭解決這個問題。",
-          "在這個程序中，醫生從患者體內收集幹細胞，並將它們送往實驗室，科學家在那裡使用 CRISPR 鹼基編輯來啟動胎兒血紅蛋白的生成。經過修正的細胞隨後被輸回患者體內，並在那裡生長、產生健康的紅血球。在研究中，患者在治療後的幾個月內沒有經歷嚴重的疼痛發作，研究人員也未報告與這項療法相關的嚴重安全訊號。",
-          "專家表示，這些發現雖然令人鼓舞，但這項研究規模仍然很小，追蹤時間也相對較短。研究人員將需要更長時間地追蹤患者，以確認效益是否持續，並留意罕見的副作用。Beam Therapeutics 計劃招募更多患者，並與監管機構討論這些數據。如果這項療法被證實具有持久性，它可能為全球數百萬人提供長期的解決方案。"
+          "血細胞移植可以治癒白血病和淋巴瘤等危險的血癌，但此手術過程伴有重大風險。最令人擔憂的併發症之一是移植物抗宿主疾病（GVHD），即捐贈者的免疫細胞攻擊受者的健康組織。當嚴重 GVHD 影響腸道時，會引起劇烈腹瀉、腹痛、營養不良，甚至在用藥情況下仍可能導致死亡。",
+          "如今，在美國血液學會年會（簡稱 ASH）上發表的新數據表明，一種出人意料簡單的干預措施可能降低該風險。研究人員報告稱，吞服糞便微生物膠囊一週的移植患者，嚴重 GVHD 病例少於未接受治療的患者。由於預防 GVHD 是移植醫學的核心目標，這一發現引起了廣泛關注。",
+          "糞便微生物移植（FMT）涉及將篩選後捐贈者糞便中的健康細菌轉移到患者的消化系統。這些膠囊旨在恢復平衡的微生物群，而抗生素和化療在癌症治療期間經常會破壞這種平衡。研究人員認為，通過保護腸道內膜並支持健康細菌，該治療可能平息驅動 GVHD 的免疫反應。",
+          "儘管這項研究規模較小，僅包括有限數量的移植患者，但兩組之間的差異顯著。服用膠囊的患者報告稱，沒有出現與治療相關的嚴重副作用。然而，研究人員警告，在 FMT 膠囊成為標準治療之前，仍需要更大規模、更長時間的試驗。如果未來的結果證實這些發現，一週的膠囊療程可以讓患者康復更安全，並減少危及生命的併發症。"
         ],
         "vocab": [
           {
-            "word": "eliminate",
-            "pos": "verb",
-            "meaning_zh": "消除；根除（指治療使疼痛發作不再發生）",
-            "example": "The treatment eliminated severe pain episodes in patients."
+            "word": "present",
+            "pos": "verb (v.)",
+            "meaning_zh": "（正式）呈現；發表（數據）",
+            "example": "They presented new data at the ASH annual meeting."
           },
           {
-            "word": "unpredictable",
-            "pos": "adjective",
-            "meaning_zh": "無法預測的；難以預料的（修飾疼痛發作何時發生）",
-            "example": "Unpredictable pain episodes made daily life difficult."
+            "word": "screened",
+            "pos": "verb (v.)",
+            "meaning_zh": "篩選（捐贈者）",
+            "example": "Researchers screened donors carefully for infections."
           },
           {
-            "word": "hemoglobin",
-            "pos": "noun",
-            "meaning_zh": "血紅蛋白（血紅素）；紅血球中負責攜帶氧氣的蛋白質",
-            "example": "Fetal hemoglobin helps cells carry oxygen safely."
+            "word": "microbiome",
+            "pos": "noun (n.)",
+            "meaning_zh": "微生物群（體內微生物總稱）",
+            "example": "Antibiotics can disrupt the gut microbiome."
           },
           {
-            "word": "infuse",
-            "pos": "verb",
-            "meaning_zh": "輸注；注入（將處理過的細胞送回患者體內）",
-            "example": "Doctors infused the corrected cells back into the patient."
+            "word": "notable",
+            "pos": "adjective (adj.)",
+            "meaning_zh": "顯著的；值得注意的",
+            "example": "The small trial showed a notable difference between groups."
           },
           {
-            "word": "durable",
-            "pos": "adjective",
-            "meaning_zh": "持久的；能長期維持的（指療效能持續的時間）",
-            "example": "Researchers must confirm whether the benefit is durable."
+            "word": "cautioned",
+            "pos": "verb (v.)",
+            "meaning_zh": "警告；提醒謹慎",
+            "example": "The researchers cautioned against drawing firm conclusions yet."
           }
         ],
         "grammar": [
           {
-            "pattern": "be + past participle",
-            "explanation_zh": "被動語態使用 be 動詞加過去分詞，強調動作的承受者或科學過程本身，而不強調執行者。本文用 is caused by ... 解釋疾病成因，並用 are then infused ... 說明治療程序，符合科技新聞客觀、中立的寫法。"
+            "pattern": "concession with Although: Although the study was small, ...",
+            "explanation_zh": "Although 引起讓步狀語從句，主句照常陳述。Although the study was small, the difference was notable 意為「儘管研究規模小，差異仍顯著」，常用於平衡或轉折語氣。"
           },
           {
-            "pattern": "relative clauses with who, where, that",
-            "explanation_zh": "關係子句放在先行詞之後補充資訊：who 指人，where 指地點或情境，that 指事物。本文有 patients who received it、a laboratory, where scientists use ... 以及 disease that affects millions ...，使長句更緊密、資訊更完整。"
+            "pattern": "defining relative clauses: patients who..., a microbiome which...",
+            "explanation_zh": "defining relative clause 用 who/that 修飾先行詞並限制其範圍，如 patients who swallowed capsules、a microbiome which antibiotics disrupt，幫助讀者精確定位是哪一群患者或哪個群落。"
           }
         ]
       },
       "C1": {
-        "title": "C1",
+        "title": "Oral fecal microbiota may mitigate severe GVHD",
         "paragraphs_en": [
-          "Beam Therapeutics has posted compelling results from a pivotal study of BEAM-101, its one-time, ex vivo CRISPR-based therapy for sickle cell disease. The company reported that treated patients were free from severe vaso-occlusive crises, the acute pain episodes that characterize the disease, during the follow-up period examined so far. The data, presented as an early but important proof of concept, suggest that a single intervention may fundamentally alter the course of a lifelong, progressive disorder.",
-          "Sickle cell disease stems from a point mutation in the beta-globin gene, which distorts hemoglobin and causes red blood cells to assume a rigid, crescent shape. These abnormal cells hemolyze prematurely and aggregate in the microvasculature, precipitating vaso-occlusion, tissue ischemia, and recurrent episodes of debilitating pain. Over time, cumulative organ damage can lead to stroke, pulmonary complications, and premature mortality, despite advances in supportive and disease-modifying care.",
-          "BEAM-101 employs CRISPR base editing, a precise technology designed to make targeted changes to DNA without creating double-strand breaks. Patient-derived hematopoietic stem cells are collected, edited ex vivo to reactivate fetal hemoglobin production, and subsequently reinfused following conditioning. The reconstituted stem cells give rise to red blood cells containing high levels of fetal hemoglobin, which compensates for the defective adult protein and inhibits sickling. Notably, investigators observed no severe vaso-occlusive crises after infusion and reported no treatment-related serious adverse events in the initial cohort.",
-          "Nevertheless, enthusiasm must be tempered by the study's limitations. The cohort remains small, follow-up is limited, and longer-term durability and safety have yet to be established. Questions also persist regarding manufacturing complexity, treatment cost, access in low-resource settings, and comparative benefit relative to other emerging gene therapies. Beam Therapeutics intends to expand enrollment, extend observation, and engage regulators on a potential registration pathway. Clinical researchers and patient advocates worldwide are watching developments with cautious optimism. If these results are sustained, BEAM-101 could represent a transformative, potentially curative option for patients who currently face limited therapeutic alternatives."
+          "For patients with hematologic malignancies, allogeneic blood cell transplantation can be curative, yet its benefits are tempered by a substantial risk of serious complications. Despite advances in donor matching and prophylaxis, many patients still experience devastating sequelae that prolong hospitalization and compromise quality of life. Among these, acute graft-versus-host disease remains a leading cause of morbidity and mortality, particularly when severe gastrointestinal involvement develops. In this setting, donor immune cells, recognizing the recipient's tissues as foreign, unleash an inflammatory cascade that can culminate in refractory diarrhea, profound pain, and malnutrition.",
+          "Data presented at the annual meeting of the American Society of Hematology suggest that an orally administered fecal microbiota regimen may mitigate that risk. In the study, transplant recipients who swallowed fecal microbiota capsules over the course of a week subsequently developed severe graft-versus-host disease less frequently than patients who did not receive the intervention. For clinicians long frustrated by the limited efficacy of preventive strategies, the signal is therefore noteworthy, albeit preliminary.",
+          "The rationale for the approach lies in the vulnerability of the gut microbiome during transplantation, when intensive chemotherapy and antibiotics disproportionately deplete beneficial microbial communities. Fecal microbiota transplantation, delivered in capsule form, is intended to replenish those communities and restore intestinal homeostasis. Because the capsules can be swallowed rather than administered invasively, the strategy may be more acceptable to patients burdened by complex care. By re-establishing a more resilient microbial ecosystem, investigators hypothesize, the treatment may attenuate the mucosal injury and dysregulated immune activation that precipitate graft-versus-host disease.",
+          "Nevertheless, enthusiasm should be tempered by methodological caution. The cohort was small, follow-up remains limited, and questions persist regarding optimal donor selection, dosing, durability, and long-term safety. Larger randomized trials will be essential to determine whether the observed reduction in severe complications is reproducible and clinically meaningful. If validated, however, a brief course of oral capsules could represent an accessible adjunct to transplantation, potentially shifting prevention from reactive immunosuppression toward proactive restoration of the microbiome."
         ],
         "paragraphs_zh": [
-          "Beam Therapeutics 發表了其一次性體外 CRISPR 療法 BEAM-101 治療鐮狀細胞疾病的關鍵性研究中令人信服的成果。該公司報告指出，接受治療的患者在迄今為止檢視的追蹤期間內，未出現嚴重的血管阻塞性危象，亦即此疾病特有的急性疼痛發作。這些數據被呈現為一項早期但重要的概念驗證，顯示單次干預可能從根本上改變這種終身漸進性疾病的病程。",
-          "鐮狀細胞疾病源於 β-珠蛋白基因中的一個點突變，這個突變扭曲了血紅蛋白，並使紅血球呈現僵硬的鐮刀形。這些異常細胞會過早溶血，並在微血管系統中聚集，促成血管阻塞、組織缺血，以及反覆發作的衰弱性疼痛。隨著時間推移，累積的器官損傷可能導致中風、肺部併發症和過早死亡，儘管支持性與疾病調節治療已有所進展。",
-          "BEAM-101 採用 CRISPR 鹼基編輯，這是一種精確的技術，旨在不形成雙股斷裂的情況下對 DNA 進行精準的改變。源自患者的造血幹細胞會被收集，在體外編輯以重新啟動胎兒血紅蛋白的生成，並在預處理後輸回體內。重建的幹細胞產生含有高濃度胎兒血紅蛋白的紅血球，這種血紅蛋白能夠代償有缺陷的成人蛋白質，並抑制細胞鐮刀化。值得注意的是，研究人員在輸注後並未觀察到嚴重的血管阻塞性危象，並報告初步受試族群中未發生與治療相關的嚴重不良事件。",
-          "然而，這種熱情必須因這項研究的局限性而有所節制。該受試族群規模仍然很小，追蹤時間有限，長期的持久性與安全性也尚未確立。關於製造複雜性、治療成本、低資源環境中的可及性，以及相對於其他新興基因療法的比較效益等問題也依然存在。Beam Therapeutics 打算擴大招募、延長觀察時間，並就潛在的註冊途徑與監管機構接洽。全球的臨床研究人員和患者倡導者正以謹慎樂觀的心態關注這些進展。如果這些結果能夠持續，BEAM-101 可能成為一種具轉變性、並可能治癒疾病的選項，為目前治療選擇有限的患者提供新的可能。"
+          "對於患有血液系統惡性腫瘤的患者來說，異基因造血幹細胞移植可以治癒疾病，但其益處被嚴重併發症的實質風險所抵消。儘管供體配型和預防策略不斷進步，許多患者仍會經歷延長住院時間並損害生活質量的嚴重後遺症。其中，急性移植物抗宿主疾病是發病率和死亡率的主要原因，尤其是在出現嚴重胃腸道症狀時。在這種情況下，供體免疫細胞將受者的組織識別為外來物，會引發炎症級聯反應，最終可能導致頑固性腹瀉、劇烈疼痛和營養不良。",
+          "在美國血液學會年會上發表的數據表明，口服糞便微生物療法可能減輕這種風險。在研究中，連續一週吞服糞便微生物膠囊的移植受者，隨後發生嚴重移植物抗宿主疾病的頻率低於未接受該干預的患者。因此，對於長期苦於預防策略療效有限的臨床醫生來說，這一信號值得注意，儘管仍屬初步結果。",
+          "該方法的合理性在於移植期間腸道微生物群的脆弱性，當時強烈的化療和抗生素會不成比例地耗竭有益的微生物群落。以膠囊形式遞送的糞便微生物移植旨在補充這些群落並恢復腸道穩態。由於膠囊可以吞服而非侵入性給藥，對於已承受複雜治療負擔的患者來說，該策略可能更易接受。研究人員假設，通過重建更具韌性的微生物生態系統，該治療可能減輕黏膜損傷和失調的免疫活化，而這些正是誘發移植物抗宿主疾病的因素。",
+          "儘管如此，熱情應以方法學上的謹慎來平衡。該隊列規模較小，隨訪時間有限，並且在最佳供體選擇、劑量、持久性和長期安全性方面仍存在疑問。需要更大規模的隨機試驗來確定所觀察到的嚴重併發症減少是否可重現且具有臨床意義。然而，如果得到驗證，一個短程口服膠囊療程可能成為移植的一個易得輔助手段，潛在地將預防從反應性免疫抑制轉向主動恢復微生物群。"
         ],
         "vocab": [
           {
-            "word": "pivotal",
-            "pos": "adjective",
-            "meaning_zh": "關鍵性的；具決定意義的（修飾關鍵性研究 pivotal study）",
-            "example": "The pivotal study could determine whether the therapy is approved."
+            "word": "allogeneic",
+            "pos": "adjective (adj.)",
+            "meaning_zh": "異基因的（來自另一人的）",
+            "example": "Allogeneic transplantation requires a suitable donor."
           },
           {
-            "word": "vaso-occlusive crisis",
-            "pos": "noun phrase",
-            "meaning_zh": "血管阻塞性危象（鐮狀細胞疾病引發的急性嚴重疼痛發作）",
-            "example": "A vaso-occlusive crisis often requires urgent hospital care."
+            "word": "prophylaxis",
+            "pos": "noun (n.)",
+            "meaning_zh": "預防（措施／治療）",
+            "example": "Advances in prophylaxis have reduced infection rates."
           },
           {
-            "word": "cohort",
-            "pos": "noun",
-            "meaning_zh": "受試族群；研究群體（指初始研究中的初步參與者）",
-            "example": "The initial cohort remains small, so longer follow-up is needed."
+            "word": "mitigate",
+            "pos": "verb (v.)",
+            "meaning_zh": "減輕；緩解（風險）",
+            "example": "The capsules may mitigate the risk of severe GVHD."
           },
           {
-            "word": "hemolyze",
-            "pos": "verb",
-            "meaning_zh": "溶血；破裂（指紅血球過早破裂）",
-            "example": "Sickle-shaped cells hemolyze prematurely and cause anemia."
+            "word": "homeostasis",
+            "pos": "noun (n.)",
+            "meaning_zh": "穩態；內部平衡",
+            "example": "Healthy bacteria help restore intestinal homeostasis."
           },
           {
-            "word": "tempered",
-            "pos": "verb",
-            "meaning_zh": "使節制；使減弱（與 by 連用，表示樂觀程度因限制而降低）",
-            "example": "Enthusiasm must be tempered by the study's limitations."
+            "word": "attenuate",
+            "pos": "verb (v.)",
+            "meaning_zh": "減弱；使緩和",
+            "example": "The treatment may attenuate mucosal injury."
           }
         ],
         "grammar": [
           {
-            "pattern": "reduced relative clauses: noun + containing / past participle",
-            "explanation_zh": "學術寫作常省略關係代名詞，用現在分詞或過去分詞片語修飾名詞，此稱為簡化關係子句，能使句子更濃縮精確。本文的 red blood cells containing high levels of fetal hemoglobin 用 containing 修飾 cells；designed to make targeted changes 則用過去分詞說明技術的設計方式與目的。"
+            "pattern": "non-defining relative clauses with which: ..., which occurs when...",
+            "explanation_zh": "非限制性關係從句用逗號隔開，提供補充資訊而非限定範圍，如 ..., which occurs when ...、..., which antibiotics disrupt。此結構在學術寫作中用於嵌入背景或機制說明，使句子層次更豐富。"
           },
           {
-            "pattern": "have yet to be + past participle",
-            "explanation_zh": "have yet to do 表示到目前為止尚未完成某事，帶有仍待證實、尚未確立的語氣；加上 be 與過去分詞時，have yet to be established 表示「尚未被確立」。本文用此結構審慎指出長期持久性與安全性仍未知，是學術文本常用的保留語氣。"
+            "pattern": "hypothetical conditional with could: If ..., ... could ...",
+            "explanation_zh": "虛擬/假設語氣用 If + 一般現在時表條件，could 表可能性，如 If future results confirm..., ... could offer...。此結構傳達謹慎推測，符合學術語調，避免過度斷言。"
           }
         ]
       },
       "quiz": [
         {
-          "question": "What was the main result of the study?",
+          "question": "According to the article, what is the goal of fecal microbiota transplant (FMT) capsules?",
           "options": [
-            "Patients needed treatment every day.",
-            "The therapy stopped episodes of severe pain in patients.",
-            "The therapy caused serious side effects in all patients.",
-            "Doctors stopped the study early."
+            "To cure the GVHD completely.",
+            "To restore healthy gut bacteria and calm the immune reaction.",
+            "To replace chemotherapy in transplant patients.",
+            "To increase the risk of diarrhea."
           ],
           "answer_index": 1
         },
         {
-          "question": "How does BEAM-101 work?",
+          "question": "What did the data presented at ASH show?",
           "options": [
-            "It edits DNA in blood stem cells taken from the patient.",
-            "It gives patients more fetal hemoglobin through daily medicine.",
-            "It changes the shape of red blood cells in the lungs.",
-            "It removes stem cells from the patient's body permanently."
+            "Fewer cases of severe GVHD in patients who took the capsules for a week.",
+            "More cases of severe GVHD in patients who took the capsules.",
+            "No difference between the groups.",
+            "Complete elimination of all complications."
           ],
           "answer_index": 0
         },
         {
-          "question": "Why do scientists need to follow patients for a longer time?",
+          "question": "Why do researchers caution that more trials are needed?",
           "options": [
-            "Because the treatment must be given many times.",
-            "Because patients want to leave the hospital soon.",
-            "Because the study was small and long-term effects are not yet known.",
-            "Because the therapy affects hemoglobin in a negative way."
+            "Because the capsules caused serious side effects.",
+            "Because doctors no longer need further research.",
+            "Because larger trials are still needed before it can become standard care.",
+            "Because patients refused to swallow capsules."
           ],
           "answer_index": 2
         }
       ]
     },
     {
-      "id": "2026-12-12-9",
+      "id": "2026-12-13-10",
       "category": "Biomed & Health",
-      "published": "2026-05-11",
-      "source_url": "https://www.sciencedaily.com/releases/2026/12/261212012815.htm",
+      "published": "2026-05-17",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261212222006.htm",
       "B1": {
-        "title": "B1",
+        "title": "Creatine May Help Build Muscle and Strength Even Without Exercise",
         "paragraphs_en": [
-          "NASA's Roman Space Telescope has taken a stunning new picture of two galaxies crashing into each other. The picture shows the messy remains of a huge collision that is still happening right now. It is the clearest view scientists have ever seen of galaxies merging.",
-          "In the center, bright streams of stars are flying out like long tails. These stars were pulled away from their homes by strong gravity. On one side, a small dwarf galaxy is being torn apart. Its stars are spreading into space and will soon become part of the larger galaxy.",
-          "At the heart of the collision is a giant black hole that is still very active. It is pulling in gas and shining brightly. The telescope took this amazing image in only nine hours. Before, scientists needed weeks to get a picture that was not nearly as clear.",
-          "Astronomers are excited because the picture is like a history book written in starlight. By studying the long streams and broken pieces, they can rebuild billions of years of history. They can learn how the galaxies met, how stars moved, and how new stars may form in the future. This discovery will help us understand our own galaxy better."
+          "Creatine is a supplement many athletes use to build muscle. But a new study suggests it may also help middle-aged adults, even if they do not exercise. Researchers followed adults over 12 weeks to see how creatine affects the body.",
+          "Adults were divided into four groups. One group took creatine but did not follow an exercise program. Another group exercised and controlled their food, but did not take creatine. A third group did both—exercise, diet, and creatine. The last group changed nothing.",
+          "The results were surprising. People who only took creatine gained lean muscle tissue and became stronger, even without training. People who exercised without creatine also improved, but those who combined exercise with creatine did best. They lost more fat and gained more muscle.",
+          "Experts say creatine might be especially helpful as people get older, because muscle is lost naturally with age. It could also help people lose weight in a healthier way by protecting muscle during dieting. However, scientists say more research is needed before giving strong medical advice. Creatine is not a magic solution, they warn, but it may be a simple tool to support strength and health in daily life."
         ],
         "paragraphs_zh": [
-          "NASA 的羅曼太空望遠鏡拍攝到兩個星系互相碰撞的驚人新畫面。這張照片呈現了一場仍在進行中的巨大碰撞留下的混亂殘骸。這是科學家迄今看到星系合併最清晰的畫面。",
-          "畫面中央，明亮的星流像長尾巴一樣向外飛散。這些恆星被強大的重力從原本的家園拉離。在一旁，一個小型矮星系正被撕裂。它的恆星逐漸散播到太空中，並且很快就會成為較大星系的一部分。",
-          "在碰撞的核心，是一個仍然非常活躍的巨大黑洞。它正吸入氣體並明亮地發光。望遠鏡只花了九小時就拍攝到這張令人驚奇的影像。在此之前，科學家需要數週時間才能得到一張遠遠沒有這麼清晰的照片。",
-          "天文學家感到非常興奮，因為這張照片就像一本用星光寫成的歷史書。透過研究長長的星流和破碎的碎片，他們可以重建數十億年的歷史。他們可以了解星系如何相遇、恆星如何移動，以及新恆星未來如何形成。這項發現將幫助我們更了解我們自己的星系。"
+          "肌酸是一種許多運動員用來建立肌肉的補充品。但一項新研究指出，它或許也能幫助中年成人，即使他們沒有運動。研究人員追蹤成人受試者 12 週，以了解肌酸如何影響身體。",
+          "這些成人被分成四組。一組服用肌酸，但沒有遵循運動計劃。另一組有運動並控制飲食，但沒有服用肌酸。第三組三者都做——運動、飲食控制與服用肌酸。最後一組則沒有改變任何事情。",
+          "結果令人驚誅。只服用肌酸的人增加了瘦肌肉組織，力量也變強了，即使沒有訓練。沒有服用肌酸但有運動的人也有所進步，但將運動與肌酸結合的人表現最好。他們流失了更多脂肪，也增加了更多肌肉。",
+          "專家表示，肌酸可能特別有幫助，因為隨著人們年紀變大，肌肉會自然流失。它也可能透過在節食期間保護肌肉，幫助人們以更健康的方式減重。然而，科學家表示，在給出強烈的醫療建議之前，還需要更多研究。他們警告，肌酸不是萬靈丹，但它可能是一個簡單的工具，支持日常生活中的力量與健康。"
         ],
         "vocab": [
           {
-            "word": "galaxy",
+            "word": "supplement",
             "pos": "noun",
-            "meaning_zh": "星系",
-            "example": "Our galaxy is called the Milky Way."
+            "meaning_zh": "補充品；營養補充銉，在此指幫助建立肌肉的產品",
+            "example": "He takes a vitamin supplement every morning to stay healthy."
           },
           {
-            "word": "collision",
-            "pos": "noun",
-            "meaning_zh": "碰撞；猛烈相撞",
-            "example": "The two galaxies will crash into each other in a cosmic collision."
+            "word": "middle-aged",
+            "pos": "adjective",
+            "meaning_zh": "中年的；在此指約5½至65歲的研究參舅者",
+            "example": "The study included middle-aged adults between 45 and 65 years old."
           },
           {
-            "word": "dwarf galaxy",
+            "word": "lean muscle tissue",
             "pos": "noun phrase",
-            "meaning_zh": "矮星系",
-            "example": "Gravity is tearing the dwarf galaxy apart."
+            "meaning_zh": "瘦肌肉組織；不含脂肪的肌肉組織",
+            "example": "Exercise can help you build lean muscle tissue and lose fat."
           },
           {
-            "word": "gravity",
+            "word": "strength",
             "pos": "noun",
-            "meaning_zh": "重力；引力",
-            "example": "The Moon stays near Earth because of gravity."
+            "meaning_zh": "力量；在此指肌肉力量與身體強壯程度",
+            "example": "Regular exercise can improve your strength and balance."
           },
           {
-            "word": "merge",
-            "pos": "verb",
-            "meaning_zh": "合併；融合",
-            "example": "The two galaxies are merging into one larger galaxy."
+            "word": "dieting",
+            "pos": "noun",
+            "meaning_zh": "節食；飲食控制，在此指為減重而控制飲食",
+            "example": "Dieting without exercise may cause you to lose muscle."
           }
         ],
         "grammar": [
           {
-            "pattern": "Present perfect tense: have/has + past participle",
-            "explanation_zh": "現在完成式由 have 或 has 加過去分詞構成，表示已發生且與現在有關的動作或經驗，例如 has taken 和 have ever seen。這種時態能強調新發現對目前科學認識的意義。"
+            "pattern": "Modal verbs for possibility: may, might, could + verb base form",
+            "explanation_zh": "may、might、could 都可以表示「可能」，用於表達不確定的推測或可能性，後面接原形動詞。例如 may also help（可能也有幫助）、might be helpful（可能有幫助）、could also help（也可能有幫助）。might 通常比 may 語氣更不確定，could 則常用於表達可能性或建議。"
           },
           {
-            "pattern": "Passive voice: be + past participle",
-            "explanation_zh": "被動語態由 be 動詞加過去分詞構成，強調動作的承受者而非執行者，例如 were pulled away 和 is being torn apart。這能突出恆星所經歷的變化過程。"
+            "pattern": "Relative clauses with who",
+            "explanation_zh": "關係子句 who 用來修飾人，放在被修飾的名詞之後，說明該人的特徵或行為，而不需重複使用代名詞。例如 People who only took creatine...（只服用肌酸的人……），who 引導的子句修飾 People。這些子句讓句子更簡潔，也能提供額外資訊。"
           }
         ]
       },
       "B2": {
-        "title": "B2",
+        "title": "Creatine May Help Build Muscle and Strength Even Without Exercise",
         "paragraphs_en": [
-          "NASA's Roman Space Telescope has captured an extraordinary image of two galaxies in the process of colliding. Rather than showing a single moment of destruction, the photograph reveals the complex aftermath of a merger that began hundreds of millions of years ago and is still unfolding today.",
-          "The most striking features are the long streams of stars that have been pulled far from their original galaxies. Tidal forces, created by the immense gravity of the larger galaxy, have stretched these stars into delicate rivers of light. Nearby, a dwarf galaxy is visibly being torn apart, its outer stars scattering into space as they are gradually absorbed.",
-          "At the center of the wreckage lies an active supermassive black hole, which is rapidly drawing in surrounding gas. This material heats up and glows intensely before it falls in, providing astronomers with valuable clues about how black holes grow. Remarkably, the Roman telescope obtained this detailed image in just nine hours, a task that would previously have required much larger instruments and far more time.",
-          "For astronomers, the image is more than a spectacular photograph; it is a forensic record of cosmic history. By analyzing the positions, colors, and movements of individual stars within the streams, researchers can reconstruct the sequence of events over billions of years. They can determine when the galaxies first encountered each other, how the dwarf galaxy was disrupted, and what conditions might eventually lead to the formation of new stars. Such discoveries also improve our understanding of how galaxies like the Milky Way evolved over time."
+          "For years, creatine has been associated mainly with bodybuilders and competitive athletes hoping to increase muscle mass quickly. However, a new 12-week study suggests the supplement may benefit a much wider population, including middle-aged adults who are not following a structured exercise program.",
+          "Researchers divided participants into several groups to compare different combinations of supplementation, exercise, and calorie restriction. One group received creatine alone without formal training. Another exercised regularly and dieted but took a placebo. A third group combined creatine with both exercise and dieting, while a control group made no changes at all.",
+          "Surprisingly, participants who took creatine alone still gained lean tissue and showed measurable increases in strength. Those who exercised without creatine also improved, but the greatest changes in body composition were seen in the group that used creatine alongside exercise and dieting. That group gained the most muscle while losing the most fat.",
+          "The findings are particularly relevant because adults naturally lose muscle and strength with age, a process that can affect mobility and metabolic health. According to the researchers, creatine may help counter this decline and may also support healthier weight loss by preserving muscle during dieting. Nevertheless, they caution that longer studies are needed to confirm these effects and determine safe, appropriate dosages for the general public. Until then, experts recommend discussing any supplement use with a healthcare professional, especially for people with kidney conditions or other medical issues that might require extra monitoring or dose adjustments over time. In short, creatine may not replace exercise, but it could complement an active lifestyle."
         ],
         "paragraphs_zh": [
-          "NASA 的羅曼太空望遠鏡捕捉到兩個星系正在_collision 的非凡影像。這張照片並非呈現單一瞬間的破壞畫面，而是揭示了一場合併事件的複雜後果——這場合併開始於數億年前，至今仍在進行中。",
-          "最引人注目的特徵是長長的恆星流，這些恆星已經被拉離它們原本所屬的星系。由較大星系巨大的重力造成的潮汐力，已經將這些恆星拉伸成精緻的光之河流。附近，一個矮星系明顯正被撕裂，其外層恆星散逸到太空中，並逐漸被吸收。",
-          "在殘骸的中心是一顆活躍的超大質量黑洞，它正快速吸入周圍的氣體。這些物質在落入黑洞之前會加熱並強烈發光，為天文學家提供關於黑洞如何成長的寶貴線索。值得注意的是，羅曼望遠鏡僅用九小時就獲得了這張詳細的影像，這項任務過去本來需要大得多且耗時多得多的儀器才能完成。",
-          "對天文學家來說，這張影像不只是一張壯觀的照片，它是一份宇宙歷史的法醫紀錄。透過分析星流中個別恆星的位置、顏色和運動，研究人員可以重建數十億年來事件的先後順序。他們可以判斷星系最初是何時相遇的、矮星系如何被擾亂，以及何種條件最終可能導致新恆星的形成。這樣的發現也增進了我們對銀河系等星系如何隨時間演化的理解。"
+          "多年來，肌酸主要與健美運動員和希望快速增加肌肉量的競技運動員有關聯。然而，一項新的12週研究指出，這種補充品可能使更廣泛的人群受益，包括沒有遵循結構化運動計劃的中年成人。",
+          "研究人員將參舅者分成幾組，以比較補充肌酸、運動和熱量限制的不同組合。一組僅服用肌酸，沒有正式訓練。另一組定期運動並節食，但服用安慰劉。第三組將肌酸與運動和節食結合，而對照組則完全沒有改變。",
+          "令人驚誅的是，只服用肌酸的參舅者仍增加了瘦組織，力量也有可衡量的提升。沒有服用肌酸但有運動的人也有進步，但身體組成變化最大的是將肌酸與運動和節食結合的那一組。那一組增加了最多肌肉，同時流失了最多脂肪。",
+          "這些發現特別相關，因為成人會隨著年齡自然流失肌肉和力量，這個過程會影響行動力和代謃健康。根據研究人員的說法，肌酸可能有助於對抗這種衰退，也可能透過在節食期間保留肌肉來支持更健康的減重。然而，他們提醒，需要更長期的研究來確認這些效果，並為一般大眾決定安全且適当的劉量。在此之前，專家建議在使用任何補充品前先與醫療專業人員討論，尤其是患有腎臟問題或其他可能需要額外監測或隨時間調整劉量的醫療狀況者。簡言之，肌酸可能無法取代運動，但它可以補充積極的生活方式。"
         ],
         "vocab": [
           {
-            "word": "aftermath",
+            "word": "be associated with",
+            "pos": "verb phrase",
+            "meaning_zh": "與……有關聯；與……相關",
+            "example": "Smoking is associated with a higher risk of heart disease."
+          },
+          {
+            "word": "supplementation",
             "pos": "noun",
-            "meaning_zh": "後果；事件結束後的狀況或殘骸狀態",
-            "example": "Scientists studied the aftermath of the galactic collision."
+            "meaning_zh": "補充；服用補充品的行為，在此指使用肌酸",
+            "example": "Supplementation alone is not a substitute for a balanced diet."
           },
           {
-            "word": "merger",
-            "pos": "noun",
-            "meaning_zh": "合併（尤指星系）",
-            "example": "The merger of the two galaxies began hundreds of millions of years ago."
-          },
-          {
-            "word": "tidal forces",
+            "word": "calorie restriction",
             "pos": "noun phrase",
-            "meaning_zh": "潮汐力",
-            "example": "The dwarf galaxy is being disrupted by tidal forces."
+            "meaning_zh": "熱量限制；控制卡路里攝取",
+            "example": "Calorie restriction may lead to weight loss if it is done safely."
           },
           {
-            "word": "supermassive black hole",
+            "word": "body composition",
             "pos": "noun phrase",
-            "meaning_zh": "超大質量黑洞",
-            "example": "An active supermassive black hole lies at the center of the wreckage."
+            "meaning_zh": "身體組成；脂肪、肌肉與水分在體內所占的比例",
+            "example": "The program measured changes in body composition, not just weight."
           },
           {
-            "word": "reconstruct",
+            "word": "counter",
             "pos": "verb",
-            "meaning_zh": "重建；重新推斷（過去發生的過程）",
-            "example": "Astronomers can reconstruct billions of years of cosmic history from these streams."
+            "meaning_zh": "對抗；抵銷，在此指減緩或減輕衰退",
+            "example": "Regular exercise can help counter the loss of muscle that comes with age."
           }
         ],
         "grammar": [
           {
-            "pattern": "Relative clauses with that and which",
-            "explanation_zh": "關係子句用 that 或 which 來補充說明前面的名詞，例如 that began hundreds of millions of years ago 和 which is rapidly drawing in surrounding gas。that 通常用來限制和定義名詞，which 則提供額外資訊。"
+            "pattern": "Present perfect passive voice: has been associated with",
+            "explanation_zh": "現在完成被動語態由 has/have been + 過去分詞構成，用於強調從過去開始並持綌到現在的狀態或關聯，且主語是動作的承受者。例如 creatine has been associated mainly with bodybuilders（肌酸主要與健美運動員有關聯），主語 creatine 是被關聯的對象，而非動作執行者。這種結構常見於學術與新聞寫作。"
           },
           {
-            "pattern": "Conditional perfect: would have + past participle",
-            "explanation_zh": "would have 加過去分詞表示對過去情況的假設，例如 would previously have required 表示過去本來會需要更多時間，但現在由於新望遠鏡而不需要了。"
+            "pattern": "Restrictive relative clauses with who and that",
+            "explanation_zh": "限制性關係子句用 who 修飾人、用 that 修飾事物，緊跟在被修飾的名詞後，限定其範圍。例如 participants who took creatine alone（只服用肌酸的參舅者）、the group that used creatine（使用肌酸的那一組）。若省略子句，句子所指對象會變得不明確；這類限制性子句通常不加逗號。"
           }
         ]
       },
       "C1": {
-        "title": "C1",
+        "title": "Creatine May Help Build Muscle and Strength Even Without Exercise",
         "paragraphs_en": [
-          "NASA's Roman Space Telescope has produced an unprecedented portrait of a galactic collision in progress, exposing a vast field of stellar debris that bears witness to a merger unfolding over hundreds of millions of years. Far from merely documenting destruction, the nine-hour observation functions as a kind of cosmic archaeology, enabling researchers to disentangle the gravitational interplay that has reshaped both galaxies beyond recognition.",
-          "The image is dominated by luminous tidal streams, elongated ribbons of stars flung outward as gravitational forces overwhelm the original structures. A dwarf galaxy, caught in the larger system's powerful tidal field, is undergoing catastrophic disruption; its stars are being stripped away and incorporated into an emerging stellar halo. These features, often faint and diffuse in earlier observations, are rendered with astonishing clarity thanks to Roman's expansive field of view and infrared sensitivity.",
-          "At the epicenter lies a supermassive black hole that remains vigorously active, accreting gas at a rate that illuminates the surrounding debris. As material spirals inward, it is compressed and heated to incandescence, emitting radiation that traces otherwise invisible processes of growth. That such detail could be secured in a mere nine hours underscores a fundamental shift in observational capability, since comparable data would once have demanded extensive campaigns with multiple facilities.",
-          "By mapping the chemistry, ages, and kinematics of stars dispersed across the wreckage, astronomers can effectively reverse-engineer the encounter. They can infer the galaxies' initial trajectories, gauge the violence of each passage, and model how stripped material eventually contributes to the halo and potentially fuels future star formation. In doing so, the apparently chaotic aftermath becomes a legible archive, demonstrating that even the most violent collisions preserve a record of their past that a sufficiently sensitive telescope can read. Ultimately, observations of this kind refine theories of galaxy evolution and illuminate the processes that have shaped systems such as our own Milky Way over cosmic time."
+          "Long confined largely to the realms of elite sport and bodybuilding, creatine supplementation is increasingly being examined for its potential benefits beyond athletic performance. A recent 12-week trial offers compelling evidence that, even in the absence of a structured exercise regimen, the supplement may attenuate age-related declines in lean tissue and muscular strength among middle-aged adults.",
+          "To isolate the independent effects of supplementation, researchers assigned participants to distinct intervention arms. One arm received creatine without any formal training protocol, whereas another undertook exercise combined with dietary restriction supplemented by a placebo. A third arm integrated creatine with both exercise and controlled energy intake, while the remaining control arm underwent no intervention whatsoever. Researchers monitored dietary adherence, strength performance, and changes in fat-free mass throughout the intervention to ensure that observed differences could be attributed reliably to the treatments rather than confounding lifestyle variables or expectancy effects among participants.",
+          "The outcomes challenged conventional assumptions. Participants administered creatine alone exhibited significant gains in fat-free mass and strength, despite the absence of resistance training. Exercise without creatine likewise yielded improvements, yet the most pronounced alterations in body composition occurred when supplementation was combined with exercise and dieting. This combined approach produced superior muscle accretion alongside more substantial fat loss than either strategy in isolation.",
+          "Clinically, the implications may be considerable. Age-related sarcopenia—the progressive loss of skeletal muscle—compromises mobility, metabolic function, and long-term independence, rendering any intervention that preserves lean mass particularly valuable. Moreover, by mitigating muscle loss during caloric restriction, creatine might facilitate healthier weight reduction, shifting scales toward fat loss rather than functional tissue depletion. Nevertheless, the authors emphasize that these preliminary findings require corroboration through longer, larger trials, with careful attention to optimal dosage, safety profiles, and applicability to diverse populations, before definitive clinical recommendations can be formulated. For now, creatine appears best understood not as a substitute for movement, but as a potentially valuable adjunct that amplifies the benefits of activity while offering modest protection when activity is limited."
         ],
         "paragraphs_zh": [
-          "NASA 的羅曼太空望遠鏡拍攝到一幅史無前例的星系碰撞進行中的畫面，揭示了大片的恆星碎片場域，見證了持續數億年的一場合併。這項僅耗時九小時的觀測，遠不只是記錄破壞，更像是一種宇宙考古學，讓研究人員得以解開重塑了這兩個星系的重力相互作用。",
-          "畫面主要由明亮的潮汐流主宰，這些拉長的恆星緞帶隨著重力壓倒原有結構而被甩向外側。一個矮星系被困在較大系統強大的潮汐場中，正經歷災難性的瓦解；它的恆星被剝離並被併入一個新興的恆星暈中。這些特徵過去在觀測中往往微弱而模糊，如今拜羅曼望遠鏡寬廣的視野與紅外線靈敏度之賜，得以驚人地清晰呈現。",
-          "在震央是一顆超大質量的黑洞，它仍然旺盛地活躍著，以照亮周圍碎片的速度吸積氣體。當物質向內螺旋時，會被壓縮並加熱到熾熱狀態，放射出輻射，追蹤那些原本看不見的增長過程。能夠在短短九小時內獲得如此詳細的資料，顯示了觀測能力的一次根本性轉變，因為過去要獲得可相比擬的數據，需要多個設施進行大規模的觀測活動。",
-          "透過繪製散佈在殘骸中恆星的化學成分、年齡和運動學，天文學家可以有效地逆向推導這次相遇。他們可以推斷星系最初的軌跡、評估每次掠過的猛烈程度，並建立模型說明被剝離的物質最終如何促成星系暈，並可能成為未來恆星形成的燃料。如此一來，看似混亂的後果便成為一份可讀的檔案，證明即使是最劇烈的碰撞，也保存了過去的記錄，而足夠靈敏的望遠鏡能夠讀解這份記錄。最終，這類觀測修正了星系演化理論，並照亮了塑造我們銀河系等系統跨越宇宙時間的過程。"
+          "長期以來，肌酸補充主要限於精英運動與健美領域，如今人們越來越關注它超越運動表現的潛在益處。一項近期的12週試驗提供了令人信服的證據：即使沒有結構化的運動方案，這種補充品也可能減緩中年成人與年齡相關的瘦組織與肌肉力量衰退。",
+          "為了分離出補充肌酸的獨立效果，研究人員將參舅者分配到不同的介入組別。一組接受肌酸，但沒有任何正式訓練方案；另一組進行運動並配合飲食限制，同時服用安慰劉。第三組將肌酸與運動及受控的能量攝取結合，而剩下的對照組則完全沒有介入。研究人員在整個介入期間監測飲食遵循度、力量表現以及去脂體重的變化，以確保觀寯到的差異能可靠地歸因於治療本身，而非混淆的生活型態變數或參舅者之間的期望效應。",
+          "結果挑戰了傳統假设。僅服用肌酸的參舅者盡管沒有進行阻力訓練，仍展現出去脂體重與力量的顯著增加。沒有肌酸的運動同樣帶來改善，但身體組成最明顯的改變發生在將補充與運動及節食結合時。相較於單獨使用任一策略，這種結合方法產生了更優越的肌肉堆積，同時帶來更實質的脂肪流失。",
+          "在臨床上，其意涵可能相當重大。與年齡相關的肌少症——骨驼肌的漸進性流失——會損害行動力、代謃功能與長期獨立性，因此任何能保留瘦體重的介入都特別有價值。此外，透過減輕熱量限制期間的肌肉流失，肌酸可能促進更健康的減重，使體重下降的方向轉向脂肪流失，而非功能組織的耗損。然而，作者強調，這些初步發現需要透過更長期、更大規模的試驗來証實，並仔細考量最佳劉量、安全性概況以及對不同人群的適用性，之後才能制定明確的臨床建議。目前來看，肌酸最適合被理解為不是運動的替代品，而是一種潛在有價值的輔助品：它能放大活動的益處，並在活動受限時提供適度的保護。"
         ],
         "vocab": [
           {
-            "word": "unprecedented",
-            "pos": "adjective",
-            "meaning_zh": "前所未有的；空前的",
-            "example": "The telescope captured an unprecedented view of the collision."
-          },
-          {
-            "word": "stellar debris",
-            "pos": "noun phrase",
-            "meaning_zh": "恆星碎片",
-            "example": "The stellar debris bears witness to a merger over hundreds of millions of years."
-          },
-          {
-            "word": "tidal streams",
-            "pos": "noun phrase",
-            "meaning_zh": "潮汐流（由重力拉伸形成的恆星流）",
-            "example": "The tidal streams, elongated ribbons of stars, dominate the image."
-          },
-          {
-            "word": "accrete",
+            "word": "attenuate",
             "pos": "verb",
-            "meaning_zh": "吸積（因引力逐漸吸入物質）",
-            "example": "The black hole is accreting gas that illuminates the surrounding debris."
+            "meaning_zh": "減緩；削弱，在此指減輕與年齡相關的衰退",
+            "example": "The treatment may attenuate the decline in muscle mass over time."
           },
           {
-            "word": "reverse-engineer",
-            "pos": "verb",
-            "meaning_zh": "逆向推導；由結果反推過程",
-            "example": "By mapping the stars, astronomers can reverse-engineer the encounter."
+            "word": "regimen",
+            "pos": "noun",
+            "meaning_zh": "方案；療程，在此指結構化的運動計劃",
+            "example": "A structured exercise regimen is essential for maintaining strength."
+          },
+          {
+            "word": "sarcopenia",
+            "pos": "noun",
+            "meaning_zh": "肌少症；與年齡相關的骨驼肌漸進性流失",
+            "example": "Sarcopenia increases the risk of falls and loss of independence in older adults."
+          },
+          {
+            "word": "accretion",
+            "pos": "noun",
+            "meaning_zh": "增加；堆積，在此指肌肉量的增加",
+            "example": "Clinicians monitored muscle accretion throughout the 12-week intervention."
+          },
+          {
+            "word": "corroboration",
+            "pos": "noun",
+            "meaning_zh": "証實；佐證，在此指以更多研究確認初步結果",
+            "example": "These preliminary findings require corroboration through larger clinical trials."
           }
         ],
         "grammar": [
           {
-            "pattern": "Present participle clauses (verb-ing phrases)",
-            "explanation_zh": "現在分詞子句以 -ing 片語（例如 exposing、enabling、demonstrating）附加在主句之後，說明伴隨的結果或目的。這種結構能有效率地整合多個想法，使學術寫作更流暢、資訊密度更高。"
+            "pattern": "Reduced passive participle clause: ‘Long confined largely to...’",
+            "explanation_zh": "這是省略 be 動詞的被動分詞子句縮減形式，用於簡潔地提供背景賨訊。完整形式是 (which/that has been) long confined...，縮減後置於句首，以分詞片語修飾主語 creatine supplementation。閱讀時可將其理解為「長期以來一直被局限於……」。這種結構常見於正式學術寫作，能提升句子的密度與流暢度。"
           },
           {
-            "pattern": "That-clause as subject",
-            "explanation_zh": "that 子句可作主詞，置於句首，後接主要動詞。例如 That such detail could be secured... underscores a fundamental shift... 這種結構常用於正式論述，強調某個事實的重要性。"
+            "pattern": "Present participle clauses for result and addition: rendering..., shifting..., while offering...",
+            "explanation_zh": "現在分詞子句可表示結果、附帶情況或同時發生的動作，修飾前面的主句。例如 rendering any intervention... particularly valuable（使得任何介入……特別有價值）表示結果；shifting scales toward fat loss（使重點轉向脂肪流失）補充說明主要效果；while offering modest protection（同時提供適度保護）表示伴随情況。使用時需確認分詞子句的逻輯主語就是主句主語，以避免悟垂分詞錯誤。"
           }
         ]
       },
       "quiz": [
         {
-          "question": "What does the B1 picture show?",
+          "question": "What did the study find about people who took creatine but did not exercise?",
           "options": [
-            "It shows two galaxies crashing into each other.",
-            "It shows a planet orbiting a star.",
-            "It shows astronauts repairing a satellite.",
-            "It shows a comet passing the Moon."
+            "They lost muscle and became weaker.",
+            "They gained lean muscle tissue and became stronger.",
+            "They lost a lot of body weight.",
+            "They showed no changes at all."
           ],
           "answer_index": 1
         },
         {
-          "question": "What is happening to the dwarf galaxy in the B1 text?",
+          "question": "Which group improved the most overall?",
           "options": [
-            "It is becoming a black hole.",
-            "It is moving away quickly.",
-            "It is being torn apart and its stars are spreading into space.",
-            "It is forming new planets."
+            "The group that changed nothing",
+            "The group that only took creatine",
+            "The group that exercised without creatine",
+            "The group that combined creatine, exercise, and dieting"
           ],
-          "answer_index": 2
+          "answer_index": 3
         },
         {
-          "question": "How long did the telescope take to capture the image in the B1 text?",
+          "question": "Why might creatine be helpful for older adults, according to experts?",
           "options": [
-            "Only nine hours.",
-            "Nine days.",
-            "Several weeks.",
-            "Several years."
+            "Because muscle is lost naturally with age",
+            "Because it can replace all exercise and food",
+            "Because it makes research unnecessary",
+            "Because it is a magic solution for every problem"
           ],
           "answer_index": 0
         },
         {
-          "question": "According to the B2 passage, what do the long streams of stars represent?",
+          "question": "What is the main idea of the article? (B2)",
           "options": [
-            "Stars created by the black hole's radiation.",
-            "Stars pulled from their original galaxies by gravity.",
-            "Stars moving toward a dwarf galaxy.",
-            "Stars released by the Roman telescope."
+            "Creatine is only useful for competitive bodybuilders.",
+            "Creatine may benefit middle-aged adults even without formal training, and may enhance exercise and dieting.",
+            "Exercise and dieting have no effect on muscle mass.",
+            "Supplements should replace a balanced diet for everyone."
           ],
           "answer_index": 1
         },
         {
-          "question": "How did Roman obtain the image so quickly in the B2 passage?",
+          "question": "Which group showed the greatest changes in body composition? (B2)",
           "options": [
-            "In just nine hours.",
-            "In nine days.",
-            "Over several years.",
-            "With help from multiple telescopes over months."
+            "The control group that made no changes",
+            "The group that received creatine alone without training",
+            "The group that exercised and dieted while taking a placebo",
+            "The group that combined creatine with exercise and dieting"
+          ],
+          "answer_index": 3
+        },
+        {
+          "question": "Why do the researchers say longer studies are needed? (B2)",
+          "options": [
+            "To confirm the effects and determine safe, appropriate dosages",
+            "To prove that creatine should never be used",
+            "To show that exercise is harmful for adults",
+            "To replace the need for medical advice"
           ],
           "answer_index": 0
         },
         {
-          "question": "According to astronomers in the B2 passage, what can the streams help them do?",
+          "question": "According to the trial, what challenged conventional assumptions? (C1)",
           "options": [
-            "Predict the weather on Earth.",
-            "Prove black holes do not grow.",
-            "Reconstruct billions of years of cosmic history.",
-            "Find new planets around the Sun."
-          ],
-          "answer_index": 2
-        },
-        {
-          "question": "What does the phrase \"cosmic archaeology\" mainly suggest about the observation in the C1 passage?",
-          "options": [
-            "Astronomers are searching for ancient artifacts on other planets.",
-            "The telescope is being used to study the history of Earth.",
-            "The debris allows past gravitational interactions to be reconstructed.",
-            "The collision occurred in an archaeological site in space."
-          ],
-          "answer_index": 2
-        },
-        {
-          "question": "According to the C1 passage, what enables the unusually clear view of faint streams?",
-          "options": [
-            "Roman's expansive field of view and infrared sensitivity.",
-            "A long exposure over several years.",
-            "Light emitted by the black hole alone.",
-            "Multiple facilities working together for months."
-          ],
-          "answer_index": 0
-        },
-        {
-          "question": "What can astronomers infer by mapping the chemistry, ages, and kinematics of stars in the C1 passage?",
-          "options": [
-            "The exact date the black hole formed.",
-            "The galaxies' initial trajectories and the violence of each passage.",
-            "Whether the Milky Way will collide tomorrow.",
-            "The composition of dark matter only."
+            "That exercise alone is more harmful than helpful for middle-aged adults",
+            "That creatine alone, without resistance training, produced gains in fat-free mass and strength",
+            "That dieting inevitably leads to complete muscle depletion in all adults",
+            "That supplements are confined to elite sport and have no other use"
           ],
           "answer_index": 1
+        },
+        {
+          "question": "Why are the findings clinically significant in relation to sarcopenia? (C1)",
+          "options": [
+            "Because sarcopenia improves mobility and metabolic function with age",
+            "Because sarcopenia is easily reversed by calorie restriction alone",
+            "Because sarcopenia compromises mobility, metabolic function, and independence, making preservation of lean mass valuable",
+            "Because sarcopenia affects only competitive athletes and bodybuilders"
+          ],
+          "answer_index": 2
+        },
+        {
+          "question": "What caution do the authors emphasize before clinical recommendations are made? (C1)",
+          "options": [
+            "Preliminary findings require corroboration through longer, larger trials examining dosage, safety, and applicability",
+            "Creatine should immediately replace structured exercise for all populations",
+            "No further research is needed because the results are definitive",
+            "Optimal dosage is already known for every age group"
+          ],
+          "answer_index": 0
         }
       ]
     },
     {
-      "id": "2026-12-13-13",
-      "category": "Environment & Climate",
-      "published": "2026-01-15",
-      "source_url": "https://grist.org/energy/permitting-reform-trump-baaja-wind-solar-transmission-climate/",
+      "id": "2026-12-13-11",
+      "category": "Biomed & Health",
+      "published": "2026-06-??",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261212075349.htm",
       "B1": {
-        "title": "B1",
+        "title": "A New Way to Make a Cancer Drug",
         "paragraphs_en": [
-          "When people talk about climate change, they often ask what big organizations will do. BAAJA is one of those organizations. Its work affects air, water, farms, and cities. So its choices about energy and business will have a real impact on the planet. Experts say four big questions will determine how strong that impact will be.",
-          "The first question is about goals. Will BAAJA promise to cut its carbon emissions by a clear date? A strong plan needs numbers that everyone can check. The second question is about money. Clean energy, new machines, and better buildings cost a lot. Will BAAJA spend enough money, and will the government help it?",
-          "The third question is about honesty. Will BAAJA tell the public how much pollution it makes each year? Good reports help people trust the organization. The fourth question is about teamwork. Climate problems are too big for one group. Will BAAJA work with farmers, cities, schools, and other companies?",
-          "If BAAJA gives clear answers, it can become a leader. If it waits too long, its impact on the climate will grow worse. For now, people are watching and waiting for a real plan. They hope the plan will be fair to workers and helpful to local communities."
+          "Scientists have discovered the complete natural recipe for Taxol, a powerful lifesaving drug used to treat cancer. The drug has saved many lives, but it is very difficult and expensive to produce. Now researchers have used specially engineered tobacco plants to make it. This breakthrough could make treatment cheaper and available to more patients worldwide.",
+          "In nature, Taxol comes from the bark of the Pacific yew tree. The trees grow slowly, and collecting the bark can kill them. Because of this, the drug has always been scarce and costly. For years, scientists tried to produce it faster in laboratories, but they did not know all the steps inside the tree.",
+          "The team studied the tree's DNA and found the genes that control Taxol production. They then inserted those genes into tobacco plants in a laboratory. The modified plants grew quickly and began producing the chemicals needed to make Taxol. In other words, the plants became a living factory for the cancer drug.",
+          "If this method works on a large scale, companies could produce large amounts of Taxol quickly and cheaply. More patients could receive treatment, including people in poorer countries. More work is still needed before it reaches hospitals, but this is a big step forward for cancer treatment."
         ],
         "paragraphs_zh": [
-          "當人們談到氣候變遷時，他們通常會問大型組織會怎麼做。BAAJA 就是這樣的組織之一。它的工作影響空氣、水、農地和城市。因此，它在能源與事業上的抉擇，將對地球造成真實影響。專家表示，四個關鍵問題將決定該影響的強度。",
-          "第一個問題關於目標。BAAJA 是否會承諾在明確的期限前削減碳排放？一個強而有力的計畫需要人人都能核查的數字。第二個問題關於經費。清潔能源、新設備與更佳的建築都需要大量資金。BAAJA 是否會投入足夠資金？政府是否會協助它？",
-          "第三個問題關於誠信。BAAJA 是否會告訴公眾它每年製造多少污染？良好的報告有助於人們信任該組織。第四個問題關於團隊合作。氣候問題對單一團體而言過於龐大。BAAJA 是否會與農民、城市、學校及其他公司合作？",
-          "如果 BAAJA 給出明確答案，它就能成為領導者。如果它等待太久，它對氣候的影響只會惡化。目前，人們正密切關注，等待一份真正的計畫。他們希望這項計畫對勞工公平，並對在地社區有所幫助。"
+          "科學家已經發現紫杉醇（Taxol）的完整天然配方，這是一種強效且能救命的癌症治療藥物。這種藥物已經挽救了許多生命，但生產起來非常困難且昂貴。現在，研究人員已利用經過特殊基因工程改造的菸草植物來製造它。這項突破可能讓治療更便宜，並使全球更多患者能夠取得這種藥物。",
+          "在自然界中，紫杉醇來自太平洋紅豆杉的樹皮。這些樹木生長緩慢，採集樹皮可能會殺死樹木。由於這個原因，這種藥物一直都很稀缺且昂貴。多年來，科學家試圖在實驗室中更快地生產它，但他們並不知道樹木內部發生的所有步驟。",
+          "研究團隊研究了紅豆杉的 DNA，並找出控制紫杉醇生產的基因。接著，他們在實驗室中將這些基因插入菸草植物。經過改造的植物生長迅速，並開始生產製造紫杉醇所需的化學物質。換句話說，這些植物成了癌症藥物的活體工廠。",
+          "如果這種方法能夠大規模運作，企業就能快速且便宜地生產大量紫杉醇。更多患者將能接受治療，包括較貧窮國家的民眾。在藥物送到醫院之前，仍需完成更多工作，但這對癌症治療來說是向前邁出的一大步。"
         ],
         "vocab": [
           {
-            "word": "impact",
-            "pos": "noun",
-            "meaning_zh": "影響",
-            "example": "Climate change is causing hotter summers in many countries."
+            "word": "lifesaving",
+            "pos": "adj.",
+            "meaning_zh": "救命的；挽救生命的",
+            "example": "The new medicine is a lifesaving treatment for cancer patients."
           },
           {
-            "word": "carbon emissions",
-            "pos": "noun",
-            "meaning_zh": "碳排放；排放（尤指廢氣）",
-            "example": "Cars and factories produce carbon emissions that warm the planet."
+            "word": "breakthrough",
+            "pos": "n.",
+            "meaning_zh": "突破；重大進展",
+            "example": "Scientists have made a breakthrough in cancer research."
           },
           {
-            "word": "determine",
-            "pos": "verb",
-            "meaning_zh": "決定",
-            "example": "Your daily habits determine how much energy you use."
+            "word": "scarce",
+            "pos": "adj.",
+            "meaning_zh": "稀缺的；不足的",
+            "example": "Clean water became scarce during the drought."
           },
           {
-            "word": "organization",
-            "pos": "noun",
-            "meaning_zh": "組織；機構",
-            "example": "Many international organizations are working on green energy."
+            "word": "bark",
+            "pos": "n.",
+            "meaning_zh": "樹皮",
+            "example": "The trees were damaged because people removed their bark."
           },
           {
-            "word": "trust",
-            "pos": "verb / noun",
-            "meaning_zh": "信任；信賴",
-            "example": "Public trust depends on honesty and transparency."
+            "word": "engineered",
+            "pos": "adj.",
+            "meaning_zh": "經過基因工程改造的；人工設計的",
+            "example": "Engineered plants can produce useful chemicals quickly."
           }
         ],
         "grammar": [
           {
-            "pattern": "will + base verb",
-            "explanation_zh": "「will」加動詞原形表示未來的預測或尚未發生的結果；疑問句將 will 放在主詞前，例如 Will BAAJA promise to cut...? 表示「BAAJA 會承諾減少……嗎？」"
+            "pattern": "Present perfect: have/has + past participle",
+            "explanation_zh": "現在完成式由 have 或 has 加過去分詞構成，用來表示已完成但與現在有關的動作、經驗或成就，例如 have discovered（已經發現）、has saved（已經挽救）。它比一般過去式更強調對目前狀態的影響。"
           },
           {
-            "pattern": "First conditional: if + present simple, will/can",
-            "explanation_zh": "表真實可能條件時用 if + 現在簡單式，主句用 will 或 can 表示結果；if 子句中不用 will。例：If BAAJA gives clear answers, it can become a leader（如果 BAAJA 給出明確答案，它就能成為領導者）。"
+            "pattern": "First conditional with could: If + present simple, could + verb",
+            "explanation_zh": "第一條件句用 If 加現在式表達可能實現的條件，主句用 could 加原形動詞表達推測的結果。例如 If this method works on a large scale, companies could produce...，表示「如果這種方法能大規模運作，企業就能生產……」。"
+          }
+        ]
+      },
+      "B2": {
+        "title": "A Renewable Source for a Lifesaving Drug",
+        "paragraphs_en": [
+          "Scientists have finally uncovered the complete biological pathway for producing Taxol, a lifesaving drug used to treat several types of cancer. Although the medicine is highly effective, it has long been difficult to manufacture sustainably because its natural source is a rare, slow-growing tree. Researchers have now transferred the necessary genes into tobacco plants, creating a renewable source of the drug's key ingredients.",
+          "Taxol was originally extracted from the bark of the Pacific yew, which grows slowly in western North America. Removing the bark usually kills the tree, and one mature tree yields only a small amount of the compound. As global demand increased, this method became environmentally destructive and too expensive to meet patients' needs. Scientists later developed semi-synthetic methods, but they still depended on scarce materials from the trees.",
+          "The research team used genetic analysis to identify every gene involved in the tree's biosynthetic process. They then introduced those genes into Nicotiana benthamiana, a tobacco relative widely used in laboratory research. Within days, the engineered plants began producing precursor molecules that can be converted into Taxol. This approach, based on synthetic biology, turns living plants into efficient production systems.",
+          "If this process can be scaled up, pharmaceutical companies could manufacture Taxol more rapidly, reliably, and cheaply. This would expand access to treatment, particularly in low-income countries where essential medicines are often unavailable. Experts caution that safety testing, quality control, and regulatory approval are still required. Nevertheless, they regard the breakthrough as a major step toward a sustainable global supply for patients who urgently need it."
+        ],
+        "paragraphs_zh": [
+          "科學家終於揭開了生產紫杉醇的完整生物路徑，紫杉醇是一種用於治療數種癌症的救命藥物。儘管這種藥物療效顯著，但由於其天然來源是一種稀有且生長緩慢的樹木，長期以來很難永續製造。研究人員現在已將必要基因轉殖到菸草植物中，創造出一種可再生的藥物關鍵成分來源。",
+          "紫杉醇最初是從太平洋紅豆杉的樹皮中萃取出來，這種樹生長在西美洲，生長緩慢。剝除樹皮通常會殺死樹木，而一棵成熟的樹只能產生少量的化合物。隨著全球需求增加，這種方法對環境造成嚴重破壞，也太昂貴，無法滿足患者的需求。後來，科學家發展出半合成的方法，但這些方法仍然依賴來自樹木的稀缺材料。",
+          "研究團隊利用基因分析，找出參與紅豆杉生物合成過程中的每一個基因。接著，他們將這些基因引入本氏菸草（Nicotiana benthamiana），一種在實驗室研究中廣泛使用的菸草近緣植物。幾天之內，經過基因改造的植物便開始產生可轉換為紫杉醇的前驅物分子。這種基於合成生物學的方法，將活體植物轉變為高效的生產系統。",
+          "如果這個流程能夠成功擴大規模，製藥公司就能更快、更可靠、也更便宜地製造紫杉醇。這將擴大治療的可及性，尤其是在低收入國家，那裡的基本藥物往往無法取得。專家提醒，安全性測試、品質控管與法規核准仍然是必要的。儘管如此，他們認為這項突破是朝向為迫切需要它的患者建立永續的全球供應邁出的重要一步。"
+        ],
+        "vocab": [
+          {
+            "word": "biological pathway",
+            "pos": "n.",
+            "meaning_zh": "生物路徑；生物化學途徑",
+            "example": "Researchers mapped the biological pathway that produces the compound in the tree."
+          },
+          {
+            "word": "sustainably",
+            "pos": "adv.",
+            "meaning_zh": "永續地；以不危害環境的方式",
+            "example": "The company must manufacture the drug sustainably without destroying forests."
+          },
+          {
+            "word": "extract",
+            "pos": "v.",
+            "meaning_zh": "萃取；提取",
+            "example": "Chemists extract useful compounds from the bark of certain trees."
+          },
+          {
+            "word": "precursor",
+            "pos": "n.",
+            "meaning_zh": "前驅物；前體",
+            "example": "Each precursor molecule can be converted into the finished drug."
+          },
+          {
+            "word": "synthetic biology",
+            "pos": "n.",
+            "meaning_zh": "合成生物學",
+            "example": "Synthetic biology allows scientists to design organisms that produce medicines."
+          }
+        ],
+        "grammar": [
+          {
+            "pattern": "The passive voice (be + past participle)",
+            "explanation_zh": "被動語態 be + 過去分詞強調動作的接受者或過程本身，常用於科技與學術寫作。例如 was extracted（被萃取出來）、was developed（被發展出來），以及 can be scaled up（可被放大規模）。"
+          },
+          {
+            "pattern": "Relative clauses with which, that, and where",
+            "explanation_zh": "관계詞 which、that、where 用來連接子句並補充說明前面的人事物，使句子更緊密流暢。例如 which grows slowly 修飾 tree，that can be converted into Taxol 修飾 molecules，where essential medicines are often unavailable 修飾 countries。"
+          }
+        ]
+      },
+      "C1": {
+        "title": "Reprogramming Nature for Sustainable Pharmaceutical Production",
+        "paragraphs_en": [
+          "Scientists have identified the complete biosynthetic pathway responsible for producing Taxol, a potent anticancer agent that has transformed the treatment of ovarian, breast, and lung cancers. Despite its clinical importance, the drug has historically been constrained by an exceptionally inefficient and environmentally costly supply chain. By reconstructing the pathway in a heterologous plant system, researchers have demonstrated a renewable manufacturing strategy that could substantially reduce cost and improve global access.",
+          "Taxol was originally isolated from the bark of the Pacific yew, Taxus brevifolia, a slow-growing conifer native to western North America. Harvesting the bark is destructive because the tree is typically killed in the process, while the concentration of Taxol within plant tissue remains extremely low. Consequently, treating even a relatively small patient population required the sacrifice of large numbers of mature trees. Semi-synthetic production alleviated some pressure, but it remained dependent on scarce plant-derived intermediates and complex chemical transformations.",
+          "The breakthrough resulted from the systematic identification of the enzymes and corresponding genes that mediate each step of Taxol biosynthesis in the yew. Using transient heterologous expression, the team introduced the requisite genetic constructs into Nicotiana benthamiana, which functions as a versatile chassis owing to its rapid growth and well-characterized molecular toolkit. The engineered plants accumulated key precursors at appreciable levels, thereby validating the reconstructed pathway in a foreign biological context. These precursors can subsequently be subjected to relatively concise downstream processing to yield finished Taxol.",
+          "Should this platform demonstrate industrial scalability, it could decouple Taxol supply from vulnerable forest ecosystems and volatile raw-material markets. Such decoupling would enhance supply security, facilitate more consistent manufacturing, and potentially lower treatment costs in resource-limited settings. Nevertheless, substantial challenges remain concerning yield optimization, product purity, regulatory compliance, and technology transfer. Even so, the study represents a landmark application of synthetic biology, illustrating how an intricate natural product can be reprogrammed for sustainable pharmaceutical production worldwide for patients who urgently need effective treatment."
+        ],
+        "paragraphs_zh": [
+          "科學家已確認負責生產紫杉醇的完整生物合成路徑，紫杉醇是一種強效抗癌劑，徹底改變了卵巢癌、乳癌與肺癌的治療。儘管其臨床重要性無可置疑，這種藥物長期以來受限於極度低效且環境代價高昂的供應鏈。透過在異源植物系統中重建該路徑，研究人員展示了一種可再生的製造策略，可能大幅降低成本並改善全球的可及性。",
+          "紫杉醇最初是從太平洋紅豆杉（Taxus brevifolia）——一種原生於北美西部、生長緩慢的針葉樹——的樹皮中分離出來的。採收樹皮具有破壞性，因為這個過程通常會殺死樹木，而植物組織中紫杉醇的濃度極低。因此，即使只是治療相對小規模的病患群體，也需要犧牲大量的成熟樹木。半合成生產緩解了部分壓力，但仍依賴稀缺的植物衍生中間體與複雜的化學轉換。",
+          "這項突破源於對紅豆杉中介導紫杉醇生物合成每一步驟的酵素及其對應基因進行系統性的確認。團隊利用瞬時異源表現，將所需的基因建構體導入本氏菸草（Nicotiana benthamiana）；由於其生長快速且分子工具組已被充分建立，它可作為多功能的底盤生物。經過基因改造的植物以可觀的程度累積關鍵前驅物，從而在全然異質的生物背景中驗證了重建後的路徑。這些前驅物隨後可經歷相對簡潔的下游製程，轉化為成品紫杉醇。",
+          "若此平台能證明具備產業規模化的能力，它便能將紫杉醇供應與脆弱的森林生態系及波動的原料市場脫鉤。這種脫鉤將提升供應安全、促進更穩定的製造，並可能降低資源有限地區的治療成本。然而，在產量最佳化、產品純度、法規遵循與技術轉移方面，仍存在重大挑戰。即便如此，這項研究是合成生物學的一次里程碑式應用，說明了如何重新編程一種複雜的天然產物，以在全球範圍內為迫切需要有效治療的患者實現永續的藥品生產。"
+        ],
+        "vocab": [
+          {
+            "word": "biosynthetic pathway",
+            "pos": "n.",
+            "meaning_zh": "生物合成路徑",
+            "example": "Researchers identified every step in the biosynthetic pathway of Taxol."
+          },
+          {
+            "word": "heterologous expression",
+            "pos": "n.",
+            "meaning_zh": "異源表現；在異種宿主中表現外源基因",
+            "example": "Heterologous expression enabled the pathway to function in a foreign plant."
+          },
+          {
+            "word": "chassis",
+            "pos": "n.",
+            "meaning_zh": "底盤生物；作為承載外源基因的宿主系統",
+            "example": "Nicotiana benthamiana serves as a chassis for producing precursor molecules."
+          },
+          {
+            "word": "downstream processing",
+            "pos": "n.",
+            "meaning_zh": "下游製程；下游加工處理",
+            "example": "Downstream processing converts the precursors into purified Taxol."
+          },
+          {
+            "word": "scalability",
+            "pos": "n.",
+            "meaning_zh": "可擴展性；規模化能力",
+            "example": "Industrial scalability remains essential before commercial production can begin."
+          }
+        ],
+        "grammar": [
+          {
+            "pattern": "Nominalization in complex noun phrases",
+            "explanation_zh": "名詞化把動詞或形容詞轉化為名詞，形成緊湊正式的名詞片語，例如 identify → the systematic identification of、produce → the production of。這種結構能承載更多資訊，是學術寫作的典型特徵。"
+          },
+          {
+            "pattern": "Inverted conditional with Should",
+            "explanation_zh": "Should 倒裝條件句是正式語體中代替 If 的寫法，省略 if 並將 Should 置於主語之前，表達假設性的條件。例如 Should this platform demonstrate industrial scalability, ...，意為「若此平台能證明具備產業規模化的能力……」。"
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "question": "線上測驗：紫杉醇目前面臨的主要供應挑戰為何？",
+          "options": [
+            "It can now be produced cheaply in unlimited quantities.",
+            "It still depends on slow-growing Pacific yew trees.",
+            "It is no longer used to treat cancer patients.",
+            "It was discovered by environmental activists."
+          ],
+          "answer_index": 1
+        },
+        {
+          "question": "線上測驗：科學家為了生產紫杉醇，採用了什麼新方法？",
+          "options": [
+            "Cutting down more yew trees to harvest bark.",
+            "Importing bark from North America.",
+            "Engineering tobacco plants to produce Taxol precursors.",
+            "Synthesizing it entirely from petroleum."
+          ],
+          "answer_index": 2
+        },
+        {
+          "question": "線上測驗：這項突破可能帶來什麼影響？",
+          "options": [
+            "It could lower costs, improve access, and reduce environmental harm.",
+            "It will make the drug more expensive and less available.",
+            "It has already replaced all other cancer treatments.",
+            "It proves that natural medicines are always ineffective."
+          ],
+          "answer_index": 0
+        }
+      ]
+    },
+    {
+      "id": "2026-12-14-13",
+      "category": "Environment & Climate",
+      "published": "2024",
+      "source_url": "https://grist.org/accountability/dow-quietly-dumped-record-amount-of-likely-cancer-causing-toxin-into-mississippi-river/",
+      "B1": {
+        "title": "B1",
+        "paragraphs_en": [
+          "Dow, one of America's largest chemical companies, released a record amount of a likely cancer-causing chemical into the Mississippi River last year, according to a new government report. The information was in public records, but the company did not announce it to local people.",
+          "The chemical is called ethylene oxide. It is used to make plastic products and to sterilize medical tools. Scientists say breathing it for a long time may increase the risk of cancer. People who live near the factory say they are worried about their health and about the river water. Doctors warn that children and older people may be more sensitive to this kind of pollution.",
+          "Dow operates a large factory in Louisiana, near the Mississippi River. The company said the release was legal and within its permit. It also said the amount was small compared to the size of the river, and that workers follow strict safety rules.",
+          "Environmental groups disagree. They say the company should tell communities more clearly and should find safer ways to produce its products. Local leaders are now asking for more tests and more information. They want the government to check the water regularly and to publish clear results for everyone to see."
+        ],
+        "paragraphs_zh": [
+          "Dow 是美國最大的化學公司之一。根據一份新的政府報告，該公司去年將創紀錄數量的可能致癌化學物質排入密西西比河。這些資訊記載於公開紀錄中，但該公司並未向當地居民宣布此事。",
+          "這種化學物質稱為環氧乙烷。它被用於製造塑膠產品和消毒醫療工具。科學家表示，長時間吸入它可能會增加罹患癌症的風險。住在工廠附近的人說，他們擔心自己的健康，也擔心河水。醫師警告，兒童和老年人可能對這類污染更為敏感。",
+          "Dow 在路易斯安那州密西西比河附近經營一座大型工廠。該公司表示，這次排放是合法的，且在許可範圍內。該公司也說，相較於這條河的規模，排放量很小，並且員工遵守嚴格的安全規則。",
+          "環保團體並不認同。他們說，該公司應該更清楚地告知社區，並且應該尋找更安全的產品生產方式。當地領袖現在要求進行更多檢測，並提供更多資訊。他們希望政府定期檢查河水，並向所有人公布清楚的結果。"
+        ],
+        "vocab": [
+          {
+            "word": "release",
+            "pos": "verb / noun",
+            "meaning_zh": "排放、釋放（將化學物質排到河流、空氣或環境中）",
+            "example": "The factory released chemicals into the river last year."
+          },
+          {
+            "word": "likely",
+            "pos": "adjective",
+            "meaning_zh": "很可能的、可能……的（表示可能性高，但不是百分之百確定）",
+            "example": "Smoking is likely to damage your lungs."
+          },
+          {
+            "word": "cancer-causing",
+            "pos": "adjective",
+            "meaning_zh": "致癌的、可能引發癌症的",
+            "example": "Some chemicals are cancer-causing if people breathe them for many years."
+          },
+          {
+            "word": "permit",
+            "pos": "noun",
+            "meaning_zh": "許可證、許可（政府正式核發的准許文件或條件）",
+            "example": "The company needs a government permit before it can release chemicals."
+          },
+          {
+            "word": "disagree",
+            "pos": "verb",
+            "meaning_zh": "不同意、不認同（對某人的說法或做法有相反意見）",
+            "example": "Local residents disagree with the company's explanation."
+          }
+        ],
+        "grammar": [
+          {
+            "pattern": "released a record amount; The company said the release was legal",
+            "explanation_zh": "過去式用來描述過去已經發生或完成的事件，規則動詞通常加上 -ed，也可能使用不規則變化，如 released、said、was。文中用過去式交代排放事件與公司的說法，例如 released a record amount 和 The company said the release was legal。閱讀新聞時，過去式能幫助判斷事件發生的時間以及誰在過去做了什麼。"
+          },
+          {
+            "pattern": "may increase; should tell",
+            "explanation_zh": "情態動詞放在一般動詞前面，會改變句子的語氣。may 表示「可能」，常用於尚未完全確定但有可能發生的結果；should 表示「應該」，用於提出建議或義務。文中 may increase the risk 表示吸入化學物質可能增加風險，should tell communities 則表示公司應該更清楚地告知社區。"
           }
         ]
       },
       "B2": {
         "title": "B2",
         "paragraphs_en": [
-          "Climate change is no longer a distant problem, and large organizations are under growing pressure to act. BAAJA, whose operations affect energy use, transport, and land use across the region, is facing close public scrutiny. Analysts argue that its long-term climate impact will not be decided by a single announcement, but by how it answers four fundamental questions about targets, investment, transparency, and cooperation.",
-          "The first question concerns emissions targets. Will BAAJA commit to deep, measurable reductions by a specific date, in line with scientific advice? Vague promises are unlikely to satisfy regulators or investors. The second question is about finance. Transitioning to low-carbon technology requires substantial upfront spending on renewable energy, efficient equipment, and worker retraining. Experts ask whether BAAJA has secured sufficient funding and whether public support will help share the cost.",
-          "Third, there is the issue of transparency. Will BAAJA publish regular, independently verified reports on its emissions and progress? Without reliable data, claims of improvement cannot be trusted. Finally, cooperation will be decisive. BAAJA cannot solve supply-chain emissions or regional energy problems alone, so partnerships with governments, local communities, and private companies will be essential if its plan is to succeed.",
-          "How BAAJA responds to these questions will signal whether it intends to lead or merely react. A credible strategy would combine ambitious targets with realistic investment and open reporting. Delay, by contrast, risks higher costs, a damaged reputation, and greater environmental harm. Stakeholders, from employees to local residents, are now waiting for concrete commitments rather than general statements of intent."
+          "Chemical giant Dow has quietly discharged the largest amount on record of a probable carcinogen into the Mississippi River, according to newly released federal data. The disclosure, buried in the Environmental Protection Agency's Toxics Release Inventory, has prompted anger among residents and environmental advocates who say they learned about it only after the fact.",
+          "The substance, ethylene oxide, is widely used to sterilize medical equipment and to manufacture industrial chemicals. Scientists and health agencies classify prolonged exposure as a likely cause of cancer, particularly for leukemia and breast cancer. Communities living near Dow's sprawling Louisiana complex along the river corridor have long reported health concerns, and this latest release has intensified fears about air and water quality. Ethylene oxide can travel through air and water, and even low levels over many years may raise risks for people who live nearby.",
+          "Dow, in a statement, maintained that the discharge was fully authorized under its operating permit and remained well below legal limits. The company emphasized that ethylene oxide breaks down quickly in water and that its operations are subject to continuous monitoring and strict safety protocols designed to protect workers and neighboring communities.",
+          "Environmental organizations, however, argue that technical compliance is not enough. They contend that Dow should have proactively notified local residents rather than relying on obscure government filings, and they are calling for independent testing, tighter restrictions, and a transition to safer production methods in one of the nation's most heavily industrialized regions. Local officials say they are reviewing the federal data and will hold a public meeting next month to answer questions from residents."
         ],
         "paragraphs_zh": [
-          "氣候變遷不再是遙遠的問題，大型組織也正面臨越來越大的行動壓力。BAAJA 的營運影響整個地區的能源使用、運輸與土地利用，正受到公眾的密切檢視。分析師認為，它的長期氣候影響不會由單一聲明決定，而是取決於它如何回答有關目標、投資、透明度與合作的四個基本問題。",
-          "第一個問題有關排放目標。BAAJA 是否會承諾在特定日期前，依循科學建議作出大幅且可衡量的減排？含糊的承諾不太可能讓監管機關或投資人滿意。第二個問題關於財務。轉向低碳技術需要在再生能源、高效率設備與勞工再培訓上投入可觀的前期支出。專家詢問 BAAJA 是否已取得足夠資金，以及公共支持是否將協助分擔成本。",
-          "第三，透明度議題不容忽視。BAAJA 是否會定期公布經獨立驗證的排放與進展報告？若無可靠數據，改善的主張將無從信賴。最後，合作將具決定性。BAAJA 無法獨力解決供應鏈排放或區域能源問題，因此若其計畫要成功，與政府、地方社區及民間企業建立夥伴關係至關重要。",
-          "BAAJA 如何回應這些問題，將顯示它是決心領導或只是被動反應。一套可信的策略應結合雄心勃勃的目標、務實的投資與公開透明的報告。相反地，拖延將導致成本升高、聲譽受損與更大的環境危害。從員工到在地居民，各方利害關係人如今期待的是具體承諾，而非一般的意向聲明。"
+          "化學巨頭 Dow 悄悄地將迄今紀錄中最大量的可能致癌物質排入密西西比河，根據最新公布的聯邦資料。這項揭露被埋藏在環境保護署的毒性物質排放清單中，引發居民和環境倡導者的憤怒，他們表示自己事後才得知此事。",
+          "這種物質是環氧乙烷，被廣泛用於消毒醫療設備和製造工業化學品。科學家和衛生機構認定，長期接觸環氧乙烷很可能是罹患癌症的原因，尤其是白血病和乳癌。住在密西西比河沿岸 Dow 占地廣大的路易斯安那州綜合廠區附近的社區，長期以來一直通報健康問題，而這次最新排放加劇了人們對空氣和水質的擔憂。環氧乙烷可以透過空氣和水傳播，即使是多年來的低劑量接觸，也可能增加附近居民的風險。",
+          "Dow 在一份聲明中表示，這次排放已獲得其營運許可的全面授權，且遠低於法定限制。該公司強調，環氧乙烷在水中會迅速分解，其營運受到持續監測和嚴格安全規範的約束，這些規範旨在保護員工和鄰近社區。",
+          "然而，環保組織認為，僅符合技術法規並不足夠。他們主張，Dow 本應主動通知當地居民，而不是依賴晦澀難懂的政府檔案，並且呼籲進行獨立檢測、更嚴格的限制，以及在全國工業化程度最高的地區之一轉型至更安全的生產方法。當地官員表示，他們正在審查聯邦資料，並將於下個月舉行公開會議，回答居民的問題。"
         ],
         "vocab": [
           {
-            "word": "scrutiny",
+            "word": "discharge",
+            "pos": "noun / verb",
+            "meaning_zh": "排放、排出物（文中指化學物質被排放的行為或數量）",
+            "example": "The discharge of chemicals into the river worried local residents."
+          },
+          {
+            "word": "probable carcinogen",
+            "pos": "noun phrase",
+            "meaning_zh": "可能的致癌物質（probable 表示很可能，carcinogen 指致癌物）",
+            "example": "Health agencies classify the chemical as a probable carcinogen based on laboratory studies."
+          },
+          {
+            "word": "disclosure",
             "pos": "noun",
-            "meaning_zh": "密切檢視；嚴格審視",
-            "example": "The company's finances came under public scrutiny after the report was released."
+            "meaning_zh": "揭露、公開資訊（文中指排放資料在官方清單中被公開）",
+            "example": "The disclosure of the data came months after the release."
           },
           {
-            "word": "commit to",
-            "pos": "verb phrase",
-            "meaning_zh": "承諾；致力於（做某事）",
-            "example": "BAAJA must commit to a specific emissions target if it wants investors to trust it."
-          },
-          {
-            "word": "substantial",
-            "pos": "adjective",
-            "meaning_zh": "大量的；可觀的",
-            "example": "The transition to green energy requires substantial upfront investment."
-          },
-          {
-            "word": "transparency",
+            "word": "compliance",
             "pos": "noun",
-            "meaning_zh": "透明度（資訊公開、可查證）",
-            "example": "Transparency helps stakeholders check whether a company is keeping its promises."
+            "meaning_zh": "合規、遵守法規（指符合法律、許可與技術要求）",
+            "example": "Technical compliance alone did not satisfy local residents."
           },
           {
-            "word": "stakeholder",
-            "pos": "noun",
-            "meaning_zh": "利害關係人",
-            "example": "All stakeholders, including employees and local residents, should be consulted."
+            "word": "proactively",
+            "pos": "adverb",
+            "meaning_zh": "主動地、事先主動採取行動地",
+            "example": "Companies should proactively inform communities about potential risks."
           }
         ],
         "grammar": [
           {
-            "pattern": "Relative clause with whose",
-            "explanation_zh": "whose 後面接名詞片語，引導定語子句說明先行詞所擁有的人事物。句中 BAAJA, whose operations affect... 意為「BAAJA，其營運影響……」。注意 whose 不能省略，因為它在子句中作所有格。"
+            "pattern": "has discharged; has prompted; has intensified",
+            "explanation_zh": "現在完成式由 has 或 have 加上過去分詞構成，用來表示過去發生的事件對現在仍有影響，或結果一直延續到現在。文中 has discharged、has prompted、has intensified 都不只是描述過去的一刻，而是強調排放、憤怒和擔憂已在當下造成實際影響。這種時態也常出現在新聞導言，用來快速交代最新發展的重要性。"
           },
           {
-            "pattern": "Noun clause with whether",
-            "explanation_zh": "whether 可引導名詞子句，置於 ask、signal、determine 等動詞後，意為「是否」。子句採用陳述語序，不用疑問句倒裝；例：Experts ask whether BAAJA has secured sufficient funding（專家問 BAAJA 是否已取得足夠資金）。"
+            "pattern": "is widely used; was fully authorized",
+            "explanation_zh": "被動語態使用 be 動詞加過去分詞，把焦點放在承受動作的事物、程序或官方狀態，而非行為者。文中 is widely used 表示被廣泛使用，was fully authorized 表示已獲得授權。新聞和正式文件常用被動語態讓語氣更客觀，也能自然地省略不重要或不需強調的執行者。"
           }
         ]
       },
       "C1": {
         "title": "C1",
         "paragraphs_en": [
-          "As climate risks intensify, the credibility of major institutions increasingly rests not on rhetorical commitments but on demonstrable action. BAAJA, whose activities span energy-intensive operations and extensive supply networks, exemplifies this tension. Observers contend that its ultimate climate footprint will be shaped less by isolated initiatives than by how convincingly it addresses four interdependent questions concerning mitigation targets, financial architecture, accountability mechanisms, and collaborative governance.",
-          "The foremost question relates to the ambition and enforceability of its emissions targets. Will BAAJA adopt science-based reduction pathways aligned with a 1.5°C trajectory, subject to interim milestones and independent oversight? Equally consequential is the financial question. Decarbonization at scale necessitates substantial capital reallocation toward renewable energy, process innovation, and workforce reskilling. Analysts scrutinize whether the organization has mobilized long-term financing, hedged transition risks, and integrated climate costs into core investment decisions, rather than treating sustainability as a peripheral expense.",
-          "Thirdly, accountability may determine whether stated intentions translate into outcomes. Will BAAJA disclose emissions data with the granularity and regularity that stakeholders demand, and submit that data to rigorous third-party verification? In an era of heightened scrutiny over greenwashing, opacity can undermine legitimacy even when incremental progress occurs. Finally, systemic challenges such as Scope 3 emissions cannot be addressed unilaterally. Durable solutions therefore hinge on whether BAAJA fosters genuine partnerships with policymakers, affected communities, and commercial counterparts, moving beyond performative consultation toward shared governance.",
-          "Taken together, these four questions constitute a diagnostic framework for evaluating BAAJA's seriousness of purpose. Ambitious targets without financing are aspirational; financing without transparency is unverifiable; and transparency without collaboration is insufficient at the scale the crisis demands. If BAAJA articulates an integrated response, it could recalibrate sectoral expectations and accelerate broader decarbonization. If it defers difficult choices, however, it risks regulatory intervention, reputational erosion, and a legacy defined by missed opportunities. The coming months, observers suggest, will reveal which trajectory prevails."
+          "Dow Inc., whose vast manufacturing complex in southeastern Louisiana has long dominated the industrial corridor along the Mississippi River, has quietly discharged a record amount of ethylene oxide, a compound classified by federal health authorities as a likely human carcinogen, into the nation's waterways. The disclosure, contained in the Environmental Protection Agency's Toxics Release Inventory rather than in any public announcement by the company, has drawn sharp criticism from residents and advocacy groups who argue that the filing effectively concealed the scale of the release from the communities living in its shadow.",
+          "Ethylene oxide, valued for its effectiveness in sterilizing medical instruments and in producing industrial chemicals, has nevertheless been linked in epidemiological studies to elevated risks of leukemia, lymphoma, and breast cancer following prolonged exposure. Health experts caution that, while acute toxicity is readily measurable, the cumulative consequences of chronic, low-level exposure remain the subject of considerable scientific debate with profound implications for the predominantly working-class neighborhoods situated downwind and downstream of Dow's facilities.",
+          "In response, Dow maintained that the discharge remained within the strict parameters of its operating permits and well beneath federal thresholds, insisting that the compound dissipates rapidly in water and poses negligible risk when handled under controlled conditions. The company further emphasized its investments in continuous monitoring technology and emissions-reduction systems, presenting the record figure less as evidence of negligence than as a by-product of increased production and improved reporting transparency. Regulators, for their part, have promised a comprehensive audit of the facility's reporting practices within sixty days.",
+          "Environmental organizations reject that characterization, contending that technical legality cannot substitute for democratic accountability. They have demanded independent water testing, a moratorium on increased production, and, ultimately, a transition toward inherently safer chemistry. As local officials review the federal data ahead of a forthcoming public hearing, the controversy has come to exemplify a broader national tension between industrial output, regulatory opacity, and the right of vulnerable communities to meaningful consent."
         ],
         "paragraphs_zh": [
-          "隨著氣候風險加劇，主要機構的可信度日益取決於可證明的行動，而非修辭性的承諾。BAAJA 的活動涵蓋高耗能營運與綿密的供應網絡，正體現了這項張力。觀察者主張，其最終的氣候足跡與其說由孤立的倡議形塑，不如說取決於它如何令人信服地回應有關減緩目標、財務架構、問責機制與協作治理的四個相互依存的問題。",
-          "首要問題關乎其排放目標的雄心與可執行性。BAAJA 是否會採用與攝氏 1.5 度軌跡一致、以科學為基礎的減排路徑，並接受中期里程碑與獨立監督？財務問題同樣關鍵。大規模去碳化需要將大量資本重新配置至再生能源、流程創新與勞動力再技能培訓。分析師正檢視該組織是否已動員長期融資、對沖轉型風險，並將氣候成本納入核心投資決策，而非把永續發展視為邊緣支出。",
-          "第三，問責機制可能決定既定意圖能否轉化為成果。BAAJA 是否會以利害關係人所要求的細緻程度與頻率揭露排放數據，並將數據送交嚴格的第三方驗證？在一個對漂綠嚴格審視的時代，即便有逐步的進展，不透明仍可能腐蝕正當性。最後，像範圍三排放這樣的系統性挑戰無法單方面解決。因此，持久的solution取決於 BAAJA 是否與政策制定者、受影響社區及商業夥伴建立真正的夥伴關係，從表面化的諮詢走向共同治理。",
-          "總體而言，這四個問題構成一個診斷框架，用以評估 BAAJA 的認真程度。沒有融資的雄心目標只是 aspirational（僅具抱負）；沒有透明度的融資無法驗證；而沒有合作的透明度，則不足以應對危機所需的規模。若 BAAJA 提出整合性的回應，它可能重新校準產業預期並加速更廣泛的去碳化。然而，若它推遲艱難抉擇，則可能面臨監管介入、聲譽侵蝕，並留下錯失良機的歷史定位。觀察者指出，接下來的幾個月將揭示哪條軌跡會勝出。"
+          "Dow 公司在路易斯安那州東南部的龐大製造廠區，多年來主導著密西西比河沿岸的工業走廊。根據聯邦衛生當局的分類，環氧乙烷是一種可能使人類罹癌的化合物，Dow 悄悄地將紀錄上最大量的這種物質排入該國的水道。這項揭露與其說是該公司的公開宣布，不如說是記載在環境保護署的毒性物質排放清單中，這引發居民和倡導團體的強烈批評，他們認為這份檔案實際上隱瞞了排放規模，使生活在廠區陰影下的社區無從得知。",
+          "環氧乙烷因能有效消毒醫療器具並生產工業化學品而備受重視，然而，流行病學研究已將其與長期接觸後白血病、淋巴瘤和乳癌風險升高連結起來。健康專家警告，雖然急性毒性容易測量，但慢性低劑量接觸所造成的累積後果仍是科學界激烈辯論的議題，並對位於 Dow 設施下風處和下游、以勞動階級為主的社區具有深遠影響。",
+          "Dow 回應表示，排放仍在其營運許可的嚴格參數範圍內，且遠低於聯邦門檻，並堅持該化合物在水中迅速消散，在受控條件下處理時幾乎不構成風險。該公司進一步強調其在持續監測技術和減排系統上的投資，並將這項紀錄數字呈現為生產增加和報告透明度改善的副產品，而非疏失的證據。監管機構則承諾，將在六十天內對該設施的報告實務進行全面稽核。",
+          "環保組織拒絕這種定性，主張技術合法性不能取代民主問責。他們已要求進行獨立水質檢測、暫停增加生產，並最終轉向本質上更安全的化學製程。隨著當地官員在即將舉行的公開聽證會前審查聯邦資料，這場爭議已成為更廣泛全國緊張關係的例證，呈現工業產出、監管不透明與弱勢社區獲得有意義知情同意的權利之間的拉鋸。"
         ],
         "vocab": [
           {
-            "word": "credibility",
+            "word": "carcinogen",
             "pos": "noun",
-            "meaning_zh": "可信度；聲譽",
-            "example": "Credibility depends on verified results, not on press releases."
+            "meaning_zh": "致癌物（能引發癌症的物質）",
+            "example": "Ethylene oxide is classified as a likely human carcinogen by federal health authorities."
           },
           {
-            "word": "mitigation",
-            "pos": "noun",
-            "meaning_zh": "減緩（減輕氣候變遷影響的行動）",
-            "example": "Mitigation targets should be tightened as the science evolves."
+            "word": "epidemiological",
+            "pos": "adjective",
+            "meaning_zh": "流行病學的（研究人群健康、疾病分布與關聯的）",
+            "example": "Epidemiological studies have linked long-term exposure to higher cancer risks."
           },
           {
-            "word": "decarbonization",
+            "word": "cumulative",
+            "pos": "adjective",
+            "meaning_zh": "累積的、長年累積形成的（指影響逐漸累加）",
+            "example": "The cumulative consequences of chronic exposure may appear many years later."
+          },
+          {
+            "word": "moratorium",
             "pos": "noun",
-            "meaning_zh": "去碳化（降低碳排放的轉型）",
-            "example": "Decarbonization at scale requires substantial capital reallocation."
+            "meaning_zh": "暫停令、暫緩期（正式暫停某項活動的命令）",
+            "example": "The groups demanded a moratorium on increased production pending independent testing."
           },
           {
             "word": "accountability",
             "pos": "noun",
-            "meaning_zh": "問責；課責機制",
-            "example": "Accountability mechanisms must include independent verification."
-          },
-          {
-            "word": "greenwashing",
-            "pos": "noun",
-            "meaning_zh": "漂綠（以不實或誤導的環保宣傳美化形象）",
-            "example": "The firm was accused of greenwashing after exaggerating its progress."
+            "meaning_zh": "問責、責任追究（對決策與行為負責並接受監督）",
+            "example": "Technical legality cannot substitute for democratic accountability to local communities."
           }
         ],
         "grammar": [
           {
-            "pattern": "Adjective-fronted inversion for emphasis",
-            "explanation_zh": "形容詞前置倒裝是一種強調手段，將形容詞片語置於句首並與主詞倒裝，常見於正式與學術文體。Equally consequential is the financial question 等同於 The financial question is equally consequential，但更突出「同等關鍵」之意。"
+            "pattern": "a compound classified by federal health authorities; contained in the Toxics Release Inventory; situated downwind and downstream",
+            "explanation_zh": "過去分詞子句是省略關係代名詞與 be 動詞後的縮減形式，例如 classified by federal health authorities、contained in the Environmental Protection Agency's Toxics Release Inventory、situated downwind and downstream。這些子句把額外資訊壓縮成修飾語，使學術與新聞文體更緊密、精確，同時避免重複使用 which is 或 who is。閱讀時可將它們還原為完整子句，幫助理解修飾的對象。"
           },
           {
-            "pattern": "rather than + gerund",
-            "explanation_zh": "rather than 後接動名詞表示「而非……」，用於對比兩種做法；句中的 rather than treating... as a peripheral expense 意為「而非把永續視為邊緣支出」，突顯財務問題的核心地位。"
+            "pattern": "has been linked; have demanded; has come to exemplify",
+            "explanation_zh": "現在完成式與完成被動式用於把過去的研究、要求或事件連接到現在的狀態與責任。has been linked 表示流行病學研究已建立關聯，且此關聯目前仍受重視；have demanded 表示團體已提出要求並持續等待回應；has come to exemplify 則表示爭議現已成為更廣泛問題的例證。這些形式讓作者在不指出單一時間點的情況下，強調結果的累積性與當下重要性。"
           }
         ]
       },
       "quiz": [
         {
-          "question": "According to the article, what will determine BAAJA's climate impact?",
+          "question": "According to the report, what did Dow release into the Mississippi River?",
           "options": [
-            "Higher fuel costs for drivers",
-            "How BAAJA sets emissions targets, funds the transition, reports transparently, and cooperates with others",
-            "A single press release",
-            "The weather in one region"
+            "Plastic products",
+            "A record amount of a likely cancer-causing chemical",
+            "Medical tools for hospitals",
+            "Clean drinking water"
+          ],
+          "answer_index": 0
+        },
+        {
+          "question": "Why are people who live near the factory worried?",
+          "options": [
+            "They want Dow to make more plastic products quickly.",
+            "They worry that breathing the chemical may increase cancer risk and harm river water.",
+            "They hope to work at the factory in Louisiana.",
+            "They believe the chemical is completely safe for children."
           ],
           "answer_index": 1
         },
         {
-          "question": "Which statement best summarizes the first two questions?",
+          "question": "What did Dow say about the release?",
           "options": [
-            "A single announcement guarantees success",
-            "Clear, measurable targets and substantial upfront investment are required",
-            "Transparency is optional if targets are met",
-            "BAAJA can solve supply-chain emissions alone"
-          ],
-          "answer_index": 1
-        },
-        {
-          "question": "What does the article say a credible BAAJA strategy would require?",
-          "options": [
-            "Delay improves reputation and lowers long-term costs",
-            "General statements of intent are enough to satisfy stakeholders",
-            "A credible strategy combines ambitious targets, realistic investment, and open reporting",
-            "Vague promises satisfy regulators and investors"
+            "It was illegal and was reported by workers.",
+            "It was a mistake that happened many years ago.",
+            "It was legal and within the company's permit.",
+            "It was announced loudly to every local family."
           ],
           "answer_index": 2
+        }
+      ]
+    },
+    {
+      "id": "2026-12-14-15",
+      "category": "Earth & Ecology",
+      "published": "2026-05-11",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261209235651.htm",
+      "B1": {
+        "title": "B1",
+        "paragraphs_en": [
+          "Modern cars are much cleaner than cars from 20 years ago. They produce less pollution, and this is good for the air and people's health. However, scientists have found a surprising problem. Even though cars are cleaner now, some harmful chemicals in their exhaust are becoming more common. These chemicals can make people sick.",
+          "Researchers tested many modern cars in a European city. They checked the air that came out of the cars. The results showed that total pollution was lower than in the past. But one type of pollution was higher. These are called volatile organic compounds, or VOCs. Some VOCs are toxic, which means they are poisonous and dangerous.",
+          "The most surprising result was about a hybrid car. A hybrid car uses both gasoline and electricity. In the test, this hybrid car produced much more toxic VOCs than a normal gasoline car. This happened when the car drove fast and slowed down many times. Scientists said the health risk from the hybrid car was higher.",
+          "This does not mean hybrid cars are bad. They still use less gas and produce less carbon dioxide. But engineers need to make them cleaner in every way. In the future, new rules may check not only total pollution but also these toxic chemicals."
+        ],
+        "paragraphs_zh": [
+          "現代汽車比 20 年前的汽車乾淨得多。它們排放的污染較少，這對空氣和人們的健康都有好處。然而，科學家發現了一個令人驚訝的問題。儘管現在的汽車更乾淨，但廢氣中的某些有害化學物質正變得越來越常見。這些化學物質可能會讓人生病。",
+          "研究人員在一個歐洲城市測試了許多現代汽車。他們檢查了汽車排放出來的空氣。結果顯示，總體污染比過去更低。但有一種污染卻更高。這種污染稱為揮發性有機化合物，也就是 VOCs。有些 VOCs 具有毒性，這意味著它們有毒而且危險。",
+          "最令人驚訝的結果與一輛混合動力車有關。混合動力車同時使用汽油和電力。在測試中，這輛混合動力車產生的有毒 VOCs 比普通汽油車多得多。當汽車快速行駛又多次減速時，就會發生這種情況。科學家表示，這輛混合動力車帶來的健康風險更高。",
+          "這並不意味著混合動力車不好。它們仍然使用較少的汽油，排放的二氧化碳也較少。但工程師需要讓它們在各方面都更乾淨。未來，新規定可能不僅檢查總體污染，也會檢查這些有毒化學物質。"
+        ],
+        "vocab": [
+          {
+            "word": "exhaust",
+            "pos": "noun",
+            "meaning_zh": "廢氣；排氣（汽車引擎排出的氣體）",
+            "example": "The old truck released dark exhaust into the air."
+          },
+          {
+            "word": "harmful",
+            "pos": "adjective",
+            "meaning_zh": "有害的",
+            "example": "Smoking is harmful to people's health."
+          },
+          {
+            "word": "volatile organic compounds (VOCs)",
+            "pos": "noun phrase",
+            "meaning_zh": "揮發性有機化合物（容易揮發且可能有毒的化學物質）",
+            "example": "Some VOCs in car exhaust can irritate people's lungs."
+          },
+          {
+            "word": "toxic",
+            "pos": "adjective",
+            "meaning_zh": "有毒的",
+            "example": "These chemicals are toxic, so we must handle them carefully."
+          },
+          {
+            "word": "hybrid car",
+            "pos": "noun phrase",
+            "meaning_zh": "混合動力車（結合汽油引擎與電動馬達的車輛）",
+            "example": "A hybrid car can use less gasoline than a regular car."
+          }
+        ],
+        "grammar": [
+          {
+            "pattern": "Even though + clause, ...",
+            "explanation_zh": "even though 引導讓步子句，意為「儘管」。它後面接完整子句，用來表示與主句相反的預期；句首的讓步子句後需用逗號隔開主句。"
+          },
+          {
+            "pattern": "not only ... but also ...",
+            "explanation_zh": "not only ... but also ... 表示「不僅...而且...」，是強調相同重要性的並列結構。not only 後面與 but also 後面的詞性或結構應保持一致。"
+          }
+        ]
+      },
+      "B2": {
+        "title": "B2",
+        "paragraphs_en": [
+          "Cars today pollute far less than they did a generation ago, thanks to cleaner engines and stricter regulations. Exhaust now contains much lower levels of carbon monoxide and harmful particles than in the past. Yet researchers have discovered a worrying trade-off. While overall emissions have fallen, a growing percentage of what remains consists of potentially harmful chemicals.",
+          "In a recent study conducted in a European city, scientists measured tailpipe emissions from a range of modern vehicles. Total pollution was significantly lower than in older models. However, emissions of volatile organic compounds, known as VOCs, did not fall as much. Some of these compounds are toxic and are linked to cancer and breathing problems. Some can also contribute to the formation of ground-level ozone.",
+          "The most striking finding involved a hybrid vehicle, which combines a gasoline engine with an electric motor. Under certain driving conditions, especially when accelerating and decelerating frequently, it produced substantially more toxic VOCs than a comparable conventional car. As a result, its estimated health risk was considerably higher. Experts believe its engine switched on and off repeatedly in stop-and-go traffic, releasing more unburned fuel.",
+          "The researchers stress that hybrids are not worse overall. They still consume less fuel and emit less carbon dioxide, which contributes to climate change. Nevertheless, the study suggests that current tests may overlook dangerous chemicals. Future regulations, they argue, should monitor not only the amount of pollution but also its toxicity. More comprehensive tests could help manufacturers build vehicles that are genuinely cleaner overall."
+        ],
+        "paragraphs_zh": [
+          "今天的汽車污染比上一代少得多，這要歸功於更乾淨的引擎和更嚴格的法規。與過去相比，廢氣現在所含的一氧化碳和有害顆粒物要少得多。然而，研究人員發現了一個令人擔憂的取捨問題。雖然整體排放已經下降，但剩餘排放中潛在有害化學物質所占的比例卻越來越高。",
+          "在一個歐洲城市進行的一項近期研究中，科學家測量了各種現代車輛的尾氣排放。與舊款車型相比，總體污染顯著降低。然而，揮發性有機化合物的排放並沒有下降那麼多。其中有些化合物具有毒性，並與癌症和呼吸問題有關。有些化合物還可能助長地面臭氧的形成。",
+          "最引人注目的發現與一輛混合動力車有關，它結合了汽油引擎和電動馬達。在某些駕駛條件下，特別是頻繁加速和減速時，它產生的有毒揮發性有機化合物比一輛相當的傳統汽車要多得多。因此，其估計的健康風險也高得多。專家認為，在走走停停的交通中，它的引擎反覆開開關關，釋放了更多未燃燒的燃料。",
+          "研究人員強調，混合動力車整體上並不會更糟。它們仍然消耗較少的燃料，排放的二氧化碳也較少，而二氧化碳會促成氣候變遷。儘管如此，研究顯示現行測試可能會忽略危險的化學物質。他們認為，未來的法規不僅應該監測污染的數量，也應該監測其毒性。更全面的測試可以幫助製造商打造整體上真正更乾淨的車輛。"
+        ],
+        "vocab": [
+          {
+            "word": "trade-off",
+            "pos": "noun",
+            "meaning_zh": "取捨；權衡（得到某方面好處時必須付出的代價）",
+            "example": "There is a trade-off between lower total emissions and higher toxic chemicals."
+          },
+          {
+            "word": "tailpipe emissions",
+            "pos": "noun phrase",
+            "meaning_zh": "尾氣排放（從車輛排氣管排出的污染物）",
+            "example": "Scientists measured tailpipe emissions under real driving conditions."
+          },
+          {
+            "word": "substantially",
+            "pos": "adverb",
+            "meaning_zh": "顯著地；大量地",
+            "example": "The hybrid produced substantially more toxic VOCs in traffic."
+          },
+          {
+            "word": "conventional",
+            "pos": "adjective",
+            "meaning_zh": "傳統的（指一般汽油車）",
+            "example": "A conventional gasoline car was used for comparison in the test."
+          },
+          {
+            "word": "toxicity",
+            "pos": "noun",
+            "meaning_zh": "毒性（物質造成危害的程度）",
+            "example": "Future tests should consider the toxicity of pollution, not only its amount."
+          }
+        ],
+        "grammar": [
+          {
+            "pattern": "While + clause, ...",
+            "explanation_zh": "While 引導的子句可表示對比，意為「雖然；然而」，意思接近 although。若置於句首，子句後需用逗號與主句分隔，用來強調兩種情況的對比。"
+          },
+          {
+            "pattern": "noun, which + clause (non-defining relative clause)",
+            "explanation_zh": "非限制性關係子句用逗號隔開，which 指代前面的事物並補充說明，拿掉子句句子主要意思仍完整。文中 a hybrid vehicle, which combines... 即為此用法。"
+          }
+        ]
+      },
+      "C1": {
+        "title": "C1",
+        "paragraphs_en": [
+          "Modern vehicles emit substantially less pollution than their predecessors, owing to advanced catalytic converters, particulate filters, and increasingly stringent environmental standards. Carbon monoxide, nitrogen oxides, and fine particles in exhaust have declined markedly over the past two decades. Yet compelling evidence suggests a paradoxical trade-off has emerged. As total emissions fall, an increasing proportion of the residual exhaust consists of volatile organic compounds, some of which are highly toxic. This shift has largely escaped public attention because regulatory frameworks prioritize a narrow set of measurable pollutants.",
+          "In a study conducted on urban roads in Europe, researchers analyzed tailpipe emissions from a fleet of contemporary cars under real-world driving conditions. The results confirmed that aggregate pollutant levels were dramatically lower than those recorded a decade ago. Volatile organic compounds, however, proved far more persistent. Certain species within this chemical class are carcinogenic or respiratory irritants, and they can also participate in atmospheric reactions that generate ground-level ozone. The researchers employed sophisticated instruments capable of speciating individual compounds rather than merely quantifying total hydrocarbon output.",
+          "The most counterintuitive finding concerned a plug-in hybrid, which alternates between electric propulsion and a gasoline engine. During transient, stop-and-go driving characterized by frequent acceleration and deceleration, it emitted substantially higher concentrations of toxic organic compounds than a comparable conventional vehicle. Consequently, the model's estimated toxicological risk — calculated from the potency and exposure potential of its emissions — was markedly greater. Investigators hypothesize that repeated engine restarts prevented the emission-control system from reaching optimal operating temperature, thereby allowing unburned hydrocarbons to escape.",
+          "The authors caution that this does not imply hybrids are environmentally inferior overall; they still consume less fuel and produce fewer greenhouse-gas emissions. Nevertheless, the findings expose a fundamental limitation of current certification tests, which may fail to capture emissions under realistic, dynamic conditions. They recommend that future standards assess toxicity-weighted emissions alongside conventional metrics, ensuring that technological progress delivers genuine public-health benefits."
+        ],
+        "paragraphs_zh": [
+          "由於先進的觸媒轉換器、微粒過濾器以及日益嚴格的環境標準，現代車輛排放的污染遠少於前一代車型。過去二十年來，廢氣中的一氧化碳、氮氧化物和細小顆粒已大幅下降。然而，有力的證據顯示，一種矛盾的取捨關係已經出現。隨著總排放量下降，殘餘廢氣中揮發性有機化合物所占的比例越來越高，其中有些毒性很強。由於法規框架優先關注一小部分可測量的污染物，這種變化在很大程度上並未引起公眾注意。",
+          "在一項於歐洲城市道路上進行的研究中，研究人員在真實駕駛條件下分析了一批現代汽車的尾氣排放。結果證實，污染物總量遠低於十年前所記錄的數值。然而，揮發性有機化合物卻證明更具持續性。這類化學物質中的某些種類具有致癌性，或是呼吸道刺激物，而且還能參與大氣反應，形成地面臭氧。研究人員使用能分辨個別化合物的精密儀器，而不是僅僅量化碳氫化合物的總產出量。",
+          "最違反直覺的發現與一輛插電式混合動力車有關，該車在電力推進與汽油引擎之間切換。在以頻繁加速和減速為特徵的短暫走停駕駛過程中，它排放的有毒有機化合物濃度遠高於一輛相當的傳統車輛。因此，根據其排放物的 potency 與暴露潛力計算出的該車型估計毒理風險明顯更大。研究人員假設，引擎反覆重啟使排放控制系統無法達到最佳工作溫度，從而讓未燃燒的碳氫化合物逸出。",
+          "作者提醒，這並不意味著混合動力車在環境方面整體上較差；它們仍然消耗較少燃料，產生的溫室氣體排放也較少。儘管如此，這些發現暴露了現行認證測試的一項根本限制，這些測試可能無法捕捉真實、動態條件下的排放。他們建議，未來的標準應在傳統指標之外，同時評估經毒性加權的排放，以確保技術進步能帶來真正的公共健康效益。"
+        ],
+        "vocab": [
+          {
+            "word": "stringent",
+            "pos": "adjective",
+            "meaning_zh": "嚴格的（指法規或標準要求很高）",
+            "example": "Stringent environmental standards have forced manufacturers to redesign their engines."
+          },
+          {
+            "word": "counterintuitive",
+            "pos": "adjective",
+            "meaning_zh": "違反直覺的；與一般預期相反的",
+            "example": "The finding was counterintuitive because the hybrid was expected to be cleaner."
+          },
+          {
+            "word": "carcinogenic",
+            "pos": "adjective",
+            "meaning_zh": "致癌的",
+            "example": "Certain carcinogenic compounds in exhaust may increase the risk of cancer."
+          },
+          {
+            "word": "hypothesize",
+            "pos": "verb",
+            "meaning_zh": "假設；推測（提出可能的解釋）",
+            "example": "Investigators hypothesize that frequent restarts kept the system too cool."
+          },
+          {
+            "word": "toxicity-weighted",
+            "pos": "adjective",
+            "meaning_zh": "經毒性加權的（依毒性強度調整計算的）",
+            "example": "They recommend toxicity-weighted standards alongside traditional pollution measures."
+          }
+        ],
+        "grammar": [
+          {
+            "pattern": "thereby + -ing",
+            "explanation_zh": "thereby 後接現在分詞形成結果分詞片語，意為「因而；從而」，說明前述動作造成的結果，常用於正式或學術文體，使句子更緊湊。"
+          },
+          {
+            "pattern": "characterized by + noun phrase",
+            "explanation_zh": "characterized by 為被動關係子句的省略形式，相當於 which is characterized by，用來修飾前面的名詞，意為「以...為特徵」，常見於正式新聞與學術寫作。"
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "question": "What did scientists find about modern cars?",
+          "options": [
+            "They use more gasoline than old cars.",
+            "Some harmful chemicals in their exhaust are becoming more common.",
+            "They are too expensive for most people to buy.",
+            "They produce more total pollution than old cars."
+          ],
+          "answer_index": 1
+        },
+        {
+          "question": "What did researchers test in a European city?",
+          "options": [
+            "The speed of many cars",
+            "The price of gasoline",
+            "The air that came out of the cars",
+            "The color of new cars"
+          ],
+          "answer_index": 2
+        },
+        {
+          "question": "When did the hybrid car produce more toxic VOCs?",
+          "options": [
+            "When the car drove fast and slowed down many times",
+            "When it was parked overnight",
+            "When it used no gasoline at all",
+            "When the weather was cold and rainy"
+          ],
+          "answer_index": 0
         }
       ]
     }
