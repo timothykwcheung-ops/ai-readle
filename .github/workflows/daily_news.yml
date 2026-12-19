@@ -26,6 +26,8 @@ jobs:
       - name: Generate Graded Articles
         env:
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          OPENROUTER_MODEL: openrouter/free
+          OPENROUTER_MAX_ATTEMPTS: "3"
         run: python generate.py
 
       - name: Commit and push updated JSON

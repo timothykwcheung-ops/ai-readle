@@ -82,27 +82,50 @@ for idx, item in enumerate(raw_entries):
     6. Return ONLY valid JSON matching the schema.
     """
 
-    try:
-        completion = client.beta.chat.completions.parse(
-            model="openrouter/free",
-            messages=[
-                {"role": "system", "content": "Output strictly valid JSON matching the requested schema."},
-                {"role": "user", "content": prompt}
-            ],
-            response_format=GradedArticle,
-        )
-        article_data = completion.choices[0].message.parsed.model_dump()
+    max_attempts = int(os.environ.get("OPENROUTER_MAX_ATTEMPTS", "3"))
+    model = os.environ.get("OPENROUTER_MODEL", "openrouter/free")
+    article_data = None
+
+    for attempt in range(1, max_attempts + 1):
+        try:
+            completion = client.beta.chat.completions.parse(
+                model=model,
+                messages=[
+                    {"role": "system", "content": "Output strictly valid JSON matching the requested schema."},
+                    {"role": "user", "content": prompt}
+                ],
+                response_format=GradedArticle,
+            )
+            article_data = completion.choices[0].message.parsed.model_dump()
+            break
+        except Exception as e:
+            status_code = getattr(e, "status_code", None)
+            if status_code != 429 or attempt == max_attempts:
+                print(f"Error processing {item['title']} (attempt {attempt}/{max_attempts}): {e}")
+                break
+
+            retry_seconds = 15 * (2 ** (attempt - 1))
+            print(
+                f"Rate limited while processing {item['title']} "
+                f"(attempt {attempt}/{max_attempts}); retrying in {retry_seconds}s"
+            )
+            time.sleep(retry_seconds)
+
+    if article_data is not None:
         article_data["id"] = f"{datetime.date.today()}-{idx}"
         article_data["category"] = item["category"]
         article_data["source_url"] = item["link"]
         articles_output.append(article_data)
         print(f"[{idx+1}/{len(raw_entries)}] Processed: {item['title']}")
-    except Exception as e:
-        print(f"Error processing {item['title']}: {e}")
 
     time.sleep(3.5)
 
 os.makedirs("data", exist_ok=True)
+if not articles_output:
+    raise RuntimeError(
+        "No graded articles were generated. The existing data/articles.json was left unchanged."
+    )
+
 with open("data/articles.json", "w", encoding="utf-8") as f:
     json.dump({
         "updated_at": datetime.datetime.now(datetime.timezone(datetime.timedelta(hours=8))).strftime("%Y-%m-%d %H:%M HKT"),
