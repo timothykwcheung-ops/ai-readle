@@ -1,4 +1,1379 @@
 {
-  "updated_at": "2026-12-19 07:25 HKT",
-  "articles": []
+  "updated_at": "2026-12-21 08:16 HKT",
+  "articles": [
+    {
+      "id": "2026-12-20-2",
+      "category": "Tech & AI",
+      "published": "2025-08-20",
+      "source_url": "https://techcrunch.com/2026/12/20/the-underrated-pleasures-of-an-internet-radio/",
+      "B1": {
+        "title": "The Underrated Pleasures of an Internet Radio (B1)",
+        "paragraphs_en": [
+          "Many people today feel tired of screens. We spend hours every day looking at phones, computers, and televisions. Experts call this feeling 'digital burnout.' If you often feel this way, an internet radio might be exactly what you need.",
+          "An internet radio looks like a traditional radio, but it works in a new way. It connects to the Wi-Fi in your home. Once it is connected, you can listen to thousands of radio stations from all over the world. You can enjoy pop music from Japan, news programs from England, or talk shows from Australia. Best of all, you do not need to open an app or touch a screen.",
+          "Using an internet radio is also very simple. You turn a knob to find a station, just like people did in the past. There are no notifications, no pop-up ads, and no bright screens to disturb you. You can listen while you cook, clean, or simply relax on the sofa.",
+          "Radio also gives your mind a chance to rest. Unlike video, there is nothing to watch. You can close your eyes and enjoy only the sound. For anyone who wants less screen time in their life, this small device offers surprisingly big pleasures."
+        ],
+        "paragraphs_zh": [
+          "現今許多人都對螢幕感到厭倦。我們每天花好幾個小時盯著手機、電腦和電視。專家把這種感覺稱為「數位疲勞」。如果你常有這種感覺，一台網路收音機可能正是你所需要的。",
+          "網路收音機的外觀很像傳統收音機，但運作方式很新穎。它會連上你家的Wi-Fi。一旦連線成功，你就能收聽來自世界各地的數千個電台。你可以欣賞日本的流行音樂、英國的新聞節目，或澳洲的談話性節目。最棒的是，你不需要開啟應用程式，也不需要碰觸螢幕。",
+          "使用網路收音機也非常簡單。你只要轉動旋鈕就能找到電台，就像過去人們使用收音機一樣。沒有通知、沒有彈出式廣告，也沒有刺眼的螢幕來打擾你。你可以在烹飪、打掃，或只是坐在沙發上放鬆時收聽。",
+          "收音機也讓你的大腦有機會休息。與影片不同，沒有任何需要觀看的畫面。你可以閉上眼睛，單純享受聲音。對於想在生活中減少螢幕時間的人來說，這個小小的裝置帶來的樂趣出乎意料地大。"
+        ],
+        "vocab": [
+          {
+            "word": "burnout",
+            "pos": "noun",
+            "meaning_zh": "倦怠；身心俱疲（文中 digital burnout 指「數位疲勞」，即長時間使用數位裝置造成的疲累感）",
+            "example": "Working overtime every day for months caused serious burnout."
+          },
+          {
+            "word": "connect",
+            "pos": "verb",
+            "meaning_zh": "連接；（使）連上（網路）",
+            "example": "Please connect your phone to the Wi-Fi before the class starts."
+          },
+          {
+            "word": "notification",
+            "pos": "noun",
+            "meaning_zh": "通知；提示訊息（如手機上突然出現的提醒）",
+            "example": "I turned off the notifications on my phone so I could sleep."
+          },
+          {
+            "word": "screen time",
+            "pos": "noun phrase",
+            "meaning_zh": "螢幕使用時間（花在盯著螢幕上的時間）",
+            "example": "Many parents try to limit their children's daily screen time."
+          },
+          {
+            "word": "device",
+            "pos": "noun",
+            "meaning_zh": "裝置；設備（常指電子產品）",
+            "example": "This small device can tell you the temperature of the room."
+          }
+        ],
+        "grammar": [
+          {
+            "pattern": "If 條件句（現在簡單式）＋ might 表委換建議",
+            "explanation_zh": "原句：If you often feel this way, an internet radio might be exactly what you need. 說明：if 子句用「現在簡單式」描述真實、可能發生的情況；主句本可用 will 或 can，但作者改用情態動詞 might，語氣較溫和，帶有「或許、說不定」的委換建議意味。注意：if 條件子句中一律使用現在式，不可用 will（不可說 If you will often feel...）。「what you need」則是 what 引導的名詞子句，作 be 動詞後的補語，意即「你所需要的東西」。「exactly」加強語氣，表示「恰恰正是」所需之物。"
+          },
+          {
+            "pattern": "Once + 時間副詞子句（現在簡單式）",
+            "explanation_zh": "原句：Once it is connected, you can listen to thousands of radio stations from all over the world. 說明：once 在此作連接詞，意為「一旦⋯⋯」，引導時間副詞子句。與 if 條件句相同，時間副詞子句需用現在式表達未來的概念（it is connected 是現在簡單式的被動語態）。主句用 can 表示「一旦連線成功後所擁有的能力」。類似的用法還有 when、as soon as、before 等，即所謂「主句未來、子句現在」的原則。"
+          }
+        ]
+      },
+      "B2": {
+        "title": "The Underrated Pleasures of an Internet Radio (B2)",
+        "paragraphs_en": [
+          "If scrolling through your phone leaves you feeling exhausted, you are not alone. Millions of people report symptoms of digital burnout: tired eyes, shortened attention spans, and a constant urge to check their devices. An internet radio offers a surprisingly simple solution — a screenless way to listen to thousands of stations around the world.",
+          "At first glance, an internet radio looks like a classic tabletop radio. However, instead of catching traditional broadcast signals, it connects to your Wi-Fi network. This gives you access to more than 30,000 stations from nearly every country. You can browse by genre, language, or location, and save your favorites with the press of a button. Many models also include Bluetooth, so they can double as a regular speaker.",
+          "What makes internet radio especially appealing is what it lacks: algorithms. Streaming platforms constantly suggest content based on your personal data and push you toward endless autoplay. Radio, by contrast, relies on human hosts and carefully chosen programming. There is a real sense of discovery when a DJ introduces you to a song you would never have found on your own.",
+          "Perhaps the greatest benefit is mental freedom. Because the device does one thing well, there are no notifications, no ads jumping out at you, and no blue light. You can cook, exercise, or simply stare out the window while your favorite station plays in the background. For anyone hoping to reduce screen time without giving up quality entertainment, this underrated gadget truly deserves a place on the shelf."
+        ],
+        "paragraphs_zh": [
+          "如果滑手機讓你感到筋疲力盡，你並不孤單。數百萬人表示自己出現了數位疲勞的症狀：眼睛痠痛、注意力持續時間變短，以及一股隨時想查看裝置的衝動。網路收音機提供了一個出乎意料地簡單的解決方案——一種不靠螢幕就能收聽世界各地數千個電台的方式。",
+          "乍看之下，網路收音機就像一台經典的桌上型收音機。然而，它並不是接收傳統的廣播訊號，而是連上你家的Wi-Fi網路。這讓你能夠收聽來自幾乎每個國家、超過三萬個電台的節目。你可以依照音樂類型、語言或地區來瀏覽，並且只要按一個按鍵就能儲存最愛的電台。許多機型還內建藍牙功能，因此也能兼作一般喇叭使用。",
+          "網路收音機特別吸引人的地方，在於它所缺少的東西：演算法。串流平台不斷根據你的個人資料推薦內容，並把你推向無止盡的自動播放。相比之下，廣播依靠的是真人主持人和精心安排的節目。當DJ為你介紹一首你靠自己絕對不會發現的歌曲時，那是一種真正的「發現」的樂趣。",
+          "也許最大的好處是心靈上的自由。因為這個裝置只專心做好一件事，所以沒有通知、沒有突然跳出來的廣告，也沒有藍光。你可以一邊做飯、運動，或只是望著窗外發呆，一邊讓最愛的電台在背景播放。對於想減少螢幕時間、卻又不願放棄優質娛樂的人來說，這個被低估的小玩意確實值得在家裡佔有一席之地。"
+        ],
+        "vocab": [
+          {
+            "word": "screenless",
+            "pos": "adjective",
+            "meaning_zh": "無螢幕的；不使用螢幕的",
+            "example": "The company designed a screenless music player for people tired of apps."
+          },
+          {
+            "word": "attention span",
+            "pos": "noun phrase",
+            "meaning_zh": "注意力持續時間；專注力",
+            "example": "Research suggests that short videos may shorten children's attention spans."
+          },
+          {
+            "word": "algorithm",
+            "pos": "noun",
+            "meaning_zh": "演算法（依使用者資料自動計算並推薦內容的程式邏輯）",
+            "example": "The app's algorithm keeps recommending the same songs over and over."
+          },
+          {
+            "word": "by contrast",
+            "pos": "phrase",
+            "meaning_zh": "相比之下；反之",
+            "example": "City life is often stressful; life in the countryside, by contrast, moves at a slower pace."
+          },
+          {
+            "word": "underrated",
+            "pos": "adjective",
+            "meaning_zh": "被低估的；未受到應有重視的",
+            "example": "Radio drama is one of the most underrated forms of entertainment."
+          }
+        ],
+        "grammar": [
+          {
+            "pattern": "What 引導的名詞子句作主詞",
+            "explanation_zh": "原句：What makes internet radio especially appealing is what it lacks: algorithms. 說明：第一個 what 子句（What makes internet radio especially appealing）作全句的主詞，第二個 what 子句（what it lacks）作主詞補語。what 在此相當於 the thing(s) that，本身已包含先行詞，因此後面不需再加名詞，意即「讓網路收音機特別迷人的東西，就是它所缺少的東西」。這種「What + 子句 + is + ...」的強調句型常見於新聞與評論文體，用來突顯作者的核心論點。"
+          },
+          {
+            "pattern": "would never have + 過去分詞（與過去事實相反的假設）",
+            "explanation_zh": "原句：...a song you would never have found on your own. 說明：would have + 過去分詞屬於「與過去事實相反」的假設語氣。原句隱含一個未說出口的 if 條件句，可完整還原為 you would never have found the song if the DJ had not introduced it（如果DJ沒有介紹，你絕不會自己找到這首歌）。文章省略 if 子句，只保留結果，使語氣更精煉、更具文學性。另外，a song you would never have found 是省略了關係代名詞 that/which 的形容詞子句（a song [that] you would never have found），修飾先行詞 song。"
+          }
+        ]
+      },
+      "C1": {
+        "title": "The Underrated Pleasures of an Internet Radio (C1)",
+        "paragraphs_en": [
+          "In an era when the average adult spends more waking hours in front of a screen than away from one, digital burnout has become a quiet epidemic. The symptoms are familiar: tired eyes, fractured concentration, and a nagging compulsion to check notifications that, deep down, we know don't matter. Yet the remedy need not be a full digital detox. Sometimes the answer is not another app promising mindfulness, but a device with no screen at all: the humble internet radio.",
+          "Outwardly, it resembles the tabletop radios of decades past, complete with a warm wooden cabinet and a satisfying tuning knob. Beneath the retro exterior, however, lies sophisticated engineering. Connected to your Wi-Fi, the device streams tens of thousands of stations from nearly every corner of the globe — obscure jazz clubs in Reykjavik, news broadcasts from Nairobi, opera from Buenos Aires. Many models also support podcasts and Bluetooth, and most stations stream free of charge, no subscription required.",
+          "What distinguishes internet radio from streaming platforms is not the technology but the philosophy. Streaming services are engineered around algorithms that mine our data to maximize engagement, nudging us ever deeper into autoplay. Radio, by contrast, is curated by human beings — programmers and hosts whose judgments, tastes, and occasional eccentricities shape the listening experience. The result is serendipity: a track you would never have encountered, a language you don't speak, a story unfolding live on the other side of the planet.",
+          "There is also something quietly radical about a single-purpose device. Precisely because it does nothing else — no notifications, no feeds, no infinite scroll — the internet radio restores an older, gentler relationship with media. You tune in, you listen, and when a program ends, you may simply stop. In an attention economy that profits from every glance, choosing a device that asks so little of your gaze may be one of the most underrated pleasures modern technology affords."
+        ],
+        "paragraphs_zh": [
+          "在這個成年人醒著時盯著螢幕的時間比離開螢幕的時間還要長的時代，數位疲勞已成為一種無聲的流行病。其症狀我們再熟悉不過：疲憊的雙眼、渙散的專注力，以及一股揮之不去、想查看通知的強迫性衝動——而我們心裡很清楚，那些通知其實根本不重要。然而，解方未必要是徹底的數位排毒。有時候，答案並不是另一個承諾帶來正念的應用程式，而是一個完全沒有螢幕的裝置：不起眼的網路收音機。",
+          "就外觀而言，它神似數十年前的桌上型收音機，還配上溫潤的木質外殼與手感極佳的調諧旋鈕。然而，在復古的外表之下，藏著精密的工程技術。只要連上Wi-Fi，這台裝置便能串流來自全球幾乎每個角落、數以萬計的電台——雷克雅維克冷門的爵士俱樂部、來自奈洛比的新聞廣播、布宜諾斯艾利斯的歌劇。許多機型還支援播客與藍牙，而且大多數電台都能免費收聽，毋需訂閱。",
+          "讓網路收音機有別於串流平台的，不是技術，而是理念。串流服務是繞著演算法打造的：這些演算法挖掘我們的資料，以追求使用者投入程度最大化，一步步把我們推向更深的自動播放。相比之下，廣播是由「人」來策劃的——節目企劃與主持人憑著他們的判斷、品味，以及偶爾的古怪堅持，塑造出整個收聽體驗。其結果便是「不期而遇的驚喜」：一首你絕不會自己遇上的樂曲、一種你不會說的語言、一則正在地球另一端即時上演的故事。",
+          "單一用途的裝置，本身還帶著一種低調的激進。正因為它除此之外什麼都不做——沒有通知、沒有動態消息、沒有無盡的滑動——網路收音機重建了我們與媒體之間一種更古老、也更溫柔的關係。你打開收音機，你聆聽；節目結束時，你也可以就這樣停下來。在一個從每一次注視中牟利的注意力經濟裡，選擇一個幾乎不向你索取目光的裝置，或許正是現代科技所能給予的、最被低估的樂趣之一。"
+        ],
+        "vocab": [
+          {
+            "word": "epidemic",
+            "pos": "noun",
+            "meaning_zh": "流行病；（引申）迅速蔓延、氾濫成災的現象",
+            "example": "Overwork has reached epidemic proportions in the tech industry."
+          },
+          {
+            "word": "compulsion",
+            "pos": "noun",
+            "meaning_zh": "強迫性衝動；難以抑制的慾望",
+            "example": "She fought the compulsion to check her phone during the meeting."
+          },
+          {
+            "word": "serendipity",
+            "pos": "noun",
+            "meaning_zh": "不期而遇的驚喜；意外發現美好事物的幸運",
+            "example": "By pure serendipity, he found the rare album in a secondhand bookshop."
+          },
+          {
+            "word": "curated",
+            "pos": "adjective",
+            "meaning_zh": "經人工精心策劃、挑選安排的（與演算法自動推薦相對）",
+            "example": "The streaming service now offers curated playlists designed by professional musicians."
+          },
+          {
+            "word": "afford",
+            "pos": "verb",
+            "meaning_zh": "（抽象義）提供；給予（注意：此處並非「負擔得起」之意）",
+            "example": "A good dictionary affords learners instant access to clear examples."
+          }
+        ],
+        "grammar": [
+          {
+            "pattern": "地方副詞置首的倒裝句",
+            "explanation_zh": "原句：Beneath the retro exterior, however, lies sophisticated engineering. 說明：當表示方位、地點的介系詞片語（beneath the retro exterior）置於句首時，正式文體常採倒裝語序：動詞提到主詞之前，形成「介系詞片語 + 動詞 + 主詞」的結構。正常語序為 Sophisticated engineering lies beneath the retro exterior。倒裝之後，主詞 sophisticated engineering 移到句尾，可製造懸宕感與畫面感，是學術與文學寫作中的高階句式。注意判斷動詞單複數時，仍須依據倒裝後位於動詞後面的主詞（engineering 為單數，故用 lies）。"
+          },
+          {
+            "pattern": "分詞構句表附帶結果",
+            "explanation_zh": "原句：Streaming services are engineered around algorithms that mine our data to maximize engagement, nudging us ever deeper into autoplay. 說明：句末的現在分詞片語 nudging us ever deeper into autoplay 是「分詞構句」，其邏輯主詞是前面整個主要子句所述的事件（串流服務圍繞演算法設計），用來補充說明隨之而來的結果——使用者被一步步推向自動播放。這種構句可表達附帶的結果或補充說明，避免另起一個短句（...and this nudges us...），使文氣更緊湊精煉。使用時須注意分詞動作與主要子句之間的邏輯關係一致，這是C1級寫作的重要技巧。"
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "question": "According to the article, what are many people today tired of?",
+          "options": [
+            "Cooking dinner every evening",
+            "Spending too much time looking at screens",
+            "Listening to the radio",
+            "Traveling to other countries"
+          ],
+          "answer_index": 1
+        },
+        {
+          "question": "How can an internet radio play stations from other countries?",
+          "options": [
+            "It uses satellites in space.",
+            "It needs a special antenna on the roof.",
+            "It connects to the Wi-Fi in your home.",
+            "It plugs directly into your smartphone."
+          ],
+          "answer_index": 2
+        },
+        {
+          "question": "Why does radio give your mind a chance to rest?",
+          "options": [
+            "There is nothing to watch, so you can close your eyes.",
+            "The sound is always quieter than television.",
+            "It turns itself off after ten minutes.",
+            "It only plays slow, soft music."
+          ],
+          "answer_index": 0
+        },
+        {
+          "question": "Which of the following is mentioned as a symptom of digital burnout?",
+          "options": [
+            "Sudden weight loss",
+            "A shortened attention span",
+            "Improved eyesight",
+            "A growing interest in news"
+          ],
+          "answer_index": 1
+        },
+        {
+          "question": "How does an internet radio differ from a traditional radio?",
+          "options": [
+            "It has a large touchscreen display.",
+            "It requires a monthly subscription.",
+            "It connects to Wi-Fi rather than receiving broadcast signals.",
+            "It can only pick up stations from your own country."
+          ],
+          "answer_index": 2
+        },
+        {
+          "question": "According to the article, why does radio offer 'a sense of discovery'?",
+          "options": [
+            "Stations change their programs at random every hour.",
+            "The radio records programs so you can listen twice.",
+            "It plays only brand-new songs that no one has heard.",
+            "A DJ may introduce you to a song you would never have found on your own."
+          ],
+          "answer_index": 3
+        },
+        {
+          "question": "What does the author suggest about the remedy for digital burnout?",
+          "options": [
+            "A complete digital detox is the only real solution.",
+            "A screenless device such as an internet radio may be a simpler answer.",
+            "Mindfulness apps are the most effective cure.",
+            "People must give up news and music completely."
+          ],
+          "answer_index": 1
+        },
+        {
+          "question": "According to the passage, what distinguishes internet radio from streaming platforms?",
+          "options": [
+            "Internet radio uses more advanced engineering.",
+            "Radio stations rely on engagement-maximizing data algorithms.",
+            "Radio is curated by human hosts rather than driven by algorithms.",
+            "Streaming platforms offer more live programming."
+          ],
+          "answer_index": 2
+        },
+        {
+          "question": "Why does the author call the internet radio 'quietly radical'?",
+          "options": [
+            "Because its refusal to demand constant attention resists the attention economy.",
+            "Because it broadcasts politically extreme programs.",
+            "Because it was invented by rebellious engineers.",
+            "Because it secretly collects user data for profit."
+          ],
+          "answer_index": 0
+        }
+      ]
+    },
+    {
+      "id": "2026-12-20-5",
+      "category": "Science & Tech",
+      "published": "2020-09-14T12:00:00Z",
+      "source_url": "https://arstechnica.com/tech-policy/2026/12/trump-aims-to-cement-lax-methane-rules-for-oil-and-gas/",
+      "B1": {
+        "title": "New Rules for Methane Gas",
+        "paragraphs_en": [
+          "The U.S. government under President Donald Trump wants to finalize new rules for oil and gas companies. These rules would allow the companies to release more methane gas into the air. Methane escapes from drilling equipment, pipes, and storage tanks at oil fields.",
+          "Methane is a powerful greenhouse gas. It traps heat in the atmosphere and makes the Earth warmer. Scientists say methane is much stronger than carbon dioxide, especially during the first twenty years after it enters the air. That is why many countries want to cut methane pollution.",
+          "The new plan would cancel stricter rules from the Obama administration. Those rules forced companies to check their equipment often and to repair methane leaks quickly. Under the new plan, companies will have more freedom and will not need to carry out as many inspections.",
+          "Many environmental groups are angry about this change. They believe it will make climate change worse and harm people's health. Surprisingly, some large oil companies, such as ExxonMobil, also asked the government to keep the old rules. They want people to see their industry as clean and modern. The government hopes to finish the new rules before the next election."
+        ],
+        "paragraphs_zh": [
+          "川普總統領導下的美國政府，希望能敲定針對石油與天然氣公司的新規定。這些規定將允許這些公司向空氣中排放更多甲烷。甲烷會從油田的鑽井設備、管線和儲存槽中洩漏出來。",
+          "甲烷是一種強大的溫室氣體。它會在大氣中留住熱量，使地球變暖。科學家表示，甲烷的溫室效應遠比二氧化碳強烈，尤其是在進入大氣後的前二十年。這就是為什麼許多國家想要減少甲烷污染。",
+          "這項新計畫將取消歐巴馬政府時期的較嚴格規定。那些規定強制公司經常檢查設備，並快速修復甲烷洩漏。在新計畫之下，公司將擁有更多自由，不需要進行那麼多次的檢查。",
+          "許多環保團體對這項改變感到憤怒。他們認為這會使氣候變遷更加惡化，並傷害人們的健康。令人意外的是，一些大型石油公司（例如埃克森美孚）也要求政府保留舊規定。他們希望人們認為這個產業是乾淨且現代化的。政府希望在下次選舉前完成新規定。"
+        ],
+        "vocab": [
+          {
+            "word": "methane",
+            "pos": "noun",
+            "meaning_zh": "甲烷（一種無色無味的氣體，是天然氣的主要成分，也是強效溫室氣體）",
+            "example": "Scientists measured high levels of methane in the air near the gas plant."
+          },
+          {
+            "word": "greenhouse gas",
+            "pos": "noun phrase",
+            "meaning_zh": "溫室氣體（會吸收熱量、使地球變暖的氣體，如二氧化碳和甲烷）",
+            "example": "Cars and factories release greenhouse gases that warm the planet."
+          },
+          {
+            "word": "escape (from)",
+            "pos": "verb",
+            "meaning_zh": "洩漏；逸出（指氣體或液體從某處漏出）",
+            "example": "Gas can escape from a broken pipe if workers do not check it."
+          },
+          {
+            "word": "equipment",
+            "pos": "noun",
+            "meaning_zh": "設備；器材（集合名詞，不可數）",
+            "example": "The workers checked all the safety equipment before starting the job."
+          },
+          {
+            "word": "leak",
+            "pos": "noun / verb",
+            "meaning_zh": "洩漏；漏出的氣體（名詞）；洩漏（動詞）",
+            "example": "The company fixed a methane leak in just two hours."
+          }
+        ],
+        "grammar": [
+          {
+            "pattern": "make + 受詞 + 形容詞／比較級（使役用法）",
+            "explanation_zh": "make 之後接受詞，再接形容詞，表示「使（某人或某物）變得……」。形容詞描述受詞後來的狀態；若要表達程度的變化，可用比較級。文中 \"makes the Earth warmer\"（使地球變暖）與 \"make climate change worse\"（使氣候變遷惡化）都是這種用法。"
+          },
+          {
+            "pattern": "much + 比較級 + than（強調差距的比較句）",
+            "explanation_zh": "比較級（stronger than…）用來比較兩件事物。若要強調差距很大，可以在比較級前面加上 much、far 或 a lot，意思是「……得多」。文中 \"methane is much stronger than carbon dioxide\" 表示甲烷「比二氧化碳強得多」。"
+          }
+        ]
+      },
+      "B2": {
+        "title": "Trump's Plan for Methane Rules",
+        "paragraphs_en": [
+          "The Trump administration is moving to finalize a major rollback of regulations that control methane emissions from the oil and gas industry. If approved, the new rules would end a years-long political battle over how strictly the federal government should limit pollution from oilfield infrastructure, including drilling sites, pipelines, and storage tanks.",
+          "Methane is a greenhouse gas that is far more potent than carbon dioxide at trapping heat in the atmosphere. According to many climate experts, it is responsible for a significant share of the warming the world has experienced in recent decades. Large amounts of the gas escape during drilling operations and through leaks in pipes and equipment. Scientists argue that cutting methane emissions is one of the quickest and most effective ways to slow global warming in the short term.",
+          "Under the proposal issued by the Environmental Protection Agency (EPA), oil and gas companies would no longer be required to inspect their equipment and repair methane leaks as often as they were under rules introduced during the Obama administration. Industry groups welcomed the change, arguing that the previous requirements placed a heavy financial burden on smaller producers.",
+          "However, the rollback has drawn fierce criticism from environmental groups, which describe it as a gift to polluters at the expense of public health and the climate. In an unusual twist, several major oil companies, including ExxonMobil and Shell, also urged the government to keep the stricter standards. They are concerned that weak federal regulations could damage the industry's reputation at a time when investors and consumers are demanding cleaner energy. By finishing the process before the November election, the administration hopes to make the rules difficult for a future government to reverse."
+        ],
+        "paragraphs_zh": [
+          "川普政府正著手將大幅放寬石油與天然氣產業甲烷排放管制規定的這項措施定案。一旦通過，新規定將終結一場長達數年的政治角力——也就是聯邦政府究竟應該多嚴格地限制油田基礎設施（包括鑽井場、管線和儲存槽）所造成的污染。",
+          "甲烷是一種溫室氣體，在大氣中吸熱的能力遠比二氧化碳強。根據許多氣候專家的說法，近幾十年來全球經歷的暖化現象，有相當大的部分要歸因於甲烷。大量甲烷會在鑽井作業期間，以及經由管線和設備的洩漏逸散到空氣中。科學家主張，減少甲烷排放是短期內減緩全球暖化最快速、最有效的方法之一。",
+          "根據美國環境保護署（EPA）發布的提案，石油與天然氣公司將不再需要像歐巴馬政府時期制定的規定那樣，經常檢查設備並修復甲烷洩漏。產業團體對這項改變表示歡迎，並主張先前的規定對規模較小的生產商造成沉重的財務負擔。",
+          "然而，這項放寬措施招致環保團體的強烈批評，他們形容這是在犧牲公眾健康與氣候的情況下，送給污染者的一份大禮。出人意表的是，包括埃克森美孚和殼牌在內的幾家大型石油公司，也敦促政府保留較嚴格的標準。他們擔心，在投資人與消費者日益要求潔淨能源的此時，寬鬆的聯邦法規可能損害產業的聲譽。政府希望趕在十一月大選前完成整個程序，讓未來的政府難以推翻這些規定。"
+        ],
+        "vocab": [
+          {
+            "word": "emissions",
+            "pos": "noun (usually plural)",
+            "meaning_zh": "排放；排放物（此處指排入空氣中的氣體）",
+            "example": "The city promised to cut carbon emissions by 40 percent within ten years."
+          },
+          {
+            "word": "rollback",
+            "pos": "noun",
+            "meaning_zh": "（法規、管制的）撤回；放寬",
+            "example": "Critics say the rollback of clean air rules will harm public health."
+          },
+          {
+            "word": "potent",
+            "pos": "adjective",
+            "meaning_zh": "強效的；威力強大的",
+            "example": "The new vaccine is a potent weapon against the virus."
+          },
+          {
+            "word": "urge",
+            "pos": "verb",
+            "meaning_zh": "敦促；力勸",
+            "example": "Health officials urged residents to drink more water during the heat wave."
+          },
+          {
+            "word": "reputation",
+            "pos": "noun",
+            "meaning_zh": "名聲；聲譽",
+            "example": "The hotel earned a reputation for outstanding service."
+          }
+        ],
+        "grammar": [
+          {
+            "pattern": "情態動詞 + be + 過去分詞（被動語態）",
+            "explanation_zh": "被動語態的結構是「be 動詞 + 過去分詞」，表示句子的主詞是動作的承受者。若要表達假設或未來的情況，可在 be 前加入 would、will、must 等情態動詞。文中 \"companies would no longer be required to inspect their equipment\" 表示「公司將不再被要求檢查設備」。"
+          },
+          {
+            "pattern": "現在分詞構句（..., V-ing）表示伴隨狀態或原因",
+            "explanation_zh": "在主要子句之後加上現在分詞（V-ing）片語，可補充說明伴隨的動作或原因，使句子更精簡，常見於新聞英語。注意：分詞的邏輯主詞必須與主要子句的主詞相同。文中 \"Industry groups welcomed the change, arguing that…\" 的 welcomed 與 arguing 都是由 industry groups 執行。"
+          }
+        ]
+      },
+      "C1": {
+        "title": "Trump Aims to Cement Lax Methane Rules for Oil and Gas",
+        "paragraphs_en": [
+          "President Donald Trump's administration is moving to cement lax standards for methane emissions from the oil and gas sector, hoping to end a decade-long fight over how the federal government should police one of the most potent drivers of climate change. The Environmental Protection Agency's plan would eliminate the direct federal regulation of methane and roll back requirements that companies monitor and repair leaks of the gas at drilling sites, pipelines, and other oilfield infrastructure.",
+          "Methane, the primary component of natural gas, is a greenhouse gas roughly eighty times more powerful than carbon dioxide over a twenty-year period, making it one of the most potent drivers of climate change. Substantial quantities escape during drilling operations and through undetected leaks in equipment. Because methane is relatively short-lived in the atmosphere, climate scientists contend that curbing emissions of the gas offers one of the most immediate and cost-effective opportunities to slow the pace of global warming.",
+          "Under the EPA's proposal, the direct federal regulation of methane would be eliminated, and companies would no longer be required to inspect and repair methane leaks as frequently as they were under rules introduced during the Obama administration. Smaller producers, meanwhile, contend that the previous requirements imposed disproportionate compliance costs and threatened to drive many of them out of business. Administration officials argue, however, that the industry has a financial incentive to capture the gas on its own, since methane is a valuable fuel that can be sold.",
+          "The rollback has provoked fierce opposition from environmental groups, which describe it as a gift to polluters at the expense of the climate. In an unusual twist, several major oil companies, including ExxonMobil and Shell, also petitioned the government to keep the stricter standards, fearing that lax federal rules could damage their reputation at a time when investors and consumers are demanding cleaner energy. By finalizing the regulation before the November election, the administration hopes to make the rules difficult for a future government to reverse."
+        ],
+        "paragraphs_zh": [
+          "川普總統的政府正設法將石油與天然氣業甲烷排放的寬鬆標準固定下來，希望終結這場長達十年、關於聯邦政府應如何管制這個氣候變遷最強大推手之一的政治角力。美國環境保護署的計畫將取消對甲烷的直接聯邦管制，並撤回要求企業監測與修復鑽井場、管線等油田基礎設施甲烷洩漏的規定。",
+          "甲烷是天然氣的主要成分，以二十年為期計算，這種溫室氣體的威力約為二氧化碳的八十倍，是推動氣候變遷最強大的因素之一。大量甲烷會在鑽井作業期間，以及經由設備中未被察覺的洩漏逸散。由於甲烷在大氣中的存留時間相對較短，氣候科學家主張，遏止甲烷排放是減緩全球暖化最立即、最具成本效益的機會之一。",
+          "根據環保署的提案，聯邦對甲烷的直接管制將被取消，公司也不再需要像歐巴馬政府時期制定的規定那樣，經常檢查並修復甲烷洩漏。與此同時，規模較小的生產商則聲稱，先前的要求對他們施加了不成比例的法規遵循成本，甚至可能迫使許多業者倒閉。然而，政府官員主張，產業本身早有捕捉甲烷的經濟誘因，因為甲烷是一種可以出售的寶貴燃料。",
+          "這項放寬措施引發環保團體的強烈反彈，他們形容這是在犧牲氣候的情況下，送給污染者的一份大禮。出人意表的是，包括埃克森美孚與殼牌在內的幾家大型石油公司，也向政府請願，要求保留較嚴格的標準；他們擔心，在投資人與消費者日益要求潔淨能源之際，寬鬆的聯邦法規可能損害公司的聲譽。政府希望趕在十一月大選前將法規定案，讓未來的政府難以推翻這些規定。"
+        ],
+        "vocab": [
+          {
+            "word": "cement (v.)",
+            "pos": "verb",
+            "meaning_zh": "鞏固；使（規定、協議或地位）固定確立",
+            "example": "The trade agreement cemented the economic ties between the two countries."
+          },
+          {
+            "word": "lax",
+            "pos": "adjective",
+            "meaning_zh": "（法規、標準或管理）寬鬆的；不夠嚴格的",
+            "example": "Investigators blamed the accident on lax enforcement of safety regulations."
+          },
+          {
+            "word": "curb",
+            "pos": "verb",
+            "meaning_zh": "遏制；抑制",
+            "example": "The city raised parking fees to curb traffic in the downtown area."
+          },
+          {
+            "word": "contend",
+            "pos": "verb",
+            "meaning_zh": "主張；聲稱（尤指在爭論中提出論點）",
+            "example": "Lawyers contend that the new policy violates the constitution."
+          },
+          {
+            "word": "impose disproportionate costs",
+            "pos": "verb phrase",
+            "meaning_zh": "施加不成比例的成本（負擔）；造成顯不相稱的支出",
+            "example": "Critics say the new tax imposes disproportionate costs on small businesses."
+          }
+        ],
+        "grammar": [
+          {
+            "pattern": "倍數比較結構：roughly eighty times more powerful than…",
+            "explanation_zh": "表示「A 是 B 的幾倍」時，可用「倍數詞 + 比較級 + than」，也可改寫為「倍數詞 + as + 原級 + as」。roughly（大約）等副詞可置於倍數詞之前，表示不確定的估計。over a twenty-year period 為時間範圍的介詞片語，說明比較成立的期間。"
+          },
+          {
+            "pattern": "By + V-ing…, 主詞 + would/could…（藉由某手段達成結果）",
+            "explanation_zh": "「By + 動名詞」放在句首，表示達成主要子句結果的方法或手段（「藉由／透過做某事」）。文法上須注意：動名詞的邏輯主詞必須與主要子句的主詞一致——文中 By finalizing the regulation… 的執行者就是 the administration。"
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "question": "What would the EPA's proposal do?",
+          "options": [
+            "Force oil and gas companies to reduce methane leaks at all of their facilities.",
+            "Eliminate the direct federal regulation of methane and weaken inspection requirements.",
+            "Impose stricter methane standards on newly built pipelines only.",
+            "Ban the sale of natural gas produced at oilfield infrastructure."
+          ],
+          "answer_index": 1
+        },
+        {
+          "question": "According to the passage, why do climate scientists see methane as an important target?",
+          "options": [
+            "Because methane stays in the atmosphere longer than carbon dioxide.",
+            "Because capturing methane is more expensive than capturing carbon dioxide.",
+            "Because cutting methane emissions can slow global warming quickly and at relatively low cost.",
+            "Because methane emissions come mainly from power plants rather than oil fields."
+          ],
+          "answer_index": 2
+        },
+        {
+          "question": "Why did several major oil companies ask the government to keep the stricter standards?",
+          "options": [
+            "They believed the old rules would increase their profits.",
+            "They feared weak federal rules could damage their reputation among investors and consumers.",
+            "They wanted the government to regulate smaller producers more heavily.",
+            "They planned to stop selling natural gas in the United States."
+          ],
+          "answer_index": 1
+        }
+      ]
+    },
+    {
+      "id": "2026-12-20-8",
+      "category": "Public Health",
+      "published": "2025-05-27",
+      "source_url": "https://www.statnews.com/2026/12/18/luigi-mangione-sentenced-killing-unitedhealthcare-ceo-brian-thompson/?utm_campaign=rss",
+      "B1": {
+        "title": "Luigi Mangione: More Than 35 Years in Prison",
+        "paragraphs_en": [
+          "A court in New York has sentenced Luigi Mangione to more than 35 years in prison. In December 2024, he killed Brian Thompson, the CEO of UnitedHealthcare, a large American health insurance company. Thompson was shot outside a hotel in Manhattan early in the morning, on his way to a business meeting.",
+          "The killing shocked the country. Police looked for the shooter for five days. Mangione was finally arrested in the state of Pennsylvania after a worker in a fast-food restaurant recognized him. He was carrying the same kind of gun that was used in the shooting.",
+          "In court, Mangione admitted what he had done. He is a young man from a rich family and studied at a top university. Many people online supported him because they are angry at health insurance companies, which often refuse to pay for medical care. But the judge said that anger can never excuse murder.",
+          "Thompson's family told the court that they had lost a husband and a father. Mangione, who is 27 years old, will spend a large part of his life in prison. The judge said the long sentence shows an important rule: people must never use violence to solve their problems."
+        ],
+        "paragraphs_zh": [
+          "紐約一家法院判處 Luigi Mangione 三十五年以上有期徒刑。2024年12月，他殺害了美國大型健康保險公司「聯合健康保險」的執行長 Brian Thompson。某天清晨，Thompson 在前往一場商務會議的路上，於曼哈頓一家飯店外遭到槍擊。",
+          "這起命案震驚全國。警方搜捕槍手長達五天。最後，賓夕法尼亞州一家速食餐廳的員工認出 Mangione，他因此遭到逮捕。他當時身上帶著一把與槍擊案中使用的相同類型的槍。",
+          "在法庭上，Mangione 承認了自己的所作所為。他出身富裕家庭，並就讀於一所頂尖大學。許多網友支持他，因為他們對健康保險公司感到憤怒——這些公司經常拒絕給付醫療費用。但法官表示，憤怒永遠不能成為殺人的藉口。",
+          "Thompson 的家人向法庭表示，他們失去了一位丈夫和父親。現年二十七歲的 Mangione 將在監獄中度過人生的一大段歲月。法官說，這項重刑傳達了一項重要準則：人們絕不能使用暴力來解決問題。"
+        ],
+        "vocab": [
+          {
+            "word": "to sentence",
+            "pos": "verb",
+            "meaning_zh": "判處（某人）刑罰",
+            "example": "The judge sentenced the thief to two years in prison."
+          },
+          {
+            "word": "CEO",
+            "pos": "noun (abbreviation of Chief Executive Officer)",
+            "meaning_zh": "執行長；公司的最高負責人",
+            "example": "After twenty years at the company, Maria finally became its CEO."
+          },
+          {
+            "word": "to arrest",
+            "pos": "verb",
+            "meaning_zh": "逮捕",
+            "example": "The police arrested the two men near the bank last night."
+          },
+          {
+            "word": "to admit",
+            "pos": "verb",
+            "meaning_zh": "承認（罪行或過失）",
+            "example": "The boy admitted that he had broken the window with a ball."
+          },
+          {
+            "word": "insurance",
+            "pos": "noun",
+            "meaning_zh": "保險（本文指健康保險）",
+            "example": "Many people buy health insurance to help pay for medical care."
+          }
+        ],
+        "grammar": [
+          {
+            "pattern": "Passive voice: was/were + past participle（被動語態）",
+            "explanation_zh": "本篇大量使用被動語態來強調「事件的承受者」而不是「做動作的人」，這是新聞英文的典型寫法。形式是 be 動詞（這裡用過去式 was）加上過去分詞。例如：Thompson was shot outside a hotel（Thompson 在飯店外被槍擊）與 Mangione was finally arrested in Pennsylvania（Mangione 最後在賓州被逮捕）。動作是「誰」做的並非報導重點，重點是「發生了什麼事」以及「結果落在誰身上」。"
+          },
+          {
+            "pattern": "Present perfect: has/have + past participle（現在完成式）",
+            "explanation_zh": "新聞開頭常用現在完成式報導剛發生、且結果與現在密切相關的事件，例如：A court in New York has sentenced Luigi Mangione to more than 35 years in prison。句子含義是：判刑這件事已經完成，因此他「現在」必須入獄服刑。與過去簡單式相比，現在完成式把過去的事件和現在連結起來，帶有「後果延續至今」的意味。"
+          }
+        ]
+      },
+      "B2": {
+        "title": "Mangione Receives Over 35 Years for the Murder of a Health Care CEO",
+        "paragraphs_en": [
+          "A federal judge in New York has sentenced Luigi Mangione to more than 35 years in prison for the murder of Brian Thompson, the chief executive of UnitedHealthcare. Thompson, who was 50, was shot outside a Manhattan hotel in December 2024, shortly before his company's annual investor meeting. The killing stunned the business world and led to a nationwide manhunt for the young man seen fleeing the scene on camera.",
+          "Mangione, a 27-year-old graduate of an Ivy League university from a well-known Maryland family, was arrested five days later at a fast-food restaurant in Pennsylvania, where an employee recognized him. Prosecutors described the shooting as a carefully planned attack. He later pleaded guilty to federal charges, including murder through the use of a firearm. Because of the plea agreement, prosecutors did not seek the death penalty against him.",
+          "The case attracted unusual attention because Thompson led one of the largest health insurers in the United States. Many Americans are frustrated with insurance companies that deny claims or refuse to cover treatments. Online, some people even treated Mangione as a hero. The judge and the prosecutors firmly rejected this idea, saying that anger at an industry can never justify killing a person.",
+          "Before announcing the sentence, the judge heard statements from Thompson's family, who described their painful loss. Mangione offered them a short apology in court. Officials hope the punishment will send a clear message: whatever problems people have with the health care system, violence is never an acceptable answer. Mangione is 27 now; he will be more than 60 years old when his sentence finally ends."
+        ],
+        "paragraphs_zh": [
+          "紐約一名聯邦法官判處 Luigi Mangione 三十五年以上有期徒刑，罪名是謀殺聯合健康保險執行長 Brian Thompson。五十歲的 Thompson 於2024年12月在曼哈頓一家飯店外遭槍擊身亡，事發時間就在他公司年度投資人會議召開前不久。這起命案震驚了商界，也引發了一場針對這名被監視器拍到倉皇逃離現場的年輕男子的全國大搜捕。",
+          "Mangione 現年二十七歲，出身馬里蘭州知名家庭，畢業於一所常春藤盟校大學。案發五天後，他在賓夕法尼亞州一家速食餐廳被捕，一名員工認出了他。檢方形容這起槍擊是一場精心策畫的攻擊。他後來承認多項聯邦罪名，包括持槍殺人。由於這項認罪協議，檢方沒有對他求處死刑。",
+          "由於 Thompson 領導的是全美最大的健康保險公司之一，此案引起了不尋常的關注。許多美國人對拒絕理賠或不給付治療費用的保險公司感到不滿。在網路上，有些人甚至把 Mangione 當成英雄。法官與檢方斷然駁斥這種想法，強調對一個產業的憤怒永遠無法成為殺害一個人的正當理由。",
+          "在宣布刑度之前，法官聽取了 Thompson 家屬的陳述，家屬描述了他們痛失親人的傷痛。Mangione 在法庭上向他們做了簡短的道歉。官員希望這項懲罰能傳達一項明確的訊息：無論人們對醫療保健制度有何不滿，暴力永遠不是可以接受的解決方式。Mangione 現年二十七歲；等到刑期終於結束時，他將年過六十。"
+        ],
+        "vocab": [
+          {
+            "word": "chief executive",
+            "pos": "noun phrase",
+            "meaning_zh": "執行長；最高管理者",
+            "example": "The chief executive announced that the company would cut prices next year."
+          },
+          {
+            "word": "manhunt",
+            "pos": "noun",
+            "meaning_zh": "大規模搜捕（行動）",
+            "example": "After the prisoners escaped, the police launched a huge manhunt across the region."
+          },
+          {
+            "word": "to plead guilty",
+            "pos": "verb phrase",
+            "meaning_zh": "認罪；承認有罪",
+            "example": "To avoid a long and expensive trial, the company decided to plead guilty."
+          },
+          {
+            "word": "claim",
+            "pos": "noun",
+            "meaning_zh": "（保險）理賠申請；索賠",
+            "example": "Her insurer refused to pay the claim because the treatment was not covered by her policy."
+          },
+          {
+            "word": "to justify",
+            "pos": "verb",
+            "meaning_zh": "為…辯護；證明…正當",
+            "example": "Being angry with a company does not justify destroying its property."
+          }
+        ],
+        "grammar": [
+          {
+            "pattern": "Non-defining relative clauses: …, who was 50, … / …, where an employee recognized him（非限定關係子句）",
+            "explanation_zh": "非限定關係子句前後以逗號隔開，用來補充「額外資訊」；即使刪掉子句，句子的主要意思仍然完整。例如：Thompson, who was 50, was shot outside a Manhattan hotel（五十歲的 Thompson 在曼哈頓一家飯店外遭槍擊）以及 …at a fast-food restaurant in Pennsylvania, where an employee recognized him（…在賓州一家速食餐廳，一名員工認出了他）。注意：who 指人、where 指地點、which 指事物，這種子句在正式書面語和新聞中極為常見。"
+          },
+          {
+            "pattern": "Concessive clause with whatever: whatever problems people have with…, … never…（whatever 引導的讓步子句）",
+            "explanation_zh": "whatever 在這裡相當於 no matter what（無論什麼），引導讓步子句，表示「不管條件如何，主要子句的結論都不改變」。本文例子：whatever problems people have with the health care system, violence is never an acceptable answer（無論人們對醫療保健制度有何問題，暴力永遠不是可以接受的答案）。結構為「whatever + 子句, 主要子句」；同類用法還有 wherever（無論哪裡）、whoever（無論誰），是中高級英文與評論性文章的常見句型。"
+          }
+        ]
+      },
+      "C1": {
+        "title": "Over 35 Years in Federal Prison: The Sentencing of Luigi Mangione",
+        "paragraphs_en": [
+          "A federal judge in New York sentenced Luigi Mangione to more than 35 years in prison for the December 2024 killing of Brian Thompson, the chief executive of UnitedHealthcare, delivering a punishment that closes one of the most closely watched criminal cases in recent memory. Thompson, 50, was gunned down on a Midtown Manhattan sidewalk as he arrived for UnitedHealth Group's annual investor conference. The brazen daytime attack, captured on security cameras, triggered a five-day manhunt and a national conversation about gun violence and public fury at the health insurance industry.",
+          "Mangione, a 27-year-old from a prominent Maryland family with degrees from the University of Pennsylvania, was arrested at a McDonald's in Altoona, Pennsylvania, after an employee recognized him from widely circulated photographs. Facing the possibility of a death sentence, he pleaded guilty to federal charges, including murder through the use of a firearm and stalking. Under the plea agreement, prosecutors agreed not to seek capital punishment, but they made clear that he would spend decades behind bars.",
+          "The sentencing hearing drew intense scrutiny, partly because the case has exposed a deep vein of resentment toward the insurance industry. Few cases have divided public opinion so sharply: strangers donated to Mangione's legal defense fund, while online communities turned him into a dark folk hero. The judge confronted that glorification directly, telling the court that no grievance with the health care system could ever legitimize a targeted killing. Prosecutors echoed the warning, describing the murder as an attack on the civic order that allows words to replace bullets.",
+          "Thompson's family described a husband and father whose death left a permanent void, and colleagues at UnitedHealth Group recalled a leader who had been reshaping the giant insurer. For his part, Mangione offered only a brief apology. With credit for time served, he will be past 60 before the sentence expires. Whatever sympathy his case generated, the court's message was unambiguous: in a democracy, grievances are settled with words and laws, never with bullets."
+        ],
+        "paragraphs_zh": [
+          "紐約一名聯邦法官判處 Luigi Mangione 三十五年以上有期徒刑，罪名是他在2024年12月殺害聯合健康保險執行長 Brian Thompson；這項判決為近年最受矚目的刑事案件之一畫下句點。五十歲的 Thompson 前來參加聯合健康集團年度投資人會議時，在曼哈頓中城的人行道上遭人槍殺。這起發生在光天化日之下、被監視器拍下的囂張攻擊，引發了為期五天的搜捕行動，也在全國掀起對槍枝暴力與民眾對健康保險產業怒火的熱烈討論。",
+          "二十七歲的 Mangione 出身馬里蘭州顯赫家庭，擁有賓夕法尼亞大學的學位。一名麥當勞員工從廣為流傳的照片中認出他之後，他在賓夕法尼亞州阿爾圖納落網。面對可能被判死刑的命運，他承認了多項聯邦罪名，包括持槍殺人與跟蹤騷擾。根據認罪協議，檢方同意不尋求死刑，但也明言他將在鐵窗後度過數十年。",
+          "這場量刑聽證會受到高度關注，部分原因在於本案揭露了民眾對保險產業根深蒂固的怨懟。鮮少有案件如此嚴重地撕裂輿論：陌生人為 Mangione 的法律辯護基金捐款，而網路社群則把他捧成陰暗的民間英雄。法官正面駁斥這種美化暴力的現象，向法庭表示，對醫療保健體系的任何不滿都無法使一場鎖定目標的殺戮正當化。檢方也提出同樣的警告，形容這起謀殺是對公民秩序的攻擊——正是這種秩序讓言語得以取代子彈。",
+          "Thompson 的家人表示，他們失去了一位丈夫與父親，這個傷痛留下了永遠無法填補的空缺；聯合健康集團的同事則追憶這位一直在改造這家保險巨擘的領導者。至於 Mangione 本人，他只做了簡短的道歉。即使折抵已羈押的時間，他也要年過六十刑期才會屆滿。無論本案引發多少同情，法院傳達的訊息都毫不含糊：在民主社會中，不滿應透過言語與法律來解決，絕不透過子彈。"
+        ],
+        "vocab": [
+          {
+            "word": "brazen",
+            "pos": "adjective",
+            "meaning_zh": "明目張膽的；肆無忌憚的",
+            "example": "In a brazen attack, the thieves stole the paintings in broad daylight."
+          },
+          {
+            "word": "sentencing hearing",
+            "pos": "noun phrase",
+            "meaning_zh": "量刑聽證會；宣判程序",
+            "example": "At the sentencing hearing, the judge listened to the victim's family before deciding the punishment."
+          },
+          {
+            "word": "glorification",
+            "pos": "noun",
+            "meaning_zh": "美化；頌揚",
+            "example": "Critics condemned the film for its glorification of violence."
+          },
+          {
+            "word": "grievance",
+            "pos": "noun",
+            "meaning_zh": "不滿；怨懟",
+            "example": "The survey documented the main grievances that patients have against their insurers."
+          },
+          {
+            "word": "to legitimize",
+            "pos": "verb",
+            "meaning_zh": "使…正當化；使…合法化",
+            "example": "No political cause can legitimize attacks on innocent civilians."
+          }
+        ],
+        "grammar": [
+          {
+            "pattern": "Participle clauses: delivering…, Facing…, telling…（分詞構句）",
+            "explanation_zh": "分詞構句以現在分詞或過去分詞開頭，省略連接詞與主詞，使句子更精簡、更具書面語色彩。本文有三個典型例子：(1) …delivering a punishment that closes one of the most closely watched criminal cases…，delivering 表示主要動作帶來的「伴隨結果」；(2) Facing the possibility of a death sentence, he pleaded guilty…，Facing 表示原因或背景；(3) …telling the court that no grievance… could ever legitimize…，telling 表示同時發生的動作。使用分詞構句時，其邏輯主詞必須與主要子句的主詞一致。"
+          },
+          {
+            "pattern": "Dense noun phrases with stacked modifiers（多重修飾的長名詞片語與插入結構）",
+            "explanation_zh": "高級新聞文體常在句子中嵌入大量修飾語，包括同位語、介系詞片語與關係子句，形成「長難句」。本文例子：(1) Mangione, a 27-year-old from a prominent Maryland family with degrees from the University of Pennsylvania, was arrested…（主詞 Mangione 與動詞 was arrested 之間插入了身分同位語與介系詞片語）；(2) …a punishment that closes one of the most closely watched criminal cases in recent memory（名詞 punishment 之後接 that 關係子句，子句內再嵌入 one of the most closely watched 的比較結構）。閱讀技巧：先找出「主詞—動詞」主幹，再逐一還原修飾語，語意架構就會清晰。"
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "question": "How long will Luigi Mangione spend in prison?",
+          "options": [
+            "About five days",
+            "Exactly ten years",
+            "More than 35 years",
+            "The article does not say"
+          ],
+          "answer_index": 2
+        },
+        {
+          "question": "Why did Mangione plead guilty to the federal charges?",
+          "options": [
+            "Because the police forced him to confess at the restaurant",
+            "Because the plea agreement meant prosecutors would not seek the death penalty",
+            "Because Thompson's family asked him to admit his crime",
+            "Because he wanted to avoid paying a fine"
+          ],
+          "answer_index": 1
+        },
+        {
+          "question": "What did the judge and prosecutors say about the people who treated Mangione as a hero?",
+          "options": [
+            "They said his supporters were completely right",
+            "They agreed that insurers deserve the blame for the murder",
+            "They refused to comment on public opinion at all",
+            "They firmly rejected this idea and said anger can never justify killing a person"
+          ],
+          "answer_index": 3
+        }
+      ]
+    },
+    {
+      "id": "2026-12-20-9",
+      "category": "Biomed & Health",
+      "published": "2025-03-10",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261216074037.htm",
+      "B1": {
+        "title": "Losing Weight Too Fast Has a Hidden Cost",
+        "paragraphs_en": [
+          "Many people want to lose weight quickly, so they try strict diets that cut a lot of calories. But new research shows that losing weight too fast may have a hidden cost. Scientists have found that fast dieters may lose much more than just unwanted fat.",
+          "In the study, researchers compared two groups of men. One group followed a very strict low-calorie diet. The other group used a more moderate plan. Both groups lost weight, but there was an important difference. In the fast group, protein made up more than twice the share of early weight loss compared with the moderate group.",
+          "Why is this a problem? Protein loss often comes from muscle. Our bodies need muscle to stay strong and to move easily. Losing muscle can make people weaker and make daily activities harder. In serious cases, the body may even take protein from important organs.",
+          "The message is clear: slow and steady weight loss is safer. Experts say that a moderate diet helps people lose fat while keeping muscle. Before starting any diet, it is a good idea to talk to a doctor. Quick results may look nice, but health always comes first."
+        ],
+        "paragraphs_zh": [
+          "許多人都想快速減重，因此他們嘗試大幅減少熱量攝取的嚴格飲食法。但新的研究顯示，減重太快可能隱藏著代價。科學家發現，快速減重的人流失的可能不只是多餘的脂肪。",
+          "在這項研究中，研究人員比較了兩組男性。其中一組遵循非常嚴格的低熱量飲食，另一組則採用較溫和的飲食法。兩組人都減輕了體重，但兩者之間有一個重要的差異：在快速減重組中，蛋白質佔初期減重比例，是溫和減重組的兩倍以上。",
+          "為什麼這是個問題？蛋白質流失通常來自肌肉。我們的身體需要肌肉才能保持強壯、行動自如。失去肌肉會讓人變得虛弱，也會使日常活動更加吃力。在嚴重的情況下，身體甚至可能從重要器官中提取蛋白質。",
+          "結論很明確：緩慢而穩定的減重方式更安全。專家表示，溫和的飲食法能幫助人們在留住肌肉的同時減掉脂肪。在開始任何飲食法之前，最好先諮詢醫師。快速的成果或許看起來很吸引人，但健康永遠是第一位的。"
+        ],
+        "vocab": [
+          {
+            "word": "hidden cost",
+            "pos": "noun phrase",
+            "meaning_zh": "隱藏的代價（表面上看不出來的壞處）",
+            "example": "Cheap flights have a hidden cost: long waits at the airport."
+          },
+          {
+            "word": "calorie",
+            "pos": "noun",
+            "meaning_zh": "卡路里；熱量（食物所含的能量單位）",
+            "example": "Soft drinks contain a lot of empty calories."
+          },
+          {
+            "word": "moderate",
+            "pos": "adjective",
+            "meaning_zh": "溫和的；適度的（文中指不極端的飲食法）",
+            "example": "Doctors recommend moderate exercise, like walking, for beginners."
+          },
+          {
+            "word": "protein",
+            "pos": "noun",
+            "meaning_zh": "蛋白質（身體用來建造肌肉與器官的重要營養素）",
+            "example": "Eggs and fish are rich in protein."
+          },
+          {
+            "word": "organ",
+            "pos": "noun",
+            "meaning_zh": "器官（身體內執行特定功能的部分，如心臟）",
+            "example": "The heart is one of the most important organs in the human body."
+          }
+        ],
+        "grammar": [
+          {
+            "pattern": "more than twice + 名詞（倍數比較）",
+            "explanation_zh": "文中「protein made up more than twice the share」使用「twice + the + 名詞」的結構，表示「是……的兩倍」。加上 more than 則強調「超過兩倍」。比較對象可用 compared with 來補充說明。例：He earns twice the salary of his brother.（他賺的薪水是他兄弟的兩倍。）"
+          },
+          {
+            "pattern": "may + 原形動詞（表達可能性）",
+            "explanation_zh": "文中多次用 may 表示「可能會……」，語氣比 might 稍強，用於陳述有可能發生但尚不確定的事，常見於科學或新聞報導。例：the body may even take protein from important organs.（身體甚至可能從重要器官中提取蛋白質。）"
+          }
+        ]
+      },
+      "B2": {
+        "title": "The Hidden Cost of Losing Weight Too Quickly",
+        "paragraphs_en": [
+          "Every year, millions of people begin diets, hoping to lose weight as fast as possible. But new research suggests that rapid weight loss may come at a hidden cost. Scientists have found that when men lose weight too quickly, a surprisingly large part of the weight they lose may come from protein, not from fat.",
+          "In the study, researchers followed two groups of men on weight-loss programs. One group followed a severely calorie-restricted diet, eating only about 800 calories a day. The other group used a more moderate plan. Both groups lost weight, but there was an important difference in what their bodies were actually losing. During the early part of the diet, protein made up more than twice the proportion of weight loss in the fast-dieting group compared with the moderate group.",
+          "Why does this matter? The human body does not store protein the way it stores fat. Most of our protein is found in skeletal muscle and in vital organs, including the heart. When calorie intake is too low, the body may break down these tissues for energy. Losing protein this way can weaken muscles, reduce physical function, and in extreme cases may even affect important organs.",
+          "The researchers point out that dieting itself is not the problem. Losing extra fat can bring real health benefits. The danger lies in losing weight too quickly. For most people, a slower, moderate approach protects muscle while the fat disappears. Before starting any severe calorie restriction, it is wise to consult a doctor or a dietitian. When it comes to weight loss, slower may truly be safer."
+        ],
+        "paragraphs_zh": [
+          "每年都有數百萬人開始節食，希望越快瘦下來越好。但新的研究顯示，快速減重可能隱藏著代價。科學家發現，當男性減重過快時，所減掉的體重中有很大一部分可能來自蛋白質，而不是脂肪。",
+          "在這項研究中，研究人員追蹤了兩組正在進行減重計畫的男性。其中一組遵循嚴格限制熱量的飲食法，每天只攝取約800卡路里；另一組則採用較溫和的計畫。兩組人都減輕了體重，但身體實際流失的內容有一個重要差異：在節食初期，快速節食組流失的蛋白質佔減重總量的比例，是溫和組的兩倍以上。",
+          "為什麼這很重要？人體儲存蛋白質的方式不像儲存脂肪。我們的蛋白質大部分位於骨骼肌與重要器官中，包括心臟。當熱量攝取過低時，身體可能會分解這些組織以獲取能量。這樣流失蛋白質會使肌肉變弱、降低身體功能，在極端的情況下甚至可能影響重要器官。",
+          "研究人員指出，節食本身並不是問題。減掉多餘的脂肪確實能帶來真正的健康益處。危險在於減重太快。對大多數人而言，較慢、溫和的方式能在脂肪消失的同時保護肌肉。在開始任何嚴格的熱量限制之前，最好先諮詢醫師或營養師。就減重而言，慢或許才是真正安全的。"
+        ],
+        "vocab": [
+          {
+            "word": "calorie-restricted diet",
+            "pos": "noun phrase",
+            "meaning_zh": "熱量受限飲食（刻意減少熱量攝取的飲食法）",
+            "example": "She followed a calorie-restricted diet under a doctor's supervision."
+          },
+          {
+            "word": "skeletal muscle",
+            "pos": "noun phrase",
+            "meaning_zh": "骨骼肌（附著在骨骼上、負責身體活動的肌肉）",
+            "example": "Strength training helps keep your skeletal muscle strong as you age."
+          },
+          {
+            "word": "break down",
+            "pos": "phrasal verb",
+            "meaning_zh": "分解（文中指身體把組織分解以產生能量）",
+            "example": "When food is scarce, the body starts to break down muscle for energy."
+          },
+          {
+            "word": "vital organs",
+            "pos": "noun phrase",
+            "meaning_zh": "重要器官；要害器官（維持生命不可或缺的器官）",
+            "example": "The heart, lungs, and liver are vital organs."
+          },
+          {
+            "word": "physical function",
+            "pos": "noun phrase",
+            "meaning_zh": "身體功能；體能（身體活動與執行日常動作的能力）",
+            "example": "Regular exercise can improve physical function in older adults."
+          }
+        ],
+        "grammar": [
+          {
+            "pattern": "分詞構句：V-ing / V-ed 片語作副詞（現在分詞表附帶狀態）",
+            "explanation_zh": "文中「hoping to lose weight as fast as possible」及「eating only about 800 calories a day」都是用現在分詞（V-ing）短语補充說明前面主要子句的背景資訊，等於「and they hope...」「and they ate...」。這種分詞構句能讓句子更精簡，是書面英文的常見技巧。"
+          },
+          {
+            "pattern": "it is + 形容詞 + to + 原形動詞（虛主詞 it 的用法）",
+            "explanation_zh": "文中「it is wise to consult a doctor」使用虛主詞 it 代替真正的主詞（to consult a doctor...）。結構為「it is + 形容詞 + to V」，表示「做某事是……的」。這樣可以避免主詞過長、句子頭重腳輕。例：It is important to sleep at least seven hours.（每天至少睡七小時是很重要的。）"
+          }
+        ]
+      },
+      "C1": {
+        "title": "Rapid Weight Loss Comes at a Hidden Physiological Cost, Study Finds",
+        "paragraphs_en": [
+          "Every year, millions of people embark on diets, hoping to shed pounds as quickly as possible. Yet new research suggests that rapid weight loss may come at a hidden physiological cost. Scientists have found that when men lose weight too quickly, a disproportionate share of the early weight they lose may come not from fat but from protein — the very substance the body relies on to maintain muscle and vital organs.",
+          "In the study, researchers monitored two groups of men following supervised weight-loss programs. One group adhered to a severely calorie-restricted diet — around 800 calories a day — while the other followed a more moderate regimen. Although both groups shed pounds, the composition of that loss differed markedly. In the early phase of dieting, protein accounted for more than twice the proportion of weight loss in the severely restricted group compared with those dieting moderately.",
+          "The implications are significant because the body does not store protein as it stores fat. Most of our protein is embedded in skeletal muscle and in the vital organs themselves, including the heart. When calorie intake falls too low, the body may break down these tissues to meet its energy needs, gradually eroding muscle mass and, in extreme cases, potentially compromising the function of essential organs. A faster number on the bathroom scale, in other words, may partly reflect the loss of tissue the body can ill afford to give up.",
+          "The researchers emphasize that their findings should not discourage anyone from pursuing a healthy weight. Losing excess fat delivers well-documented benefits, from better blood pressure to improved blood sugar control. Rather, the study reinforces the case for gradual, sustainable weight loss, in which a moderate calorie deficit allows fat to be depleted while lean tissue is preserved. Anyone contemplating a severely restricted diet — particularly those with pre-existing health conditions — would be well advised to do so under medical supervision. When it comes to weight loss, slow and steady may win more than the race; it may protect the body itself."
+        ],
+        "paragraphs_zh": [
+          "每年都有數百萬人展開節食，希望能越快瘦下來越好。然而新的研究顯示，快速減重可能伴隨著隱藏的生理代價。科學家發現，當男性減重過快時，初期所減掉的體重中，有不成比例的份量可能不是來自脂肪，而是來自蛋白質——也就是身體用來維持肌肉與重要器官、不可或缺的物質。",
+          "在這項研究中，研究人員監測了兩組接受監督減重計畫的男性。其中一組恪守嚴格限制熱量的飲食法——每天約攝取800卡路里——另一組則遵循較溫和的飲食方案。雖然兩組人都減輕了體重，但減重內容的組成卻大不相同。在節食初期，嚴格限制組的蛋白質佔減重比例，是溫和節食者的兩倍以上。",
+          "這項發現的意義十分重大，因為人體儲存蛋白質的方式並不同於儲存脂肪。我們的蛋白質大多存在於骨骼肌，以及重要器官本身，包括心臟。當熱量攝取降得太低時，身體可能會分解這些組織以滿足能量需求，逐漸耗損肌肉量；在極端的情況下，甚至可能損害重要器官的功能。換句話說，體重計上快速下降的數字，有一部分反映的可能是身體難以承受損失的組織正在流失。",
+          "研究人員強調，這些發現不應阻止任何人追求健康的體重。減掉多餘的脂肪能帶來有充分文獻記載的益處，從改善血壓到更好的血糖控制皆是如此。相反地，這項研究更加支持漸進且可持續的減重方式——在溫和的熱量赤字下，脂肪得以消耗，而瘦體組織則受到保護。任何考慮採用嚴格限制飲食的人——尤其是本身已有健康狀況者——最好在醫療監督下進行。就減重而言，「慢而穩」贏得不只是比賽，更可能守護身體本身。"
+        ],
+        "vocab": [
+          {
+            "word": "disproportionate",
+            "pos": "adjective",
+            "meaning_zh": "不成比例的（數量遠高於合理或預期的程度）",
+            "example": "The study found a disproportionate amount of protein loss in the rapid weight-loss group."
+          },
+          {
+            "word": "regimen",
+            "pos": "noun",
+            "meaning_zh": "（飲食、作息等）養生法；規定的整套計畫",
+            "example": "The patient was placed on a strict dietary regimen after surgery."
+          },
+          {
+            "word": "erode",
+            "pos": "verb",
+            "meaning_zh": "侵蝕；逐漸損害（文中指肌肉量被慢慢消耗）",
+            "example": "Inflation has gradually eroded the purchasing power of wages."
+          },
+          {
+            "word": "compromise",
+            "pos": "verb",
+            "meaning_zh": "損害；危及（功能或完整性）",
+            "example": "Skipping warm-ups can compromise your performance and increase the risk of injury."
+          },
+          {
+            "word": "lean tissue",
+            "pos": "noun phrase",
+            "meaning_zh": "瘦體組織（肌肉、骨骼等非脂肪的身體組織）",
+            "example": "A high-protein diet helps preserve lean tissue during weight loss."
+          }
+        ],
+        "grammar": [
+          {
+            "pattern": "not A but from B / not from A but B（對比結構與平行性）",
+            "explanation_zh": "文中「may come not from fat but from protein」使用「not A but B」結構，否定前者、肯定後者，形成鮮明對比。此處 A 與 B 都是介系詞短语，維持文法上的平行。例：She succeeded not by luck but by hard work.（她的成功不是靠運氣，而是靠努力。）"
+          },
+          {
+            "pattern": "關係子句中的插入與非限定用法（which / in which 引導）",
+            "explanation_zh": "文中「gradual, sustainable weight loss, in which a moderate calorie deficit allows fat to be depleted」以逗號加「in which」引導非限定關係子句，對前面的名詞（gradual, sustainable weight loss）作補充說明。in which 相當於 where 或「在這種減重方式之中」。非限定關係子句不能刪除嗎？可以刪除句子仍完整，它只提供額外資訊，這是正式書面語常見的寫法。"
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "question": "According to the article, what is the hidden cost of losing weight too quickly?",
+          "options": [
+            "It costs a lot of money to buy special food.",
+            "Dieters usually gain the weight back within a week.",
+            "A large part of the early weight lost may come from protein in muscles and organs.",
+            "Rapid weight loss always makes people feel hungrier at night."
+          ],
+          "answer_index": 2
+        },
+        {
+          "question": "How did the two groups in the study differ?",
+          "options": [
+            "One group followed a severely calorie-restricted diet, while the other used a moderate plan.",
+            "One group exercised every day, while the other did not exercise at all.",
+            "One group was much younger than the other.",
+            "One group took weight-loss pills, while the other used a diet."
+          ],
+          "answer_index": 0
+        },
+        {
+          "question": "Why is losing protein a problem for the body?",
+          "options": [
+            "Because protein is stored in the body the same way fat is.",
+            "Because protein only affects a person's appearance.",
+            "Because protein makes people gain weight quickly.",
+            "Because most body protein is found in skeletal muscle and vital organs, including the heart."
+          ],
+          "answer_index": 3
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-10",
+      "category": "Biomed & Health",
+      "published": "2025-05-12",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261215225746.htm",
+      "B1": {
+        "title": "An AI Tool That Can Hear Alzheimer's Early",
+        "paragraphs_en": [
+          "Scientists have created a new AI tool that can find early signs of Alzheimer's disease. The tool listens to how a person talks, and it can find these signs in less than one minute. This is exciting news because Alzheimer's is a serious disease that affects the brain and makes people lose their memory over time.",
+          "How does the tool work? When we speak, our brains control many things at the same time: how fast we talk, how long we pause between words, and how well we remember the names of things. When a brain starts to have problems, the way a person speaks changes in small ways. These changes are very hard for people to hear, but the AI tool can find them.",
+          "Today, doctors often miss Alzheimer's in its early stage because the usual tests are slow and expensive, or the signs are too small to see. The new AI test is fast, cheap, and easy. A person can simply talk normally, and the tool does the rest. Some experts believe this kind of test could become as common as a blood pressure check.",
+          "However, there is an important point: if the tool finds something, it does not mean the person has Alzheimer's. It only shows a possible risk. That person would need to see a doctor for more tests. Scientists also say they must study many more people to make sure the tool is correct for everyone, of all ages and backgrounds."
+        ],
+        "paragraphs_zh": [
+          "科學家開發了一種新的AI工具，可以找出阿茲海默症的早期徵兆。這個工具會聆聽一個人說話的方式，並且能在不到一分鐘內發現這些徵兆。這是個令人振奮的消息，因為阿茲海默症是一種嚴重的腦部疾病，會讓患者的記憶力隨時間逐漸衰退。",
+          "這個工具如何運作？我們說話時，大腦會同時控制許多事情：說話速度、字與字之間停頓的長短，以及對事物名稱的記憶。當大腦開始出現問題，說話方式會產生細微變化。這些變化人耳很難察覺，但這個AI工具能夠找出來。",
+          "現在，醫師常在早期階段錯過阿茲海默症，因為傳統檢測既緩慢又昂貴，不然就是徵兆太小而看不出來。新的AI檢測快速、便宜又簡單，只要正常說話，工具就會完成剩下的工作。有些專家認為，這種檢測可能會變得像量血壓一樣普遍。",
+          "不過，有一個重要的重點：如果工具發現異常，並不代表這個人得了阿茲海默症，它只顯示可能有風險，需要去看醫師做進一步檢查。科學家也表示，必須針對更多不同年齡和背景的人進行研究，才能確認這個工具對每個人都準確。"
+        ],
+        "vocab": [
+          {
+            "word": "spot",
+            "pos": "verb",
+            "meaning_zh": "發現；察覺",
+            "example": "I spotted an old friend in the crowd at the station."
+          },
+          {
+            "word": "sign",
+            "pos": "noun",
+            "meaning_zh": "徵兆；跡象",
+            "example": "A cough and a fever are early signs of a cold."
+          },
+          {
+            "word": "pause",
+            "pos": "noun/verb",
+            "meaning_zh": "停頓；暫停",
+            "example": "She paused for a moment before answering the difficult question."
+          },
+          {
+            "word": "miss",
+            "pos": "verb",
+            "meaning_zh": "錯過；未注意到",
+            "example": "The teacher explained it quickly, and I missed the main point."
+          },
+          {
+            "word": "risk",
+            "pos": "noun",
+            "meaning_zh": "風險；危險",
+            "example": "Eating too much sugar increases your risk of health problems."
+          }
+        ],
+        "grammar": [
+          {
+            "pattern": "情態助動詞 can / could / would 表示可能性",
+            "explanation_zh": "can 表示「能夠；可以」，用來說明工具具備的能力，例如：The tool can find these signs in less than one minute.（這個工具能在不到一分鐘內發現這些徵兆。）could 是 can 的過去式或較委婉、表示可能性的說法，例如：it could become as common as a blood pressure check（它可能會變得像量血壓一樣普遍）。would 用於假設情況，表示「將會；就會」，例如：That person would need to see a doctor（那個人就會需要去看醫師）。"
+          },
+          {
+            "pattern": "make + 受詞 + 受詞補語（make people lose their memory）",
+            "explanation_zh": "make 是使役動詞，結構為 make + 受詞 + 原形動詞／形容詞，表示「使／讓（某人或某物）……」。文中的例子：Alzheimer's is a serious disease that affects the brain and makes people lose their memory over time.（阿茲海默症是一種影響大腦、使患者記憶力隨時間衰退的嚴重疾病。）lose 用原形，因為使役動詞 make 後面不能接 to + 動詞。"
+          }
+        ]
+      },
+      "B2": {
+        "title": "AI Listens for the Earliest Whispers of Alzheimer's",
+        "paragraphs_en": [
+          "Could a one-minute conversation reveal your risk of dementia? Researchers are developing an AI-powered screening tool that could spot early signs of Alzheimer's disease simply by analyzing how a person speaks. Because speech draws on memory, word-finding, and attention all at once, it can act as a window into brain health. The tool can flag subtle changes in under a minute, possibly years before memory problems become obvious to doctors.",
+          "Alzheimer's disease gradually destroys memory and thinking skills, and it is the most common cause of dementia. By the time many patients receive a diagnosis, the disease has already been damaging the brain for years. Current medications cannot cure it, so researchers believe the best hope lies in detecting it early, while patients still feel healthy. This is exactly where the new technology aims to help.",
+          "Traditional tests for cognitive decline are lengthy and demanding: they often involve hours of interviews, memory tasks, and costly brain scans. The AI screening, by contrast, requires only a short, natural conversation. The software measures features such as speaking speed, the length of pauses, and the complexity of vocabulary. People in the earliest stages of Alzheimer's tend to show tiny differences in these features that human listeners almost never notice, but machines can measure them with high accuracy.",
+          "Experts are hopeful but cautious. They point out that the tool is not a diagnostic instrument; a positive result would simply mean that a patient should be referred to a specialist for further testing. There are also concerns about privacy, since speech recordings are deeply personal data. Still, many scientists predict that within the next few years, this kind of quick screening could become a routine part of a regular checkup, helping far more people receive care at the very beginning of the disease."
+        ],
+        "paragraphs_zh": [
+          "一段一分鐘的對話，能透露你罹患失智症的風險嗎？研究人員正在開發一種由AI驅動的篩檢工具，只需分析一個人說話的方式，就能發現阿茲海默症的早期徵兆。說話會同時動用到記憶、找詞彙和注意力，因此能成為觀察大腦健康的一扇窗。這個工具能在不到一分鐘內標記出細微的變化，而且可能在記憶問題變得明顯、被醫師察覺的數年前就發現端倪。",
+          "阿茲海默症會逐漸破壞記憶力和思考能力，也是失智症最常見的病因。等到許多患者確診時，這種疾病其實已經傷害大腦多年了。現有的藥物無法治癒它，因此研究人員相信，最好的希望就在於早期發現——趁患者自覺還健康的時候。這正是這項新科技希望發揮作用的地方。",
+          "傳統的認知衰退檢測既冗長又費力：通常需要數小時的面談、記憶測驗，以及昂貴的腦部掃描。相較之下，這種AI篩檢只需要一段簡短、自然的對話。軟體會測量說話速度、停頓長短、詞彙複雜度等特徵。處於阿茲海默症最初期的患者，在這些特徵上往往會顯現出極細微的差異，人耳幾乎聽不出來，但機器卻能以高準確度加以測量。",
+          "專家們抱持希望，但態度謹慎。他們指出，這個工具並不是診斷儀器；結果呈陽性只是代表患者應轉診給專科醫師做進一步檢查。此外，由於語音錄音屬於非常私人的資料，人們也擔心隱私問題。儘管如此，許多科學家預測，在未來幾年內，這種快速篩檢可能成為定期健檢的常規項目，幫助更多人在疾病剛開始的階段就獲得照護。"
+        ],
+        "vocab": [
+          {
+            "word": "screening",
+            "pos": "noun",
+            "meaning_zh": "篩檢；（疾病的）初步檢查",
+            "example": "The clinic offers free health screenings for people over sixty."
+          },
+          {
+            "word": "dementia",
+            "pos": "noun",
+            "meaning_zh": "失智症",
+            "example": "Her grandmother is living with dementia and often forgets familiar names."
+          },
+          {
+            "word": "cognitive",
+            "pos": "adjective",
+            "meaning_zh": "認知的；與思考、記憶等心智能力有關的",
+            "example": "Puzzles and reading may help maintain cognitive function as we age."
+          },
+          {
+            "word": "flag",
+            "pos": "verb",
+            "meaning_zh": "標記；標示出（以引起注意）",
+            "example": "The system automatically flags any unusual activity on your account."
+          },
+          {
+            "word": "refer (someone) to",
+            "pos": "verb phrase",
+            "meaning_zh": "把（病人）轉診給……",
+            "example": "My family doctor referred me to a skin specialist for further tests."
+          }
+        ],
+        "grammar": [
+          {
+            "pattern": "by + V-ing（藉由、透過……方式）",
+            "explanation_zh": "by 加上動名詞（V-ing）用來表示達成某事的方法或手段，常放在句首或句中。文中的例子：Researchers are developing an AI-powered screening tool that could spot early signs of Alzheimer's disease simply by analyzing how a person speaks.（研究人員正在開發一種AI篩檢工具，只需藉由分析一個人說話的方式，就能發現阿茲海默症的早期徵兆。）by 後面必須接動名詞，不能接原形動詞。"
+          },
+          {
+            "pattern": "by the time + 子句（等到……的時候）",
+            "explanation_zh": "by the time 引導時間副詞子句，表示「等到……的時候」，主要子句通常用完成式，強調在那個時間點之前某件事已經完成或持續發生。文中的例子：By the time many patients receive a diagnosis, the disease has already been damaging the brain for years.（等到許多患者確診時，這種疾病已經傷害大腦多年了。）主句用現在完成進行式 has been damaging，凸顯動作的持續性。"
+          }
+        ]
+      },
+      "C1": {
+        "title": "In Less Than a Minute: AI Detects the Whisper of Dementia",
+        "paragraphs_en": [
+          "A conversation lasting less than sixty seconds may soon be enough to reveal whether someone's brain is beginning to decline. Scientists are developing an AI-powered screening tool that can detect hidden signs of dementia and Alzheimer's disease purely by analyzing the way people speak. The technology can identify subtle cognitive changes years before conventional screening methods would typically uncover anything, raising the possibility that treatment could begin at a stage when it still has a chance of making a difference.",
+          "The system works by examining features of speech that most listeners would never consciously register: the pace of delivery, the length of pauses between words, the variety of vocabulary, and the grammatical complexity of sentences. Although these changes are imperceptible to the human ear, decades of research have shown that they can serve as reliable markers of cognitive decline. By training the algorithm on thousands of recorded interviews from both healthy speakers and patients with early-stage dementia, researchers have taught it to recognize patterns associated with the disease.",
+          "The implications are considerable. Conventional diagnostic pathways are slow, expensive, and often inaccessible; many patients wait so long for an assessment that meaningful intervention becomes impossible. A screening tool that requires nothing more than a one-minute conversation could make early detection available to a far broader population, including people in underserved communities. It could also relieve pressure on specialists by filtering out patients whose speech patterns show no cause for concern.",
+          "The researchers themselves are careful to stress the tool's limits. A positive screening result would not amount to a diagnosis; rather, it would serve as an early warning, prompting doctors to refer patients for comprehensive testing. There are also unresolved questions about privacy and about how the algorithm performs across different languages and accents, since it has mostly been trained on English speech. Nevertheless, the team remains optimistic. If further trials are successful, the technology could be integrated into routine checkups within a few years, offering millions of people an earlier window into their cognitive health."
+        ],
+        "paragraphs_zh": [
+          "一段不到六十秒的對話，不久之後或許就足以顯示某人的大腦是否開始退化。科學家正在開發一種由AI驅動的篩檢工具，只要分析人們說話的方式，就能偵測出失智症與阿茲海默症隱藏的徵兆。這項技術可以在傳統篩檢方法通常還查不出任何異常的幾年前，就辨識出細微的認知變化，讓治療有機會在仍能發揮作用的階段就開始。",
+          "這套系統的運作方式，是檢視大多數聽者從不會有意識注意的說話特徵：說話的速度、字與字之間停頓的長短、詞彙的多樣性，以及句子的文法複雜度。儘管這些變化人耳難以察覺，但數十年的研究顯示，它們可以作為認知衰退的可靠標記。研究人員讓演算法學習數千段錄音訪談，樣本同時包含健康說話者與早期失智症患者，藉此教會它辨識與疾病相關的模式。",
+          "這項發展的影響相當深遠。傳統的診斷流程緩慢、昂貴，而且往往難以取得；許多患者等待評估的時間過長，以至於等到有機會介入時已經失去意義。一個只需要一分鐘對話的篩檢工具，可以讓早期偵測普及到更廣泛的人群，包括醫療資源不足社區的居民。它還能過濾掉說話模式沒有異常疑慮的患者，減輕專科醫師的負擔。",
+          "研究團隊自己也謹慎地強調這個工具的限制。篩檢結果呈陽性並不等於確診；它只是一個早期警訊，提醒醫師將患者轉介去做更全面的檢查。此外，還有一些尚待解決的問題，包括隱私權，以及這個演算法在不同語言和口音之間的表現——因為它目前主要是以英語語音訓練的。儘管如此，團隊依然保持樂觀。如果後續試驗成功，這項技術在幾年內就可以納入例行健檢，為數以百萬計的人提供一扇更早了解自身認知健康的窗口。"
+        ],
+        "vocab": [
+          {
+            "word": "marker",
+            "pos": "noun",
+            "meaning_zh": "（可作為判斷依據的）標記；指標",
+            "example": "High cholesterol is a well-known marker of heart disease risk."
+          },
+          {
+            "word": "imperceptible",
+            "pos": "adjective",
+            "meaning_zh": "難以察覺的；極細微的",
+            "example": "The changes in her accent after years abroad were almost imperceptible."
+          },
+          {
+            "word": "pathway",
+            "pos": "noun",
+            "meaning_zh": "路徑；（醫療體系中的）流程管道",
+            "example": "The hospital introduced a faster pathway for patients with chest pain."
+          },
+          {
+            "word": "underserved",
+            "pos": "adjective",
+            "meaning_zh": "（醫療等）資源不足的；服務不周全的",
+            "example": "The charity sends volunteer doctors to underserved rural communities."
+          },
+          {
+            "word": "amount to",
+            "pos": "verb phrase",
+            "meaning_zh": "等同於；意味著（常用於 amount to a decision / a diagnosis 等）",
+            "example": "Reading only the headlines doesn't amount to understanding the news."
+          }
+        ],
+        "grammar": [
+          {
+            "pattern": "not A but B ／ rather（不是……而是……）",
+            "explanation_zh": "在正式寫作中，作者常用「not A; rather, B」或「A would not amount to B; rather, it would...」來釐清某事物的真正本質。文中的例子：A positive screening result would not amount to a diagnosis; rather, it would serve as an early warning, prompting doctors to refer patients for comprehensive testing.（篩檢結果呈陽性不等於確診；它只是一個早期警訊，提醒醫師轉介患者接受更全面的檢查。）rather 在此為副詞，意思是「更確切地說」，用來修正前面的說法。"
+          },
+          {
+            "pattern": "分詞構句（prompts / prompting；including…）",
+            "explanation_zh": "分詞構句用現在分詞取代連接詞子句，使句子更精煉，常表示附帶說明或結果。文中的例子：...it would serve as an early warning, prompting doctors to refer patients for comprehensive testing.（……它會成為一個早期警訊，促使醫師轉介患者做進一步檢查。）這裡的 prompting 相當於「which would prompt」，說明前面動作所帶來的結果。另外，including people in underserved communities 也是常見的舉例用法，用現在分詞 including 引出具體例子（包括醫療資源不足社區的居民）。"
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "question": "According to the article, why is speech a useful way to check for early Alzheimer's?",
+          "options": [
+            "Because speaking requires memory, word-finding, and attention at the same time",
+            "Because people with Alzheimer's always speak in a foreign language",
+            "Because speech can be recorded and sent to any hospital",
+            "Because doctors find it easier than asking questions"
+          ],
+          "answer_index": 0
+        },
+        {
+          "question": "What is one limitation of the AI screening tool mentioned in the article?",
+          "options": [
+            "It takes several hours to complete",
+            "It cannot work with any language other than English in its current training",
+            "It costs more than traditional brain scans",
+            "It only works on people who already have serious memory loss"
+          ],
+          "answer_index": 1
+        },
+        {
+          "question": "What would happen if the AI tool gave a positive screening result?",
+          "options": [
+            "The patient would immediately be diagnosed with dementia",
+            "The patient would have to take medication right away",
+            "The tool would replace the doctor's diagnosis completely",
+            "The patient would be referred for further testing by doctors"
+          ],
+          "answer_index": 3
+        }
+      ]
+    },
+    {
+      "id": "2026-12-21-15",
+      "category": "Earth & Ecology",
+      "published": "2025-05-01",
+      "source_url": "https://www.sciencedaily.com/releases/2026/12/261215075921.htm",
+      "B1": {
+        "title": "A Hidden Danger for Narwhals",
+        "paragraphs_en": [
+          "Narwhals are small whales that live in the cold waters of the Arctic. They are famous for the long, spiral tusk that grows from their head, which is why many people call them 'unicorns of the sea.' Because they live in faraway, icy places, they are hard to find and study.",
+          "Scientists have now found a hidden danger for these animals. The Arctic is warming faster than most other places on Earth. As the water gets warmer, sea life there changes too. Animals such as seals are moving north into areas where narwhals live. This means the two groups may start to compete for the same food.",
+          "Narwhals have a very special diet. They mostly eat a few kinds of fish and squid that live deep under the ice. Scientists say this could be a serious problem. If seals eat the same fish, narwhals cannot easily change their food. Seals, on the other hand, eat many different things, so they can adapt faster.",
+          "Researchers say we need to watch narwhals closely in the coming years. They also hope that countries will take action to slow climate change. If the Arctic keeps warming, these 'unicorns of the sea' may find it harder and harder to survive."
+        ],
+        "paragraphs_zh": [
+          "一角鯨是生活在北極寒冷海域的小型鯨魚。牠們因頭上長著一根螺旋狀長牙而聞名，這也是許多人稱牠們為「海中獨角獸」的原因。由於棲息在遙遠的冰封地帶，人們很難找到並研究牠們。",
+          "現在，科學家發現了這些動物面臨的一個隱藏危機。北極暖化的速度比地球上大多數地方都快。隨著海水變暖，當地的海洋生物也跟著改變。海豹等動物正往北移動，進入一角鯨生活的海域。這表示兩種動物可能開始爭奪相同的食物。",
+          "一角鯨的飲食非常特殊。牠們大多只吃幾種生活在冰層深處的魚類和魷魚。科學家表示，這可能是個嚴重的問題。如果海豹吃同樣的魚，一角鯨很難輕易改變食物來源。另一方面，海豹吃的東西很多樣，所以適應得比較快。",
+          "研究人員表示，未來幾年我們需要密切觀察一角鯨。他們也希望各國採取行動來減緩氣候變遷。如果北極持續暖化，這些「海中獨角獸」可能會發現自己越來越難生存。"
+        ],
+        "vocab": [
+          {
+            "word": "narwhal",
+            "pos": "noun",
+            "meaning_zh": "一角鯨（頭上長有一根螺旋長牙的北極鯨魚）",
+            "example": "The narwhal uses its long tusk to sense changes in the water."
+          },
+          {
+            "word": "tusk",
+            "pos": "noun",
+            "meaning_zh": "長牙（文中指一角鯨頭上的螺旋狀長牙）",
+            "example": "An elephant's tusks are actually very long teeth."
+          },
+          {
+            "word": "compete (for)",
+            "pos": "verb",
+            "meaning_zh": "競爭；（為……而）爭奪",
+            "example": "The two stores compete for the same customers every winter."
+          },
+          {
+            "word": "adapt",
+            "pos": "verb",
+            "meaning_zh": "適應（新環境或新情況）",
+            "example": "It took me a few weeks to adapt to my new school."
+          },
+          {
+            "word": "climate change",
+            "pos": "noun phrase",
+            "meaning_zh": "氣候變遷",
+            "example": "Many scientists study the effects of climate change on ocean animals."
+          }
+        ],
+        "grammar": [
+          {
+            "pattern": "比較級 + than（faster than）",
+            "explanation_zh": "文中例句：The Arctic is warming faster than most other places on Earth. 單音節副詞 fast 加 -er 變成 faster，再用 than 連接比較的對象（most other places on Earth）。注意這裡用 most other（大多數其他）而不是 all other，因為北極本身也是地球的一部分。整句意為「北極暖化的速度比地球上大多數地方都快」。"
+          },
+          {
+            "pattern": "If 條件句（第一類條件句）：If + 現在簡單式，主句 may/will + 動詞原形",
+            "explanation_zh": "文中例句：If the Arctic keeps warming, these 'unicorns of the sea' may find it harder and harder to survive. If 子句用現在簡單式（keeps warming）表示未來可能出現的條件，主句用 may + 動詞原形表示可能的結果。要特別注意：If 子句裡不能出現 will。另外，find it harder and harder to survive 中的 it 是「形式賓語」，代替後面真正的賓語 to survive。"
+          }
+        ]
+      },
+      "B2": {
+        "title": "Warming Waters, Rising Competition",
+        "paragraphs_en": [
+          "With their long, spiral tusks, narwhals are among the most mysterious animals in the ocean. These medium-sized whales spend their entire lives in the icy waters of the Arctic, where they dive deep beneath the ice to hunt. Because they live in such remote and harsh conditions, scientists have struggled for centuries to observe them. As a result, narwhals are often described as elusive.",
+          "Now researchers have identified a hidden threat to these rare whales. The Arctic is warming roughly three to four times faster than the rest of the planet, and marine ecosystems are being transformed. As sea ice shrinks and water temperatures rise, species such as seals are expanding their range northward, moving into waters that narwhals have long had to themselves. This shift could intensify competition for food between seals and narwhals.",
+          "What makes narwhals especially vulnerable is their extremely specialized diet. Studies show that they rely heavily on a small number of prey, such as Greenland halibut and certain squid that live near the seafloor. Unlike seals, which are flexible feeders, narwhals cannot easily switch to new sources of food. This narrow menu leaves them little room for error. If their usual prey becomes scarce, they may struggle to survive.",
+          "Scientists say the findings highlight how quickly the Arctic is changing. They are calling for closer monitoring of narwhal populations and stronger efforts to reduce global warming. Although narwhals have survived past changes in climate, researchers fear that this time they may not adapt fast enough to keep up with the pace of warming."
+        ],
+        "paragraphs_zh": [
+          "一角鯨擁有螺旋狀的長牙，是海洋中最神祕的動物之一。這種中型鯨魚一生都生活在北極冰冷的海洋裡，會潛到冰層深處獵食。由於棲息環境如此偏遠嚴酷，幾個世紀以來科學家一直很難觀察牠們。因此，一角鯨常被形容為「難以捉摸」的動物。",
+          "如今，研究人員發現了這種稀有鯨類面臨的一項隱藏威脅。北極暖化的速度約為地球其他地區的三到四倍，海洋生態系統正在經歷轉變。隨著海冰縮小、水溫上升，海豹等物種正把活動範圍向北擴張，進入長期只屬於一角鯨的海域。這種轉變可能使海豹與一角鯨之間爭奪食物的競爭更加激烈。",
+          "使一角鯨格外脆弱的，正是牠們極度專一的飲食。研究顯示，牠們高度依賴少數幾種獵物，例如格陵蘭大比目魚，以及某些生活在海床附近的魷魚。海豹是進食很有彈性的獵食者，一角鯨卻不同，無法輕易改換新的食物來源。這麼狹窄的「菜單」讓牠們幾乎沒有出錯的空間。如果平常的獵物變得稀少，牠們可能難以生存。",
+          "科學家指出，這些發現凸顯了北極變化之快。他們呼籲更密切地監測一角鯨族群，並加大力度減緩全球暖化。雖然一角鯨曾挺過過去的氣候變化，但研究人員擔心，這一次牠們的適應速度恐怕趕不上暖化的腳步。"
+        ],
+        "vocab": [
+          {
+            "word": "elusive",
+            "pos": "adjective",
+            "meaning_zh": "難以發現的；行蹤隱匿、難以捉摸的",
+            "example": "The writer was an elusive figure who almost never gave interviews."
+          },
+          {
+            "word": "intensify",
+            "pos": "verb",
+            "meaning_zh": "加劇；使更激烈、更強烈",
+            "example": "The police intensified their search for the missing climber."
+          },
+          {
+            "word": "specialized diet",
+            "pos": "noun phrase",
+            "meaning_zh": "專一化的飲食（只依賴少數特定食物）",
+            "example": "Pandas have a specialized diet that consists almost entirely of bamboo."
+          },
+          {
+            "word": "prey",
+            "pos": "noun",
+            "meaning_zh": "獵物（被其他動物捕食的動物）",
+            "example": "The owl swooped down silently to catch its prey."
+          },
+          {
+            "word": "vulnerable",
+            "pos": "adjective",
+            "meaning_zh": "脆弱的；易受傷害或影響的",
+            "example": "Elderly people are especially vulnerable to extreme heat."
+          }
+        ],
+        "grammar": [
+          {
+            "pattern": "what 引導的名詞子句作主詞（What makes ... is ...）",
+            "explanation_zh": "文中例句：What makes narwhals especially vulnerable is their extremely specialized diet. 這裡的 what 並不是疑問詞，而是「先行詞 + 關係代名詞」二合一的用法，相當於 the thing that。整個子句 What makes narwhals especially vulnerable 擔任句子的主詞，視為單數，因此後面接 is，再接名詞補語 their extremely specialized diet。中文語感可理解為「使一角鯨格外脆弱的（原因），正是牠們高度專一的飲食」。"
+          },
+          {
+            "pattern": "may / could + 動詞原形（表示推測與可能性）",
+            "explanation_zh": "本文多處用情態動詞表達科學上的推測，例如 This shift could intensify competition for food（這種轉變「可能」使競爭加劇）和 they may struggle to survive。could 表示「理論上有可能發生」，語氣較保留；may 表示「確有可能」，語氣比 could 稍強。科學報導常用這種委婉語氣來描述尚未百分之百確定的未來影響，避免用語氣過於篤定的 will。"
+          }
+        ]
+      },
+      "C1": {
+        "title": "The Unicorn of the Sea Faces a Silent Struggle",
+        "paragraphs_en": [
+          "Few marine mammals are as shrouded in mystery as the narwhal. Endowed with a single spiraled tusk that can exceed two and a half meters, these Arctic whales have long been nicknamed the 'unicorns of the sea.' Yet their remoteness has made them maddeningly difficult subjects: they inhabit some of the planet's most inaccessible waters, wintering beneath dense pack ice and surfacing only in narrow cracks to breathe. Consequently, much of their biology has remained speculative.",
+          "A recent study, however, has brought one hidden danger into sharper focus. By analyzing chemical tracers preserved in narwhal tusks — which, like tree rings, accumulate layers over a whale's lifetime — researchers reconstructed the animals' diet across several decades. The results confirmed that narwhals are extreme dietary specialists, feeding almost exclusively on Greenland halibut and a handful of deep-dwelling species such as squid and polar cod. Meanwhile, the Arctic is warming nearly four times faster than the global average. As sea ice retreats, sub-Arctic species, including several seal populations, are expanding into the bays and fjords that narwhals have long used as year-round feeding grounds. The stage is thus set for intensified competition over a shrinking pool of prey.",
+          "The implications, scientists caution, are considerable. Seals are opportunistic foragers, comfortable switching among fish, crustaceans, and squid as availability fluctuates. Narwhals, by contrast, are constrained by their narrow menu and their habit of diving to extreme depths to pursue a single type of prey. Should that prey decline or shift northward, narwhals would have little flexibility to retool their diet — a vulnerability that could compound the other pressures they face, from ship traffic to industrial noise.",
+          "The researchers emphasize that this does not necessarily doom the species. But it does underline how climate change can imperil animals indirectly, through ecological relationships invisible to casual observation. Protecting narwhals, they argue, will require not only cutting greenhouse gas emissions but also conducting sustained, long-term monitoring of Arctic food webs — before the unicorns of the sea slip away."
+        ],
+        "paragraphs_zh": [
+          "幾乎沒有哪種海洋哺乳動物像一角鯨這樣神祕莫測。這種北極鯨魚擁有一根可超過兩公尺半長的螺旋狀長牙，長久以來被暱稱為「海中獨角獸」。然而，棲地偏遠使牠們成為極難研究的對象：牠們棲息在地球上最難抵達的海域，在稠密的浮冰群下越冬，只能從狹窄的冰縫浮出水面換氣。因此，牠們的諸多生物特性至今仍只能推測。",
+          "不過，一項最新研究讓一項隱藏的威脅變得更加清晰。研究人員分析保存在一角鯨長牙中的化學標記——長牙如同年輪，會在鯨魚的一生中層層累積——據此重建了這些動物數十年來的飲食。結果證實，一角鯨是極端的飲食專家，幾乎只吃格陵蘭大比目魚，以及少數幾種深海物種，例如魷魚和北極鱈。與此同時，北極暖化的速度幾乎是全球平均的四倍。隨著海冰消退，包括數個海豹族群在內的亞北極物種，正逐漸擴散到一角鯨長年作為全年覓食地的海灣與峽灣。爭奪日益萎縮獵物資源的競爭，儼然已拉開序幕。",
+          "科學家提醒，這當中的影響不容小覷。海豹是機會主義的覓食者，能隨著食物供應的波動，自在地在魚類、甲殼類和魷魚之間轉換。相較之下，一角鯨受限於狹窄的「菜單」，以及潛到極深水域追捕單一獵物的習性。一旦這種獵物減少或北移，一角鯨幾乎沒有調整飲食的餘地——這種脆弱性可能會加重牠們面臨的其他壓力，例如船舶交通與工業噪音。",
+          "研究人員強調，這並不一定注定此一物種滅絕，但確實點出了：氣候變遷可能透過日常觀察中看不見的生態關係，間接危及動物的生存。他們主張，保護一角鯨不僅需要削減溫室氣體排放，還需要持續進行北極食物網的長期監測——在「海中獨角獸」悄然消失之前。"
+        ],
+        "vocab": [
+          {
+            "word": "shrouded in mystery",
+            "pos": "adjective phrase",
+            "meaning_zh": "籠罩在神祕之中；諱莫如深的",
+            "example": "The true origins of the ancient temple remain shrouded in mystery."
+          },
+          {
+            "word": "dietary specialist",
+            "pos": "noun phrase",
+            "meaning_zh": "飲食專化物種（僅依賴特定少數食物的動物）",
+            "example": "The koala is a dietary specialist that feeds almost exclusively on eucalyptus leaves."
+          },
+          {
+            "word": "opportunistic forager",
+            "pos": "noun phrase",
+            "meaning_zh": "機會主義覓食者（會依食物供應隨機取食的動物）",
+            "example": "Raccoons are opportunistic foragers that thrive in almost any city."
+          },
+          {
+            "word": "compound (v.)",
+            "pos": "verb",
+            "meaning_zh": "使加劇；使（問題）更加惡化",
+            "example": "Rising fuel prices compounded the airline's financial troubles."
+          },
+          {
+            "word": "imperil",
+            "pos": "verb",
+            "meaning_zh": "危及；使陷於危險",
+            "example": "Unregulated fishing could imperil the entire reef ecosystem."
+          }
+        ],
+        "grammar": [
+          {
+            "pattern": "Should + 主詞 + 動詞原形（if 條件句的倒裝，正式文體）",
+            "explanation_zh": "文中例句：Should that prey decline or shift northward, narwhals would have little flexibility to retool their diet. 這是 if 條件句的倒裝形式，等於 If that prey should decline or shift northward, ...。should 移到主詞前面形成倒裝，常見於正式與學術文體，表示「萬一／一旦……」。注意倒裝條件句的主句仍用 would + 動詞原形來描述假設情況下的結果。"
+          },
+          {
+            "pattern": "分詞構句（現在分詞短語作伴隨補充說明）",
+            "explanation_zh": "文中例句：...they inhabit some of the planet's most inaccessible waters, wintering beneath dense pack ice and surfacing only in narrow cracks to breathe. 這裡把「越冬」（winter）與「浮出水面」（surface）兩個動作改用現在分詞 wintering 和 surfacing 來呈現，補充說明主詞 they 的生活方式，語意上等於 and they winter beneath dense pack ice and surface only in narrow cracks to breathe。分詞構句能讓句子更精煉、資訊密度更高，是學術與新聞寫作的常見技巧；兩個分詞之間用 and 連接，以保持平行結構。"
+          }
+        ]
+      },
+      "quiz": [
+        {
+          "question": "Why do many people call narwhals 'unicorns of the sea'?",
+          "options": [
+            "Because they have a long, spiral tusk on their head.",
+            "Because they can disappear like magic.",
+            "Because their bodies are completely white.",
+            "Because they always live completely alone."
+          ],
+          "answer_index": 0
+        },
+        {
+          "question": "What hidden danger did scientists discover?",
+          "options": [
+            "Narwhals are moving too far south.",
+            "Narwhals are eating too many seals.",
+            "Seals are moving north and may compete with narwhals for the same food.",
+            "The Arctic is becoming too cold for narwhals."
+          ],
+          "answer_index": 2
+        },
+        {
+          "question": "Why may it be hard for narwhals to adapt to the changes?",
+          "options": [
+            "They are too big to swim fast.",
+            "They cannot see under the ice.",
+            "They sleep through the long Arctic winter.",
+            "They mostly eat only a few kinds of deep-water fish and squid."
+          ],
+          "answer_index": 3
+        },
+        {
+          "question": "Why have scientists struggled to study narwhals?",
+          "options": [
+            "Narwhals live in remote and harsh Arctic conditions.",
+            "Narwhals are dangerous to approach.",
+            "Narwhals swim too fast for research boats.",
+            "Narwhals spend their lives in warm southern seas."
+          ],
+          "answer_index": 0
+        },
+        {
+          "question": "According to the B2 passage, what is pushing seals into narwhal waters?",
+          "options": [
+            "New laws that protect seals in the south.",
+            "Shrinking sea ice and rising water temperatures.",
+            "A growing number of polar bears nearby.",
+            "Heavy ship traffic in southern oceans."
+          ],
+          "answer_index": 1
+        },
+        {
+          "question": "Why are narwhals more vulnerable than seals to a changing food supply?",
+          "options": [
+            "They are smaller than most seals.",
+            "They cannot dive as deep as seals.",
+            "They rely on a narrow range of prey and cannot easily switch food sources.",
+            "They only hunt during the short Arctic summer."
+          ],
+          "answer_index": 2
+        },
+        {
+          "question": "In the C1 passage, how did the researchers reconstruct narwhals' diet across several decades?",
+          "options": [
+            "By attaching satellite tags to wild narwhals.",
+            "By analyzing chemical layers preserved in narwhal tusks.",
+            "By comparing narwhal teeth with seal teeth.",
+            "By recording narwhal dives with underwater cameras."
+          ],
+          "answer_index": 1
+        },
+        {
+          "question": "According to the C1 passage, what advantage do seals have over narwhals in a changing Arctic?",
+          "options": [
+            "Seals can survive without eating for years.",
+            "Seals hunt in much deeper water than narwhals.",
+            "Seals are opportunistic foragers that switch easily among different prey.",
+            "Seals can break through thick pack ice."
+          ],
+          "answer_index": 2
+        },
+        {
+          "question": "According to the final paragraph of the C1 passage, what will protecting narwhals require?",
+          "options": [
+            "Moving them to warmer waters farther south.",
+            "Banning all fishing across the Arctic Ocean.",
+            "Building artificial feeding stations under the ice.",
+            "Cutting greenhouse gas emissions and sustained monitoring of Arctic food webs."
+          ],
+          "answer_index": 3
+        }
+      ]
+    }
+  ]
 }
